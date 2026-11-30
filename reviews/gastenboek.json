@@ -1,7 +1,7 @@
 {
-  "gegenereerd": "2026-11-29T05:00:15.480Z",
+  "gegenereerd": "2026-11-30T05:00:15.944Z",
   "schaal": 10,
-  "aantal": 311,
+  "aantal": 312,
   "reacties": [
     {
       "arrangementId": "67674",
@@ -2972,6 +2972,16 @@
       "cijfer": 10,
       "tekst": "De Heische Hoeve is een prachtige locatie waar je alles kunt doen wat je op een personeelsdag zou willen doen. Zeer vriendelijk en kundig personeel en de Whisky stokerij &Atilde;&copy;n proeverij geeft het nog een extra mooi en lekker tintje!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Lighthouse-Woldwide-Solutions-Benelux-BV-20156785"
+    },
+    {
+      "arrangementId": "20275497",
+      "arrangementNaam": "4x4 Ecotrail | middag",
+      "datum": "29 november",
+      "naam": "Xander Harbers",
+      "aantalPersonen": 5,
+      "cijfer": 10,
+      "tekst": "Super dag. Genoten",
+      "referentieUrl": null
     },
     {
       "arrangementId": "20275497",
