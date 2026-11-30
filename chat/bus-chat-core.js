@@ -595,7 +595,7 @@ window.__busChatGeladen = true;
                         loadPreviousSession: false,
                         defaultLanguage: 'en', // i18n-sleutel van de widget, altijd 'en' laten staan
                         initialMessages: t.welkom,
-                        metadata: { taal: taal }, // gaat mee naar n8n; de bot start hierdoor in de juiste taal
+                        metadata: { taal: taal, site: location.hostname }, // gaat mee naar n8n; de bot start hierdoor in de juiste taal
                         i18n: {
                             en: {
                                 title: 'Bus Whisky',
