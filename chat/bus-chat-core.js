@@ -4,7 +4,63 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026112603);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026113001);
+/* VISITBUS_LOKAAL_20261130 */
+// 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
+// boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
+// een afgeschermde iframe (sandbox + srcdoc). M&E-kaarten komen uit widget/r/me-<cat>-vb.json. Pas bij een datum of aantal
+// personen, of bij Reserveer / Vraag offerte / Vraag optie aan, gaat de iframe naar de echte widget op buswhisky.com (n8n),
+// met dezelfde keuze erin. Lukt lokaal bouwen niet binnen 6 s, dan gaat alles zoals voorheen via n8n.
+(function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window||window.__bwVbZet)return;
+var RAW='https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/widget-static/widget/r/',JSD='https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@';
+var D=Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype,'src');
+function zetSrc(fr,u){try{fr.removeAttribute('sandbox');fr.removeAttribute('srcdoc')}catch(e){}fr.__bwLokaal=false;if(D&&D.set)D.set.call(fr,u);else fr.setAttribute('src',u)}
+function meBron(){try{var m=JSON.parse(localStorage.getItem('bw-r-index')||'null');if(m&&/^[0-9a-f]{40}$/.test(m.commit))return JSD+m.commit+'/widget/r/'}catch(e){}return RAW}
+// Draait IN de afgeschermde iframe (eerste script in <head>).
+function BOOT(A){try{
+ var O=window.URLSearchParams,QS=new URL(A.echt).search;
+ function P(i){if(i===undefined||i===''||i===location.search)i=QS;return new O(i)}P.prototype=O.prototype;try{Object.setPrototypeOf(P,O)}catch(e){}window.URLSearchParams=P;
+ function naar(extra,waarom){try{var u=new URL(A.echt);Object.keys(extra||{}).forEach(function(k){var v=extra[k];if(v==null||v==='')u.searchParams.delete(k);else u.searchParams.set(k,String(v))});parent.postMessage({bwEcht:u.href,waarom:waarom||''},'*')}catch(e){}}
+ function vanUrl(x){var e={};try{var s=String(x),i=s.indexOf('?');new O(i>=0?s.slice(i).split('#')[0]:'').forEach(function(v,k){e[k]=v})}catch(err){}return e}
+ window.__bwNav=function(x){naar(vanUrl(x),'nav');return true};
+ var of=window.fetch;
+ window.fetch=function(u,o){try{var s=String((u&&u.url)||u),m=s.match(/\/webhook\/bus-me-widget\/products\?(.*)$/);
+  if(m&&(!o||!o.method||String(o.method).toUpperCase()==='GET')){var q=new O(m[1]),cat=q.get('category')||'';
+   if(/^(bedrijfsuitjes|vergaderingen)$/.test(cat)&&(q.get('lang')||'nl')==='nl'){var self=this,args=arguments;
+    var haal=function(b){return of(b+'me-'+cat+'-vb.json',{credentials:'omit'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j||!j.data||!j.data.products||!j.data.products.length||Date.now()-Number(j.ts)>129600000)throw 0;return new Response(JSON.stringify(j.data),{status:200,headers:{'Content-Type':'application/json'}})})};
+    return haal(A.me).catch(function(){return A.me!==A.raw?haal(A.raw):Promise.reject(0)}).catch(function(){return of.apply(self,args)})}}}catch(e){}
+  return of.apply(this,arguments)};
+ function waarde(id){var e=document.getElementById(id);return e?e.value:''}
+ function kaartId(el){var c=el&&el.closest&&el.closest('#cards>.card,[data-id],[data-code]');return c?(c.getAttribute('data-id')||c.getAttribute('data-code')||''):''}
+ window.addEventListener('change',function(e){var t=e.target;if(t&&(t.id==='date'||t.id==='pax')){e.stopImmediatePropagation();naar({date:waarde('date'),pax:waarde('pax'),time:null},'datum')}},true);
+ window.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;
+  var day=t.closest('#busCal .cal-day[data-date]');if(day){if(day.disabled||/past|disabled/.test(day.className))return;e.preventDefault();e.stopImmediatePropagation();naar({date:day.getAttribute('data-date'),pax:waarde('pax')||'2',time:null},'datum');return}
+  var nd=t.closest('#cards .nextdate[data-date]');if(nd){e.preventDefault();e.stopImmediatePropagation();naar({date:nd.getAttribute('data-date'),pax:waarde('pax')||'2'},'datum');return}
+  var b=t.closest('button,a,[role=button]');if(!b)return;var tx=(b.textContent||'').replace(/\s+/g,' ').trim().toLowerCase();
+  if(b.classList.contains('bw-me-more')||/^lees (meer|minder)/.test(tx))return;
+  if(b.closest('.bw-me-actions')||/^(vraag offerte|vraag optie|offerte aanvragen|optie aanvragen)/.test(tx)){var id=kaartId(b);if(!id)return;e.preventDefault();e.stopImmediatePropagation();naar({arrangement:id,ids:id,detail:'1',filter:null,typen:null,bwklik:/optie/.test(tx)?'optie':'offerte'},'offerte');return}
+  if(b.classList.contains('bw-reserveer')||/^reserveer/.test(tx)){var id2=kaartId(b);e.preventDefault();e.stopImmediatePropagation();naar({arrangement:id2||null,date:waarde('date')||null,pax:waarde('pax')||null},'reserveer');return}
+ },true);
+ window.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();var id=kaartId(e.target);naar(id?{arrangement:id,ids:id,detail:'1'}:{},'formulier')},true);
+}catch(err){}}
+function laad(fr,url){
+ var q={};try{new URL(url).searchParams.forEach(function(v,k){q[k]=v})}catch(e){return zetSrc(fr,url)}
+ if(typeof window.__bwRenderLokaal!=='function')return zetSrc(fr,url);
+ var klaar=false,to=setTimeout(function(){if(!klaar){klaar=true;zetSrc(fr,url)}},6000);
+ window.__bwRenderLokaal(q).then(function(h){if(klaar)return;klaar=true;clearTimeout(to);
+  if(!h||h.length<1000)return zetSrc(fr,url);
+  var b='<script>('+BOOT.toString()+')('+JSON.stringify({echt:url,me:meBron(),raw:RAW}).replace(/</g,'\\x3c')+')<\/script>';
+  var m=h.match(/<head[^>]*>/i);h=m?h.replace(m[0],m[0]+b):b+h;
+  fr.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation');
+  fr.__bwLokaal=true;fr.__bwEcht=url;fr.srcdoc=h;
+ },function(){if(!klaar){klaar=true;clearTimeout(to);zetSrc(fr,url)}});
+}
+window.__bwVbZet=function(fr,url){setTimeout(function(){try{laad(fr,url)}catch(e){zetSrc(fr,url)}},0)};
+window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)return;var l=document.querySelectorAll('iframe');
+ for(var i=0;i<l.length;i++){var f=l[i];if(f.contentWindow!==e.source||!f.__bwLokaal)continue;var u=String(m.bwEcht);
+  if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget\?/.test(u))return;
+  zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
+})();
 /* VISITBUS_INLINE_AANBOD_20261126 */
 // 26 nov 2026 (Dennis: "vormgeving en customer journey van de widget integraal in de website"). Op visitbus.nl staat het
 // aanbod als de echte reserveerwidget direct onder de header (inline=1, kaarten in een raster, datum en personen bovenaan,
@@ -30,7 +86,7 @@ function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var h
  fr.style.cssText='display:block;width:100%;border:0;height:900px;min-height:400px;background:transparent;overflow:hidden';
  fr.src=ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(c[1]?'&ids='+c[1]:'');
  w.firstChild.appendChild(fr);root.insertBefore(w,hero.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
-window.addEventListener('message',function(e){if(e.origin!==ORI||!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
+window.addEventListener('message',function(e){if(!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
  if(typeof m.top==='number'){var y=fr.getBoundingClientRect().top+window.scrollY+m.top-110;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}});
 function start(){if(bouw())return;var n=0,iv=setInterval(function(){if(bouw()||++n>40)clearInterval(iv)},250)}
@@ -73,9 +129,9 @@ function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var h
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';var h4=w.querySelector('h4');if(c[2])h4.textContent=c[2];else h4.parentNode.remove();
  fr=document.createElement('iframe');fr.title=c[2]||'Arrangement';fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
  fr.style.cssText='display:block;width:100%;border:0;height:900px;min-height:400px;background:transparent;overflow:hidden';
- fr.src=ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(det?'&arrangement='+det+'&ids='+det+'&detail=1':(c[1]?'&ids='+c[1]:'')+(c[0]===B?'&filter=1':'')+(c[3]?'&typen='+encodeURIComponent(c[3]):''));
+ window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(det?'&arrangement='+det+'&ids='+det+'&detail=1':(c[1]?'&ids='+c[1]:'')+(c[0]===B?'&filter=1':'')+(c[3]?'&typen='+encodeURIComponent(c[3]):'')));
  w.firstChild.appendChild(fr);root.insertBefore(w,hero.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
-window.addEventListener('message',function(e){if(e.origin!==ORI||!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
+window.addEventListener('message',function(e){if(!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
  if(m.lees&&S[m.lees]){location.href='/activiteiten/'+S[m.lees];return}
  if(typeof m.top==='number'){var y=fr.getBoundingClientRect().top+window.scrollY+m.top-110;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}});
@@ -87,19 +143,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 // eigen sectie (ankers #rondleidingen en #workshops blijven werken); theatershow blijft zoals hij is. Pop-up verandert niet.
 (function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window)return;
 var ORI='https://buswhisky.com',pad=location.pathname.replace(/\/+$/,'')||'/';
-var M={'/meer-bij-bus':[['rondleidingen','tours','42SA1mn,79BAxWL,R9QCpTf,Fc7ZW1','Rondleidingen en proeverij'],['workshops','tours','8qDW2f7,VQqxkyQ,PW7hBwF','Workshops whisky stoken']],
+var M={'/meer-bij-bus':[['rondleidingen','tours','42SA1mn,79BAxWL,R9QCpTf','Rondleidingen'],['workshops','tours','8qDW2f7,VQqxkyQ,PW7hBwF','Workshops stoken']],
 '/camperplaatsen':[[null,'bb','VfVGRnM','Camping Culinair']]};
 var L=M[pad];if(!L)return;var frs=[];
 function blok(s){var w=document.createElement('div');w.className='bw-inline-sectie';w.style.background='#F7F4EE';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';w.querySelector('h4').textContent=s[3];
  var fr=document.createElement('iframe');fr.title=s[3];fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
  fr.style.cssText='display:block;width:100%;border:0;height:700px;min-height:300px;background:transparent;overflow:hidden';
- fr.src=ORI+'/reserveren/widget?category='+s[1]+'&lang=nl&launcher=0&modal=1&inline=1&ids='+s[2];w.firstChild.appendChild(fr);frs.push(fr);return w}
+ window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+s[1]+'&lang=nl&launcher=0&modal=1&inline=1&ids='+s[2]);w.firstChild.appendChild(fr);frs.push(fr);return w}
 function bouw(){if(document.querySelector('.bw-inline-sectie'))return true;var ct=document.querySelector('.content');if(!ct||!ct.children.length)return false;
  var ok=false;L.forEach(function(s){var w=blok(s);if(s[0]){var o=document.getElementById(s[0]);if(!o)return;var t=o;while(t.parentElement&&t.parentElement!==ct)t=t.parentElement;if(t.parentElement!==ct)return;
   o.removeAttribute('id');w.id=s[0];ct.insertBefore(w,t);t.style.display='none';ok=true}else{var h=ct.querySelector(':scope > .relative.overflow-hidden')||ct.firstElementChild;ct.insertBefore(w,h.nextSibling);ok=true}});
  if(ok&&location.hash){var a=document.getElementById(location.hash.slice(1));if(a)setTimeout(function(){window.scrollTo({top:a.getBoundingClientRect().top+window.scrollY-90})},300)}return ok}
-window.addEventListener('message',function(e){if(e.origin!==ORI)return;var fr=null;frs.forEach(function(f){if(f.contentWindow===e.source)fr=f});if(!fr)return;var m=e.data||{};if(!m.bwInline)return;
+window.addEventListener('message',function(e){var fr=null;frs.forEach(function(f){if(f.contentWindow===e.source)fr=f});if(!fr)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
  if(typeof m.top==='number'){var y=fr.getBoundingClientRect().top+window.scrollY+m.top-110;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}});
 function start(){if(bouw())return;var n=0,iv=setInterval(function(){if(bouw()||++n>40)clearInterval(iv)},250)}
