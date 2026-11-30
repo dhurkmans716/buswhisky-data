@@ -1,11 +1,11 @@
 {
-  "gegenereerd": "2026-11-30T11:02:21.895Z",
+  "gegenereerd": "2026-11-30T17:03:48.196Z",
   "arrangementen": [
     {
       "id": "67674",
       "naam": "Ontdekkingstocht door Brabant",
       "type": "Bedrijfs uitje",
-      "prijs": 159.5,
+      "prijs": null,
       "contentUrl": "content/67674.json",
       "beschikbaarheidUrl": "arrangementen/67674.json"
     },
@@ -13,7 +13,7 @@
       "id": "960185",
       "naam": "Whisky & Weilandgames",
       "type": "Bedrijfs uitje",
-      "prijs": 119.5,
+      "prijs": null,
       "contentUrl": "content/960185.json",
       "beschikbaarheidUrl": "arrangementen/960185.json"
     },
@@ -21,7 +21,7 @@
       "id": "961017",
       "naam": "De Whisky & Weilandgames + overnachting",
       "type": "Bedrijfs uitje",
-      "prijs": 259.5,
+      "prijs": null,
       "contentUrl": "content/961017.json",
       "beschikbaarheidUrl": "arrangementen/961017.json"
     },
@@ -29,7 +29,7 @@
       "id": "17793235",
       "naam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
-      "prijs": 350,
+      "prijs": null,
       "contentUrl": "content/17793235.json",
       "beschikbaarheidUrl": "arrangementen/17793235.json"
     },
@@ -37,7 +37,7 @@
       "id": "17793261",
       "naam": "32-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
-      "prijs": 425,
+      "prijs": null,
       "contentUrl": "content/17793261.json",
       "beschikbaarheidUrl": "arrangementen/17793261.json"
     },
@@ -45,7 +45,7 @@
       "id": "17793283",
       "naam": "12-uurs vergaderarrangement alles inclusief",
       "type": "Vergadering",
-      "prijs": 150,
+      "prijs": null,
       "contentUrl": "content/17793283.json",
       "beschikbaarheidUrl": "arrangementen/17793283.json"
     },
@@ -53,7 +53,7 @@
       "id": "17796664",
       "naam": "48-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
-      "prijs": 650,
+      "prijs": null,
       "contentUrl": "content/17796664.json",
       "beschikbaarheidUrl": "arrangementen/17796664.json"
     },
@@ -61,7 +61,7 @@
       "id": "17796744",
       "naam": "56-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
-      "prijs": 725,
+      "prijs": null,
       "contentUrl": "content/17796744.json",
       "beschikbaarheidUrl": "arrangementen/17796744.json"
     },
@@ -69,7 +69,7 @@
       "id": "17982849",
       "naam": "Doe-het-zelf Weekendbruiloft hoogseizoen (vr t/m zo)",
       "type": "Bruiloft",
-      "prijs": 13066.55,
+      "prijs": null,
       "contentUrl": "content/17982849.json",
       "beschikbaarheidUrl": "arrangementen/17982849.json"
     },
@@ -77,7 +77,7 @@
       "id": "18212800",
       "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | avond",
       "type": "Bedrijfs uitje",
-      "prijs": 149.5,
+      "prijs": null,
       "contentUrl": "content/18212800.json",
       "beschikbaarheidUrl": "arrangementen/18212800.json"
     },
@@ -85,7 +85,7 @@
       "id": "18252230",
       "naam": "Doe-het-zelf Midweekbruiloft hoogseizoen (di t/m do)",
       "type": "Bruiloft",
-      "prijs": 8107.87,
+      "prijs": null,
       "contentUrl": "content/18252230.json",
       "beschikbaarheidUrl": "arrangementen/18252230.json"
     },
@@ -93,7 +93,7 @@
       "id": "18252288",
       "naam": "Doe-het-zelf Weekendbruiloft LIGHT laagseizoen (vr t/m zo)",
       "type": "Bruiloft",
-      "prijs": 6454.98,
+      "prijs": null,
       "contentUrl": "content/18252288.json",
       "beschikbaarheidUrl": "arrangementen/18252288.json"
     },
@@ -101,7 +101,7 @@
       "id": "18361936",
       "naam": "Suppen, kanovaren, fluisterboot & overnachting",
       "type": "Bedrijfs uitje",
-      "prijs": 289.5,
+      "prijs": null,
       "contentUrl": "content/18361936.json",
       "beschikbaarheidUrl": "arrangementen/18361936.json"
     },
@@ -109,7 +109,7 @@
       "id": "18385479",
       "naam": "Weekend actief in Brabant",
       "type": "Bedrijfs uitje",
-      "prijs": 509.5,
+      "prijs": null,
       "contentUrl": "content/18385479.json",
       "beschikbaarheidUrl": "arrangementen/18385479.json"
     },
@@ -117,7 +117,7 @@
       "id": "18494490",
       "naam": "Whisky & 4x4 weekend",
       "type": "Bedrijfs uitje",
-      "prijs": 509.5,
+      "prijs": null,
       "contentUrl": "content/18494490.json",
       "beschikbaarheidUrl": "arrangementen/18494490.json"
     },
@@ -125,7 +125,7 @@
       "id": "18522570",
       "naam": "Lunch | 4x4 ecotrail | Whiskytour",
       "type": "Bedrijfs uitje",
-      "prijs": 72.5,
+      "prijs": null,
       "contentUrl": "content/18522570.json",
       "beschikbaarheidUrl": "arrangementen/18522570.json"
     },
@@ -133,7 +133,7 @@
       "id": "18712057",
       "naam": "4x4 Ecotrail | avond",
       "type": "Bedrijfs uitje",
-      "prijs": 129.5,
+      "prijs": null,
       "contentUrl": "content/18712057.json",
       "beschikbaarheidUrl": "arrangementen/18712057.json"
     },
@@ -141,7 +141,7 @@
       "id": "18795159",
       "naam": "4x4 Ecotrail & overnachting",
       "type": "Bedrijfs uitje",
-      "prijs": 269.5,
+      "prijs": null,
       "contentUrl": "content/18795159.json",
       "beschikbaarheidUrl": "arrangementen/18795159.json"
     },
@@ -149,7 +149,7 @@
       "id": "18985953",
       "naam": "Summer event",
       "type": "Bedrijfs uitje",
-      "prijs": 159.5,
+      "prijs": null,
       "contentUrl": "content/18985953.json",
       "beschikbaarheidUrl": "arrangementen/18985953.json"
     },
@@ -157,7 +157,7 @@
       "id": "19310420",
       "naam": "Suppen, kanovaren & fluisterboot",
       "type": "Bedrijfs uitje",
-      "prijs": 119.5,
+      "prijs": null,
       "contentUrl": "content/19310420.json",
       "beschikbaarheidUrl": "arrangementen/19310420.json"
     },
@@ -165,7 +165,7 @@
       "id": "19617909",
       "naam": "4x4 Ecotrail, Laser kleiduifschieten & Whisky | middag",
       "type": "Bedrijfs uitje",
-      "prijs": 169.5,
+      "prijs": null,
       "contentUrl": "content/19617909.json",
       "beschikbaarheidUrl": "arrangementen/19617909.json"
     },
@@ -173,7 +173,7 @@
       "id": "19617961",
       "naam": "Laser Kleiduifschieten | middag",
       "type": "Bedrijfs uitje",
-      "prijs": 119.5,
+      "prijs": null,
       "contentUrl": "content/19617961.json",
       "beschikbaarheidUrl": "arrangementen/19617961.json"
     },
@@ -181,7 +181,7 @@
       "id": "19638837",
       "naam": "4x4 Ecotrail, laserkleiduifschieten, tour whiskystokerij, pubquiz & overnachting",
       "type": "Bedrijfs uitje",
-      "prijs": 309.5,
+      "prijs": null,
       "contentUrl": "content/19638837.json",
       "beschikbaarheidUrl": "arrangementen/19638837.json"
     },
@@ -189,7 +189,7 @@
       "id": "19721122",
       "naam": "Doe-het-zelf Weekendbruiloft LIGHT hoogseizoen (vr t/m zo)",
       "type": "Bruiloft",
-      "prijs": 8934.32,
+      "prijs": null,
       "contentUrl": "content/19721122.json",
       "beschikbaarheidUrl": "arrangementen/19721122.json"
     },
@@ -197,7 +197,7 @@
       "id": "19893479",
       "naam": "4x4 Ecotrail, Laser kleiduifschieten & Pubquiz | avond",
       "type": "Bedrijfs uitje",
-      "prijs": 179.5,
+      "prijs": null,
       "contentUrl": "content/19893479.json",
       "beschikbaarheidUrl": "arrangementen/19893479.json"
     },
@@ -205,7 +205,7 @@
       "id": "19893954",
       "naam": "Winterse dropping, Pubquiz & overnachting",
       "type": "Bedrijfs uitje",
-      "prijs": 259.5,
+      "prijs": null,
       "contentUrl": "content/19893954.json",
       "beschikbaarheidUrl": "arrangementen/19893954.json"
     },
@@ -213,7 +213,7 @@
       "id": "19972803",
       "naam": "4x4 ecotrail, kleiduifschieten, suppen & kanovaren",
       "type": "Bedrijfs uitje",
-      "prijs": 209.5,
+      "prijs": null,
       "contentUrl": "content/19972803.json",
       "beschikbaarheidUrl": "arrangementen/19972803.json"
     },
@@ -221,7 +221,7 @@
       "id": "19972945",
       "naam": "4x4 ecotrail, kleiduifschieten & whiskygames",
       "type": "Bedrijfs uitje",
-      "prijs": 209.5,
+      "prijs": null,
       "contentUrl": "content/19972945.json",
       "beschikbaarheidUrl": "arrangementen/19972945.json"
     },
@@ -229,7 +229,7 @@
       "id": "20275419",
       "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | middag",
       "type": "Bedrijfs uitje",
-      "prijs": 149.5,
+      "prijs": null,
       "contentUrl": "content/20275419.json",
       "beschikbaarheidUrl": "arrangementen/20275419.json"
     },
@@ -237,7 +237,7 @@
       "id": "20275497",
       "naam": "4x4 Ecotrail | middag",
       "type": "Bedrijfs uitje",
-      "prijs": 129.5,
+      "prijs": null,
       "contentUrl": "content/20275497.json",
       "beschikbaarheidUrl": "arrangementen/20275497.json"
     },
@@ -245,7 +245,7 @@
       "id": "20327328",
       "naam": "4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour",
       "type": "Bedrijfs uitje",
-      "prijs": 92.5,
+      "prijs": null,
       "contentUrl": "content/20327328.json",
       "beschikbaarheidUrl": "arrangementen/20327328.json"
     }
