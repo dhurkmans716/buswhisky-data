@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026113002);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026113003);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -72,6 +72,7 @@ function schoon(){try{
   [].forEach.call(g.children,function(it){var t=(it.textContent||'').replace(/Bus Whisky/gi,'');if(NEE.test(t))it.style.display='none';else if(it.style.display!=='none')zicht++});
   if(!zicht){var b=sec.closest('.bg-black')||sec;b.style.display='none'}});
  [].forEach.call(document.querySelectorAll('a[href="#"]'),function(a){if(/bekijk alle reviews/i.test(a.textContent||''))a.style.display='none'});
+ [].forEach.call(document.querySelectorAll('a[href="/activiteiten"],a[href="/activiteiten/"]'),function(a){a.setAttribute('href','/bedrijfsuitjes');if(/alle activiteiten/i.test(a.textContent||''))a.textContent='Alle bedrijfsuitjes'});
  [].forEach.call(document.querySelectorAll('footer div'),function(d){if(d.children.length!==2||!/^\s*volg ons\s*$/i.test((d.firstElementChild||{}).textContent||''))return;var as=d.querySelectorAll('a');if(as.length&&[].every.call(as,function(a){return a.getAttribute('href')==='#'}))d.style.display='none'});
 }catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',schoon,{once:true});else schoon();setTimeout(schoon,1200);})();
