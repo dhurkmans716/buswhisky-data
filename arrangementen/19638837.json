@@ -1,13 +1,13 @@
 {
-  "gegenereerd": "2026-11-30T11:02:21.895Z",
+  "gegenereerd": "2026-11-30T17:03:48.196Z",
   "bron": "vers",
   "arrangement": {
     "id": "19638837",
     "naam": "4x4 Ecotrail, laserkleiduifschieten, tour whiskystokerij, pubquiz & overnachting",
     "type": "Bedrijfs uitje",
     "minAantal": 10,
-    "maxAantal": 100,
-    "prijs": 309.5,
+    "maxAantal": null,
+    "prijs": null,
     "duurMinuten": 1200,
     "startUur": 14,
     "meerdaags": true
