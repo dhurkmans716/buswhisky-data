@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026113001);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026113002);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -61,6 +61,20 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
   if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget\?/.test(u))return;
   zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
 })();
+/* VISITBUS_REVIEWS_FOOTER_20261130 */
+// 30 nov 2026 (Dennis: visitbus.nl alcoholneutraal, nooit de naam De Heische Hoeve). Google-reviews op visitbus.nl die een drankje
+// of de oude naam noemen worden niet getoond (de tekst van een gast passen we niet aan); is er geen review over, dan verdwijnt het
+// blok. Footerkolom "Volg ons" en de knop "Bekijk alle reviews" verdwijnen zolang ze nergens heen linken (href="#").
+(function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window)return;
+var NEE=/heische\s*hoeve|whisky|bier|wijn|proe[fv]|borrel|drank|cocktail|\bgin\b|tappen|shot|alcohol/i;
+function schoon(){try{
+ [].forEach.call(document.querySelectorAll('h2,h3,h4'),function(h){if(!/op google/i.test(h.textContent||''))return;var sec=h.closest('.container')||h.parentElement;if(!sec)return;var g=sec.querySelector('.grid');if(!g)return;var zicht=0;
+  [].forEach.call(g.children,function(it){var t=(it.textContent||'').replace(/Bus Whisky/gi,'');if(NEE.test(t))it.style.display='none';else if(it.style.display!=='none')zicht++});
+  if(!zicht){var b=sec.closest('.bg-black')||sec;b.style.display='none'}});
+ [].forEach.call(document.querySelectorAll('a[href="#"]'),function(a){if(/bekijk alle reviews/i.test(a.textContent||''))a.style.display='none'});
+ [].forEach.call(document.querySelectorAll('footer div'),function(d){if(d.children.length!==2||!/^\s*volg ons\s*$/i.test((d.firstElementChild||{}).textContent||''))return;var as=d.querySelectorAll('a');if(as.length&&[].every.call(as,function(a){return a.getAttribute('href')==='#'}))d.style.display='none'});
+}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',schoon,{once:true});else schoon();setTimeout(schoon,1200);})();
 /* VISITBUS_INLINE_AANBOD_20261126 */
 // 26 nov 2026 (Dennis: "vormgeving en customer journey van de widget integraal in de website"). Op visitbus.nl staat het
 // aanbod als de echte reserveerwidget direct onder de header (inline=1, kaarten in een raster, datum en personen bovenaan,
