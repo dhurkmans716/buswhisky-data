@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"co:CO-TEST-BB-BNB1:ma3385eb0":{"qty":1,"status":"HOLD","expires_at":"2026-12-01T19:27:28.197Z","owner":"CO-TEST-BB-BNB1","at":"2026-12-01T19:12:28.197Z","supersedes":["co:CO-TEST-BB-BNB1"]}}}
+{"capacity":28,"entries":{"co:CO-TEST-BB-BNB1:ma3385eb0":{"qty":1,"status":"CONFIRMED","owner":"CO-TEST-BB-BNB1","at":"2026-12-01T19:12:31.747Z"}}}
