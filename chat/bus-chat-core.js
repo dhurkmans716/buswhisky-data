@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120106);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120107);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -123,7 +123,7 @@ var P={'/bedrijfsuitjes':[B,'','Al onze bedrijfsuitjes',TYP],'/gratis-busvervoer
 '/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,HD,'Een hele dag op pad',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/bedrijfsuitje-met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/weekendje-weg':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],'/bed-breakfast':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],
-'/vergaderen':[V,'','Onze vergaderarrangementen'],'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
+'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
 '/heisessies-strategiedagen':[V,'17793283,17793235,17793261,17796664','Arrangementen voor heisessies en strategiedagen'],
 '/vergaderen-met-overnachting':[V,'17793235,17793261,17796664,17796744','Vergaderen met overnachting']};
 var S={18522570:'lunch-4x4-ecotrail-whiskytour',20327328:'lunch-laser-kleiduifschieten-whiskytour',19617961:'laser-kleiduifschieten-middag',19310420:'suppen-kanovaren-fluisterboot',
@@ -1882,6 +1882,81 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 })();
 // ===== einde VISITBUS_OFFERTE_20261201 =====
 
+// ===== VISITBUS_KAART_PROGRAMMA_20261201 (1 dec 2026, Dennis: "bouwen") =====
+// Knoppen "Bekijk compleet programma" in de arrangementkaarten (.bw-arr) op visitbus.nl.
+// Desktop (breder dan 1023 px): een brede pop-up in het midden met het arrangement groot in onze widget (inline=1, detail=1):
+// programma, datum, personen en offerte/optie in een scherm. De bezoeker blijft op de pagina en vergelijkt makkelijk verder.
+// Mobiel: ongewijzigd, de gewone reserveerwidget (schermvullend). De pop-up-widget zelf verandert niet (alles achter inline=1).
+// Meting: GA4-event bw_programma_open (apparaat desktop/mobiel, arrangement); de aanvraag zelf blijft vraag_offerte_aan.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || window.__bwVbKaartProg) return;
+    window.__bwVbKaartProg = 1;
+    var ORI = 'https://buswhisky.com', ov = null, fr = null, doos = null, vorigeFocus = null;
+    function meet(id, apparaat) {
+      var p = { send_to: 'G-0S69HE9T00', content_id: id || '', content_type: 'vergaderingen', apparaat: apparaat };
+      try { if (typeof window.gtag === 'function') window.gtag('event', 'bw_programma_open', p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', 'bw_programma_open', p)); } catch (x) {}
+    }
+    function css() {
+      if (document.getElementById('bw-prog-css')) return;
+      var s = document.createElement('style'); s.id = 'bw-prog-css';
+      s.textContent = '#bw-prog{position:fixed;inset:0;z-index:2147483000;background:rgba(20,18,16,.72);display:flex;align-items:center;justify-content:center;padding:3vh 2vw;opacity:0;transition:opacity .2s ease}' +
+        '#bw-prog.open{opacity:1}' +
+        '#bw-prog .bw-prog-doos{position:relative;width:min(1100px,96vw);height:min(920px,94vh);background:#F7F4EE;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;transform:translateY(12px);transition:transform .2s ease}' +
+        '#bw-prog.open .bw-prog-doos{transform:none}' +
+        '#bw-prog .bw-prog-kop{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#1a1a1a;color:#fff}' +
+        '#bw-prog .bw-prog-kop span{font-size:15px;letter-spacing:.04em;text-transform:uppercase;font-weight:700}' +
+        '#bw-prog .bw-prog-dicht{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px}' +
+        '#bw-prog .bw-prog-body{flex:1;overflow-y:auto;padding:0;overflow:hidden}' +
+        '#bw-prog iframe{display:block;width:100%;border:0;height:100%;background:transparent}' +
+        'html.bw-prog-open{overflow:hidden}';
+      (document.head || document.documentElement).appendChild(s);
+    }
+    function sluit() {
+      if (!ov) return;
+      ov.classList.remove('open'); document.documentElement.classList.remove('bw-prog-open');
+      var o = ov; ov = null; fr = null; doos = null;
+      setTimeout(function () { try { o.remove(); } catch (x) {} }, 200);
+      try { if (vorigeFocus && vorigeFocus.focus) vorigeFocus.focus(); } catch (x) {}
+    }
+    function open(id, titel) {
+      css(); if (ov) sluit();
+      vorigeFocus = document.activeElement;
+      ov = document.createElement('div'); ov.id = 'bw-prog'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+      ov.innerHTML = '<div class="bw-prog-doos"><div class="bw-prog-kop"><span></span><button type="button" class="bw-prog-dicht" aria-label="Sluiten">&times;</button></div><div class="bw-prog-body"></div></div>';
+      ov.querySelector('.bw-prog-kop span').textContent = titel || 'Arrangement';
+      doos = ov.querySelector('.bw-prog-body');
+      fr = document.createElement('iframe'); fr.title = titel || 'Arrangement'; fr.setAttribute('scrolling', 'auto'); fr.setAttribute('allow', 'payment');
+      doos.appendChild(fr);
+      ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
+      ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
+      document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
+      requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
+      try { ov.querySelector('.bw-prog-dicht').focus({ preventScroll: true }); } catch (x) {}
+      var u = ORI + '/reserveren/widget?category=vergaderingen&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1';
+      fr.setAttribute('src', u); // echte widget: alleen die toont het volledige programma
+
+    }
+    document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') sluit(); });
+    window.addEventListener('message', function (e) {
+      if (!fr || e.source !== fr.contentWindow) return; var m = e.data || {}; if (!m.bwInline) return;
+      // iframe scrollt zelf (100% hoogte); hoogteberichten van de widget negeren
+    });
+    // Capture op window: gaat voor de document-handler van Rosegaar (booking-widget.js) die #reserveren-links naar de pop-up stuurt.
+    window.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target && e.target.closest ? e.target.closest('.bw-arr a[href*="arrangement="]') : null; if (!a) return;
+      var mm = (a.getAttribute('href') || '').match(/[?&]arrangement=(\d+)/); if (!mm) return;
+      var desktop = window.matchMedia('(min-width:1024px)').matches;
+      meet(mm[1], desktop ? 'desktop' : 'mobiel');
+      if (!desktop) return; // mobiel: gewone reserveerwidget, schermvullend
+      e.preventDefault(); e.stopImmediatePropagation();
+      var k = a.closest('.k'), h = k ? k.querySelector('h3') : null;
+      open(mm[1], h ? h.textContent.trim() : '');
+    }, true);
+  } catch (e) { try { console.warn('[BUS] kaart-programma visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_KAART_PROGRAMMA_20261201 =====
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
