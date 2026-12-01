@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120101);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120102);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1879,3 +1879,69 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] offertefix', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_OFFERTE_20261201 =====
+
+// ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
+// Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
+// /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
+// "Bekijk beschikbaarheid" en de tab Beschikbaarheid gaan naar die pagina met het optieformulier.
+// Een geslaagde aanvraag in de widget (postMessage bwConversie) wordt hier het GA4-event vraag_offerte_aan (G-0S69HE9T00).
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window) return;
+    if (window.__bwVbWidgetOfferte) return; window.__bwVbWidgetOfferte = 1;
+    var gemeld = {};
+    window.addEventListener('message', function (e) {
+      var m = e.data || {}; if (!m.bwConversie) return;
+      if (!/^https:\/\/(www\.)?buswhisky\.com$/.test(e.origin) && e.origin !== 'null') return;
+      var sleutel = m.bwConversie + '|' + m.id + '|' + Math.floor(Date.now() / 10000); if (gemeld[sleutel]) return; gemeld[sleutel] = 1;
+      var p = { send_to: 'G-0S69HE9T00', bron: 'bus-widget', soort: m.bwConversie, content_category: m.cat || '', content_id: m.id || '', aantal_personen: m.pax || 0 };
+      try { if (typeof window.gtag === 'function') window.gtag('event', 'vraag_offerte_aan', p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', 'vraag_offerte_aan', p)); } catch (x) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: 'bus_me_' + m.bwConversie, bus_category: m.cat || '', bus_product_id: m.id || '', bus_pax: m.pax || null }); } catch (x) {}
+      try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_category: m.cat || '' }); } catch (x) {}
+    });
+    var S={18522570:'lunch-4x4-ecotrail-whiskytour',20327328:'lunch-laser-kleiduifschieten-whiskytour',19617961:'laser-kleiduifschieten-middag',19310420:'suppen-kanovaren-fluisterboot',
+960185:'whisky-weilandgames',18712057:'4x4-ecotrail-avond',20275497:'4x4-ecotrail-middag',18212800:'4x4-ecotrail-whiskytour-pubquiz-avond',20275419:'4x4-ecotrail-whiskytour-pubquiz-middag',
+67674:'ontdekkingstocht-door-brabant',18985953:'summer-event',19617909:'4x4-ecotrail-laser-kleiduifschieten-whisky-middag',19893479:'4x4-ecotrail-laser-kleiduifschieten-pubquiz-avond',
+19972945:'4x4-ecotrail-kleiduifschieten-whiskygames',19972803:'4x4-ecotrail-kleiduifschieten-suppen-kanovaren',19893954:'winterse-dropping-pubquiz-overnachting',
+18795159:'4x4-ecotrail-overnachting',18361936:'suppen-kanovaren-fluisterboot-overnachting',19638837:'4x4-ecotrail-laserkleiduifschieten-tour-whiskystokerij-pubquiz-overnachting',
+18385479:'weekend-actief-in-brabant',18494490:'whisky-4x4-weekend',961017:'de-whisky-weilandgames-overnachting',17793283:'12-uurs-vergaderarrangement-alles-inclusief',
+17793235:'24-uurs-arrangement-1-pers-kamer-alles-inclusief',17793261:'32-uurs-arrangement-1-pers-kamer-alles-inclusief',17796664:'48-uurs-arrangement-1-pers-kamer-alles-inclusief',
+17796744:'56-uurs-arrangement-1-pers-kamer-alles-inclusief'};
+    var pad = location.pathname.replace(/\/+$/, ''), mm = pad.match(/^\/activiteiten\/([^\/]+)(\/offerte)?$/); if (!mm) return;
+    var id = null; for (var k in S) if (S[k] === mm[1]) id = k; if (!id) return;
+    var cat = /^1779/.test(id) ? 'vergaderingen' : 'bedrijfsuitjes';
+    if (!mm[2]) {
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
+        var h = a.getAttribute('href') || '', besch = /#product-availability$/.test(h), off = /\/activiteiten\/[^\/?#]+\/offerte(\?|#|$)/.test(h);
+        if (!besch && !off) return;
+        e.preventDefault(); e.stopImmediatePropagation();
+        location.href = '/activiteiten/' + mm[1] + '/offerte' + (besch ? '?bw=optie' : '');
+      }, true);
+      return;
+    }
+    var kl = /(^|[?&])bw=optie(&|$)/.test(location.search) ? 'optie' : 'offerte', fr = null, ORI = 'https://buswhisky.com';
+    var st = document.createElement('style'); st.textContent = '[x-data^="quoteWizard"]{display:none!important}#bw-vb-offerte{background:#F7F4EE}#bw-vb-offerte .bw-terug{display:inline-block;margin:0 0 14px;font-size:14px;color:#1d1d1b;text-decoration:underline}';
+    (document.head || document.documentElement).appendChild(st);
+    function bouw() {
+      if (document.getElementById('bw-vb-offerte')) return true;
+      var wiz = document.querySelector('[x-data^="quoteWizard"]'); if (!wiz || !wiz.parentElement) return false;
+      var w = document.createElement('div'); w.id = 'bw-vb-offerte';
+      w.innerHTML = '<div class="container pt-8 pb-16"><a class="bw-terug" href="/activiteiten/' + mm[1] + '">&lsaquo; Terug naar het arrangement</a></div>';
+      fr = document.createElement('iframe'); fr.title = 'Offerte aanvragen'; fr.setAttribute('scrolling', 'no'); fr.setAttribute('allow', 'payment');
+      fr.style.cssText = 'display:block;width:100%;border:0;height:1100px;min-height:500px;background:transparent;overflow:hidden';
+      var u = ORI + '/reserveren/widget?category=' + cat + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&bwklik=' + kl;
+      if (typeof window.__bwVbZet === 'function') window.__bwVbZet(fr, u); else fr.src = u;
+      w.firstChild.appendChild(fr); wiz.parentElement.insertBefore(w, wiz);
+      return true;
+    }
+    window.addEventListener('message', function (e) {
+      if (!fr || e.source !== fr.contentWindow) return; var m = e.data || {}; if (!m.bwInline) return;
+      if (m.h > 200) fr.style.height = Math.ceil(m.h) + 'px';
+      if (typeof m.top === 'number') { var y = fr.getBoundingClientRect().top + window.scrollY + m.top - 110; window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
+    });
+    function start() { if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true }); else start();
+  } catch (e) { try { console.warn('[BUS] widget-offerte visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_WIDGET_OFFERTE_20261201 =====
