@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"co:CO-TEST-D-MIN1:mb93af304":{"qty":1,"status":"CONFIRMED","owner":"CO-TEST-D-MIN1","at":"2026-12-01T22:22:43.828Z"}}}
+{"capacity":28,"entries":{"co:CO-TEST-D-MIN1:mb93af304":{"qty":1,"status":"CONFIRMED","owner":"CO-TEST-D-MIN1","at":"2026-12-01T22:22:43.828Z"},"co:CO-TEST-D-MIN1:mba34747d":{"qty":1,"status":"HOLD","expires_at":"2026-12-01T22:38:48.581Z","owner":"CO-TEST-D-MIN1","at":"2026-12-01T22:23:48.581Z","supersedes":["co:CO-TEST-D-MIN1:mb93af304"]}}}
