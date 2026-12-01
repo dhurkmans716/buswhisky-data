@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120105);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120106);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1912,6 +1912,18 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     var pad = location.pathname.replace(/\/+$/, ''), mm = pad.match(/^\/activiteiten\/([^\/]+)(\/offerte)?$/); if (!mm) return;
     var id = null; for (var k in S) if (S[k] === mm[1]) id = k; if (!id) return;
     var cat = /^1779/.test(id) ? 'vergaderingen' : 'bedrijfsuitjes';
+    // 1 dec 2026 (Dennis): prijzen bij vergaderingen en bedrijfsuitjes zijn excl. BTW; de Rosegaar-template zet er vast "incl. BTW" bij.
+    (function () {
+      function fix(root) {
+        try {
+          var w = document.createTreeWalker(root || document.body, NodeFilter.SHOW_TEXT), n, lijst = [];
+          while ((n = w.nextNode())) if (/\bincl\.?\s*btw\b/i.test(n.nodeValue)) lijst.push(n);
+          lijst.forEach(function (t) { t.nodeValue = t.nodeValue.replace(/\b(i)ncl(\.?\s*)(btw)\b/gi, function (a, i, s2, b) { return (i === 'I' ? 'E' : 'e') + 'xcl' + s2 + b; }); });
+        } catch (x) {}
+      }
+      function go() { fix(document.body); try { new MutationObserver(function () { fix(document.body); }).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (x) {} }
+      if (document.body) go(); else document.addEventListener('DOMContentLoaded', go, { once: true });
+    })();
     if (!mm[2]) {
       document.addEventListener('click', function (e) {
         var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
