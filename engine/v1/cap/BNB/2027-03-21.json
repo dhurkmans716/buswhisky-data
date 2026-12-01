@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"gp-NfvkLjVixLL":{"qty":1,"status":"CONFIRMED","owner":"guestplan:NfvkLjVixLL","source":"BASELINE","at":"2026-11-18T21:38:42.877Z"}}}
+{"capacity":28,"entries":{"gp-NfvkLjVixLL":{"qty":1,"status":"CONFIRMED","owner":"guestplan:NfvkLjVixLL","source":"BASELINE","at":"2026-11-18T21:38:42.877Z"},"co:CO-1796152249742-YU18HU":{"qty":1,"status":"HOLD","expires_at":"2026-12-01T19:30:55.000Z","owner":"CO-1796152249742-YU18HU","at":"2026-12-01T19:10:55.000Z"}}}
