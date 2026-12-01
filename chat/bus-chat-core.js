@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026113003);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120101);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1827,3 +1827,55 @@ function zetCookie(){var v=lees();if(!v||!toestemming())return;var c=cookie();if
 try{var id=new URLSearchParams(location.search).get('fbclid');if(id&&/^[A-Za-z0-9_\-]{10,500}$/.test(id)){var oud=lees();if(oud.split('.').slice(3).join('.')!==id)sessionStorage.setItem('bw_fbc','fb.1.'+Date.now()+'.'+id)}}catch(e){}
 zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEventListener('CookiebotOnConsentReady',zetCookie);})();
 
+// ===== VISITBUS_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren visitbus) =====
+// Offertewizard bij een arrangement: einddatum automatisch (24/32-uurs 1 nacht, 48-uurs 2), vandaag niet kiesbaar,
+// standaard Zakelijk. Algemeen offerteformulier [form-1]: datumveld toont "Gewenste datum" en kan pas vanaf morgen.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/.test(location.hostname)) return;
+    if (window.__bwOfferteFix) return; window.__bwOfferteFix = 1;
+    var isoDag = function (n) { var d = new Date(); d.setDate(d.getDate() + (n || 0)); var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (dd < 10 ? '0' : '') + dd; };
+    var plus = function (iso, n) { var p = iso.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + n)).toISOString().slice(0, 10); };
+    var nachten = function (naam) {
+      var m = /(\d+)\s*-?\s*uurs/i.exec(naam || ''); if (m) return Math.max(1, Math.floor(+m[1] / 24));
+      m = /(\d+)\s*-?\s*daags/i.exec(naam || ''); if (m) return Math.max(1, +m[1] - 1);
+      return 1;
+    };
+    var fixWizard = function (el) {
+      if (el.__bwDatumFix) return;
+      var st = el._x_dataStack && el._x_dataStack[0];
+      if (!st || typeof st.selectDate !== 'function') return;
+      el.__bwDatumFix = 1;
+      try { if (st.statusMap && st.today) { st.statusMap[st.today] = 'unavailable'; if (typeof st.generate === 'function') st.generate(); } } catch (e) {}
+      try { if (st.customerType === 'private' && !st.companyName && !st.firstName && !st.lastName) st.customerType = 'business'; } catch (e) {}
+      if (!st.isMultiDay) return;
+      var n = nachten(st.arrangementName), orig = st.selectDate;
+      st.selectDate = function (day) {
+        orig.call(this, day);
+        try { if (day && this.selectedDate === day.date && !this.selectedEndDate) { var e = plus(day.date, n); orig.call(this, { date: e, status: this.getStatus(e) }); } } catch (x) {}
+      };
+    };
+    var fixDatum = function (inp) {
+      if (inp.__bwDatum) return; inp.__bwDatum = 1;
+      var ph = inp.getAttribute('placeholder') || 'Gewenste datum';
+      inp.min = isoDag(1);
+      if (!inp.value) { inp.type = 'text'; inp.placeholder = ph; }
+      var naarDatum = function () { if (inp.type !== 'date') { inp.type = 'date'; inp.min = isoDag(1); try { if (inp.showPicker) inp.showPicker(); } catch (e) {} } };
+      inp.addEventListener('focus', naarDatum);
+      inp.addEventListener('click', naarDatum);
+      inp.addEventListener('blur', function () { if (!inp.value) { inp.type = 'text'; inp.placeholder = ph; } });
+    };
+    var scan = function () {
+      var w = document.querySelectorAll('[x-data^="quoteWizard"]'); for (var i = 0; i < w.length; i++) fixWizard(w[i]);
+      var d = document.querySelectorAll('form input[name="gewenste datum"]'); for (var j = 0; j < d.length; j++) fixDatum(d[j]);
+    };
+    var t = 0, plan = function () { clearTimeout(t); t = setTimeout(scan, 80); };
+    scan();
+    document.addEventListener('alpine:initialized', plan);
+    document.addEventListener('livewire:navigated', plan);
+    window.addEventListener('load', plan);
+    var tel = 0, iv = setInterval(function () { scan(); if (++tel > 40) clearInterval(iv); }, 500);
+    try { new MutationObserver(plan).observe(document.body || document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+  } catch (e) { try { console.warn('[BUS] offertefix', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_OFFERTE_20261201 =====
