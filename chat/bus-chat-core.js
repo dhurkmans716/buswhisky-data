@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120103);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120104);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -769,6 +769,8 @@ window.__busChatGeladen = true;
                     }, 500);
                     function bwOpenChat() {
                         if (bwUserOpened || chatIsOpen() || document.documentElement.classList.contains('booking-widget-open')) return;
+                        // 1 dec 2026: niet vanzelf openen als de gast in een widget of formulier bezig is of op een offertepagina staat.
+                        if ((document.activeElement && /^(IFRAME|INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) || document.getElementById('bw-vb-offerte') || /\/offerte(\/|$)|offerte-aanvragen/.test(location.pathname)) return;
                         if (bwLees() >= BW_MAX_WEGKLIKKEN) return; // al 2x weggeklikt: deze sessie niet meer
                         var toggle = document.querySelector('.chat-window-toggle');
                         if (toggle) { toggle.click(); }
