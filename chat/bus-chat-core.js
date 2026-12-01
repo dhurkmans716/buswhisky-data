@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120102);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120103);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1931,7 +1931,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       fr = document.createElement('iframe'); fr.title = 'Offerte aanvragen'; fr.setAttribute('scrolling', 'no'); fr.setAttribute('allow', 'payment');
       fr.style.cssText = 'display:block;width:100%;border:0;height:1100px;min-height:500px;background:transparent;overflow:hidden';
       var u = ORI + '/reserveren/widget?category=' + cat + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&bwklik=' + kl;
-      if (typeof window.__bwVbZet === 'function') window.__bwVbZet(fr, u); else fr.src = u;
+      fr.src = u;
       w.firstChild.appendChild(fr); wiz.parentElement.insertBefore(w, wiz);
       return true;
     }
