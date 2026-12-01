@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-11-30T17:03:48.196Z",
+  "gegenereerd": "2026-12-01T06:32:14.322Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -7,18 +7,13 @@
       "naam": "Ontdekkingstocht door Brabant",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 120,
+      "prijs": 159.5,
       "duurMinuten": 720,
       "startUur": 9,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -906,6 +901,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -916,18 +916,13 @@
       "naam": "Whisky & Weilandgames",
       "type": "Bedrijfs uitje",
       "minAantal": 20,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 450,
+      "prijs": 119.5,
       "duurMinuten": 360,
       "startUur": 14,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -1815,6 +1810,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -1825,18 +1825,13 @@
       "naam": "De Whisky & Weilandgames + overnachting",
       "type": "Bedrijfs uitje",
       "minAantal": 20,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 259.5,
       "duurMinuten": 1200,
       "startUur": 14,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -2724,6 +2719,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -2734,18 +2734,13 @@
       "naam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
       "minAantal": 5,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 28,
+      "prijs": 350,
       "duurMinuten": 1470,
       "startUur": 8,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -3642,6 +3637,11 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -3650,18 +3650,13 @@
       "naam": "32-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
       "minAantal": 5,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 28,
+      "prijs": 425,
       "duurMinuten": 1920,
       "startUur": 8,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -4558,6 +4553,11 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -4566,18 +4566,13 @@
       "naam": "12-uurs vergaderarrangement alles inclusief",
       "type": "Vergadering",
       "minAantal": 5,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 150,
       "duurMinuten": 750,
       "startUur": 8,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -5465,6 +5460,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -5475,18 +5475,13 @@
       "naam": "48-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
       "minAantal": 5,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 28,
+      "prijs": 650,
       "duurMinuten": 2880,
       "startUur": 8,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -6379,6 +6374,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -6389,18 +6389,13 @@
       "naam": "56-uurs arrangement (1 pers. kamer) alles inclusief",
       "type": "Vergadering",
       "minAantal": 5,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 28,
+      "prijs": 725,
       "duurMinuten": 3390,
       "startUur": 8,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -7302,6 +7297,12 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beperkt",
+          "plekkenVrij": 16
         }
       ]
     },
@@ -7310,18 +7311,13 @@
       "naam": "Doe-het-zelf Weekendbruiloft hoogseizoen (vr t/m zo)",
       "type": "Bruiloft",
       "minAantal": 40,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 13066.55,
       "duurMinuten": 2879,
       "startUur": 13,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -8209,6 +8205,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -8219,18 +8220,13 @@
       "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | avond",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 120,
+      "prijs": 149.5,
       "duurMinuten": 360,
       "startUur": 17,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -9118,6 +9114,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -9128,18 +9129,13 @@
       "naam": "Doe-het-zelf Midweekbruiloft hoogseizoen (di t/m do)",
       "type": "Bruiloft",
       "minAantal": 40,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 8107.87,
       "duurMinuten": 2879,
       "startUur": 13,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -10029,6 +10025,11 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -10037,18 +10038,13 @@
       "naam": "Doe-het-zelf Weekendbruiloft LIGHT laagseizoen (vr t/m zo)",
       "type": "Bruiloft",
       "minAantal": 40,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 6454.98,
       "duurMinuten": 2879,
       "startUur": 13,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -10939,6 +10935,11 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -10947,18 +10948,13 @@
       "naam": "Suppen, kanovaren, fluisterboot & overnachting",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 289.5,
       "duurMinuten": 1350,
       "startUur": 13,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -11848,6 +11844,11 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -11856,18 +11857,13 @@
       "naam": "Weekend actief in Brabant",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 509.5,
       "duurMinuten": 2610,
       "startUur": 19,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -12760,6 +12756,12 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beperkt",
+          "plekkenVrij": 16
         }
       ]
     },
@@ -12768,18 +12770,13 @@
       "naam": "Whisky & 4x4 weekend",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 509.5,
       "duurMinuten": 2370,
       "startUur": 19,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": true,
-          "status": "beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -13676,6 +13673,11 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -13684,18 +13686,13 @@
       "naam": "Lunch | 4x4 ecotrail | Whiskytour",
       "type": "Bedrijfs uitje",
       "minAantal": 4,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 80,
+      "prijs": 72.5,
       "duurMinuten": 240,
       "startUur": 12,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -14583,6 +14580,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -14593,18 +14595,13 @@
       "naam": "4x4 Ecotrail | avond",
       "type": "Bedrijfs uitje",
       "minAantal": 4,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 250,
+      "prijs": 129.5,
       "duurMinuten": 300,
       "startUur": 17,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -15494,6 +15491,11 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -15502,18 +15504,13 @@
       "naam": "4x4 Ecotrail & overnachting",
       "type": "Bedrijfs uitje",
       "minAantal": 10,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 269.5,
       "duurMinuten": 1080,
       "startUur": 16,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -16406,6 +16403,12 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beperkt",
+          "plekkenVrij": 16
         }
       ]
     },
@@ -16414,18 +16417,13 @@
       "naam": "Summer event",
       "type": "Bedrijfs uitje",
       "minAantal": 70,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 159.5,
       "duurMinuten": 540,
       "startUur": 13,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -17313,6 +17311,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -17323,18 +17326,13 @@
       "naam": "Suppen, kanovaren & fluisterboot",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 150,
+      "prijs": 119.5,
       "duurMinuten": 480,
       "startUur": 13,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -18222,6 +18220,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -18232,18 +18235,13 @@
       "naam": "4x4 Ecotrail, Laser kleiduifschieten & Whisky | middag",
       "type": "Bedrijfs uitje",
       "minAantal": 8,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 120,
+      "prijs": 169.5,
       "duurMinuten": 420,
       "startUur": 14,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -19131,6 +19129,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -19141,18 +19144,13 @@
       "naam": "Laser Kleiduifschieten | middag",
       "type": "Bedrijfs uitje",
       "minAantal": 4,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 250,
+      "prijs": 119.5,
       "duurMinuten": 360,
       "startUur": 14,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -20042,6 +20040,11 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -20050,18 +20053,13 @@
       "naam": "4x4 Ecotrail, laserkleiduifschieten, tour whiskystokerij, pubquiz & overnachting",
       "type": "Bedrijfs uitje",
       "minAantal": 10,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 100,
+      "prijs": 309.5,
       "duurMinuten": 1200,
       "startUur": 14,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -20955,6 +20953,12 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beperkt",
+          "plekkenVrij": 16
         }
       ]
     },
@@ -20963,18 +20967,13 @@
       "naam": "Doe-het-zelf Weekendbruiloft LIGHT hoogseizoen (vr t/m zo)",
       "type": "Bruiloft",
       "minAantal": 40,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 200,
+      "prijs": 8934.32,
       "duurMinuten": 2879,
       "startUur": 13,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -21862,6 +21861,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -21872,18 +21876,13 @@
       "naam": "4x4 Ecotrail, Laser kleiduifschieten & Pubquiz | avond",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 120,
+      "prijs": 179.5,
       "duurMinuten": 390,
       "startUur": 17,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -22773,6 +22772,11 @@
           "datum": "2027-05-27",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -22781,18 +22785,13 @@
       "naam": "Winterse dropping, Pubquiz & overnachting",
       "type": "Bedrijfs uitje",
       "minAantal": 20,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 500,
+      "prijs": 259.5,
       "duurMinuten": 1180,
       "startUur": 16,
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -23683,6 +23682,11 @@
           "datum": "2027-05-27",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -23691,18 +23695,13 @@
       "naam": "4x4 ecotrail, kleiduifschieten, suppen & kanovaren",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 150,
+      "prijs": 209.5,
       "duurMinuten": 660,
       "startUur": 10,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": false,
@@ -24590,6 +24589,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -24600,18 +24604,13 @@
       "naam": "4x4 ecotrail, kleiduifschieten & whiskygames",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 450,
+      "prijs": 209.5,
       "duurMinuten": 600,
       "startUur": 10,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -25499,6 +25498,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -25509,18 +25513,13 @@
       "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | middag",
       "type": "Bedrijfs uitje",
       "minAantal": 15,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 120,
+      "prijs": 149.5,
       "duurMinuten": 360,
       "startUur": 14,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -26408,6 +26407,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -26418,18 +26422,13 @@
       "naam": "4x4 Ecotrail | middag",
       "type": "Bedrijfs uitje",
       "minAantal": 4,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 250,
+      "prijs": 129.5,
       "duurMinuten": 360,
       "startUur": 14,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -27317,6 +27316,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -27327,18 +27331,13 @@
       "naam": "4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour",
       "type": "Bedrijfs uitje",
       "minAantal": 4,
-      "maxAantal": null,
-      "prijs": null,
+      "maxAantal": 80,
+      "prijs": 92.5,
       "duurMinuten": 330,
       "startUur": 10,
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-11-30",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-01",
           "beschikbaar": true,
@@ -28226,6 +28225,11 @@
         },
         {
           "datum": "2027-05-27",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-05-28",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
