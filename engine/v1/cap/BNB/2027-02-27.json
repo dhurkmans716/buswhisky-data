@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"gp-M9shtn4d8TM":{"qty":1,"status":"CONFIRMED","owner":"guestplan:M9shtn4d8TM","source":"BASELINE","at":"2026-11-19T02:41:38.758Z"}}}
+{"capacity":28,"entries":{"gp-M9shtn4d8TM":{"qty":1,"status":"CONFIRMED","owner":"guestplan:M9shtn4d8TM","source":"BASELINE","at":"2026-11-19T02:41:38.758Z"},"co:CO-1796152449247-84S38O":{"qty":1,"status":"HOLD","expires_at":"2026-12-01T19:34:16.376Z","owner":"CO-1796152449247-84S38O","at":"2026-12-01T19:14:16.376Z"}}}
