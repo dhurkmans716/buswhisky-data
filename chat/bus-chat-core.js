@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120104);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120105);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1947,3 +1947,39 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] widget-offerte visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_WIDGET_OFFERTE_20261201 =====
+
+// ===== FOOTER_FANZONE_20261201 =====
+// 1 dec 2026 (Dennis): het nieuwsbriefblok in de footer van buswhisky.com ("Informeer mij als eerste over nieuwe releases")
+// promoot voortaan de Bus Fanzone. Fans krijgen de mails toch (fanzone en nieuwsbrief zijn gekoppeld) plus EUR 10 welkomsttegoed
+// via de websiteaanmelding (bron=deel). De footer zelf zit in het Rosegaar-sjabloon; we vervangen alleen de inhoud van
+// #footer-newsletter, alleen op Nederlandstalige pagina's (de fanzone is Nederlandstalig). Ingelogde fan: knop naar de fanzone.
+(function () {
+  try {
+    if (window.top !== window || !/(^|[.])buswhisky[.]com$/i.test(location.hostname)) return;
+    if (/^\/(en|de|fr|es|it)(\/|$)/i.test(location.pathname)) return;
+    var SIGN = 'https://buswhisky.com/?fanzone=1&aanmelden=1&bron=deel', MIJN = 'https://buswhisky.com/?fanzone=1';
+    function fan() { try { return /^[A-Za-z0-9_-]{30,80}$/.test(localStorage.getItem('busFzSess') || ''); } catch (e) { return false; } }
+    function bouw() {
+      var b = document.getElementById('footer-newsletter'); if (!b) return false;
+      if (b.getAttribute('data-bus-fz') === '1') return true;
+      var f = fan();
+      b.setAttribute('data-bus-fz', '1');
+      b.innerHTML = '<style>#footer-newsletter .bfz-r{align-items:stretch}@media(min-width:768px){#footer-newsletter .bfz-r{align-items:flex-end}}</style>'
+        + '<div class="bfz-r flex flex-col md:flex-row gap-5">'
+        + '<div style="flex:1 1 auto;min-width:0;width:100%"><p class="text-theme-grey-lightest text-3xl font-heading pb-3 uppercase">'
+        + (f ? 'Welkom terug in de Bus Fanzone' : 'Word fan en krijg &euro; 10 tegoed') + '</p>'
+        + '<p class="text-theme-grey-lightest text-lg" style="opacity:.9">'
+        + (f ? 'Je tegoed, nieuwe releases 48 uur eerder, The House of Bus en je eigen flessenwand staan voor je klaar.'
+             : 'Als fan hoor je als eerste over nieuwe releases en bestel je ze 48 uur eerder. Plus The House of Bus, Bus Magazine en je eigen flessenwand.')
+        + '</p></div>'
+        + '<a href="' + (f ? MIJN : SIGN) + '" class="button button-primary font-heading" style="display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;min-width:260px;padding:0 24px" data-bus-fz-footer="1">'
+        + (f ? 'Naar mijn fanzone' : 'Word fan en krijg &euro; 10') + '</a></div>';
+      try { var a = b.querySelector('a'); a.addEventListener('click', function () { try { if (window.gtag) gtag('event', 'bw_footer_fanzone', { bw_fan: f ? 'ja' : 'nee' }); } catch (x) {} }); } catch (e) {}
+      return true;
+    }
+    function start() { if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true }); else start();
+    setTimeout(function () { var b = document.getElementById('footer-newsletter'); if (b && b.getAttribute('data-bus-fz') !== '1') bouw(); }, 4000);
+  } catch (e) { try { console.warn('[BUS] footer fanzone', e); } catch (x) {} }
+})();
+// ===== einde FOOTER_FANZONE_20261201 =====
