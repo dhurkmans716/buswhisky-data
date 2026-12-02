@@ -169,6 +169,7 @@ function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var h
  w.firstChild.appendChild(fr);root.insertBefore(w,na.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
 window.addEventListener('message',function(e){if(!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
+ if(m.lees&&window.__bwVbProg&&window.matchMedia('(min-width:1024px)').matches){window.__bwVbProg(String(m.lees),m.titel||'Programma',c[0]);return}
  if(m.lees&&S[m.lees]){location.href='/activiteiten/'+S[m.lees];return}
  if(typeof m.top==='number'){var y=fr.getBoundingClientRect().top+window.scrollY+m.top-110;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}});
 function start(){if(bouw())return;var n=0,iv=setInterval(function(){if(bouw()||++n>40)clearInterval(iv)},250)}
@@ -2068,7 +2069,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var s = document.createElement('style'); s.id = 'bw-prog-css';
       s.textContent = '#bw-prog{position:fixed;inset:0;z-index:2147483000;background:rgba(20,18,16,.72);display:flex;align-items:center;justify-content:center;padding:3vh 2vw;opacity:0;transition:opacity .2s ease}' +
         '#bw-prog.open{opacity:1}' +
-        '#bw-prog .bw-prog-doos{position:relative;width:min(1100px,96vw);height:min(920px,94vh);background:#F7F4EE;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;transform:translateY(12px);transition:transform .2s ease}' +
+        '#bw-prog .bw-prog-doos{position:relative;width:min(1100px,96vw);height:min(920px,94vh);background:#fff;border-radius:0;box-shadow:0 24px 70px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;transform:translateY(12px);transition:transform .2s ease}' +
         '#bw-prog.open .bw-prog-doos{transform:none}' +
         '#bw-prog .bw-prog-kop{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#1a1a1a;color:#fff}' +
         '#bw-prog .bw-prog-kop span{font-size:15px;letter-spacing:.04em;text-transform:uppercase;font-weight:700}' +
@@ -2085,7 +2086,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       setTimeout(function () { try { o.remove(); } catch (x) {} }, 200);
       try { if (vorigeFocus && vorigeFocus.focus) vorigeFocus.focus(); } catch (x) {}
     }
-    function open(id, titel) {
+    function open(id, titel, cat) {
       css(); if (ov) sluit();
       vorigeFocus = document.activeElement;
       ov = document.createElement('div'); ov.id = 'bw-prog'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
@@ -2099,11 +2100,11 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
       try { ov.querySelector('.bw-prog-dicht').focus({ preventScroll: true }); } catch (x) {}
-      var u = ORI + '/reserveren/widget?category=vergaderingen&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1';
+      var u = ORI + '/reserveren/widget?category=' + (cat || 'vergaderingen') + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1';
       fr.setAttribute('src', u); // echte widget: alleen die toont het volledige programma
 
     }
-    document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') sluit(); });
+    window.__bwVbProg = open; document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') sluit(); });
     window.addEventListener('message', function (e) {
       if (!fr || e.source !== fr.contentWindow) return; var m = e.data || {}; if (!m.bwInline) return;
       // iframe scrollt zelf (100% hoogte); hoogteberichten van de widget negeren
