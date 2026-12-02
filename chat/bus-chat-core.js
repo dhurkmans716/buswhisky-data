@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120202);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120203);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -45,6 +45,18 @@ function BOOT(A){try{
   if(b.classList.contains('bw-reserveer')||/^reserveer/.test(tx)){var id2=kaartId(b);e.preventDefault();e.stopImmediatePropagation();naar({arrangement:id2||null,date:waarde('date')||null,pax:waarde('pax')||null},'reserveer');return}
  },true);
  window.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();var id=kaartId(e.target);naar(id?{arrangement:id,ids:id,detail:'1'}:{},'formulier')},true);
+ // 2 dec 2026 (Dennis): bedrijfsuitjes standaard gesorteerd op prijs oplopend, met keuze Sorteren in de filterrij.
+ var QQ=new O(QS);if(QQ.get('sort')==='prijs'&&!QQ.get('arrangement')){var RI=1;
+  var prijs=function(c){var e=c.querySelector('.price .now')||c.querySelector('.price');var s=String(e?e.textContent:'').replace(/[^0-9,.]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.');var n=parseFloat(s);return isNaN(n)||!n?Infinity:n};
+  var sorteer=function(){var cs=document.getElementById('cards');if(!cs)return;var k=[].slice.call(cs.children).filter(function(x){return x.classList&&x.classList.contains('card')});if(k.length<2)return;
+   var z=k.map(function(c,i){return {c:c,p:prijs(c),i:i}}).sort(function(a,b){if(a.p===b.p)return a.i-b.i;if(a.p===Infinity)return 1;if(b.p===Infinity)return -1;return RI*(a.p-b.p)});
+   if(z.every(function(x,i){return x.c===k[i]}))return;var ref=k[k.length-1].nextSibling;z.forEach(function(x){cs.insertBefore(x.c,ref)})};
+  var keuze=function(){var f=document.querySelector('.bw-inl-fil');if(!f||f.querySelector('[data-f="sort"]'))return;var l=document.createElement('label');l.textContent='Sorteren';var se=document.createElement('select');se.setAttribute('data-f','sort');
+   [['1','Prijs laag naar hoog'],['-1','Prijs hoog naar laag']].forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];se.appendChild(op)});se.value=String(RI);
+   se.addEventListener('change',function(e){e.stopPropagation();RI=+se.value||1;sorteer()});l.appendChild(se);f.insertBefore(l,f.firstChild);var wis=f.querySelector('[data-f="wis"]');if(wis)wis.addEventListener('click',function(){setTimeout(function(){se.value=String(RI)},0)})};
+  var tik=0,plan=function(){clearTimeout(tik);tik=setTimeout(function(){sorteer();keuze()},60)};
+  var go=function(){plan();try{new MutationObserver(plan).observe(document.body,{childList:true,subtree:true})}catch(e){}};
+  if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}
 }catch(err){}}
 function laad(fr,url){
  var q={};try{new URL(url).searchParams.forEach(function(v,k){q[k]=v})}catch(e){return zetSrc(fr,url)}
@@ -121,9 +133,12 @@ var OLM='18522570,20327328,19972945',HD='67674,19972803,18522570,20327328,199729
 MA='19617961,19310420,960185,18712057,20275497,18212800,20275419,18985953,19617909,19893479',
 OV='19893954,18795159,18361936,19638837,18385479,18494490,961017',TYP='o:'+OLM+';m:'+MA+';h:'+HD+';n:'+OV;
 var B='bedrijfsuitjes',V='vergaderingen';
-var P={'/bedrijfsuitjes':[B,'','Al onze bedrijfsuitjes',TYP],'/gratis-busvervoer':[B,'','Al onze bedrijfsuitjes',TYP],
+var KOP_BU=['Bekijk hier alle arrangementen','Je kunt online eenvoudig beschikbaarheid checken, een offerte aanvragen, de datum in optie nemen of meteen een reservering maken.'];
+// 2 dec 2026 (Dennis): /bedrijfsuitjes begint zoals buswhisky.com (video, intro, voorbeeldprogramma, dan het aanbod met deze kop);
+// Hele dag toont ALLE bedrijfsuitjes, ook met overnachting; bedrijfsuitjes standaard op prijs oplopend (sort=prijs).
+var P={'/bedrijfsuitjes':[B,'','Bedrijfsuitjes',TYP,KOP_BU],'/gratis-busvervoer':[B,'','Al onze bedrijfsuitjes',TYP],
 '/bedrijfsuitjes/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],'/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],
-'/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,HD,'Een hele dag op pad',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
+'/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,'','Al onze bedrijfsuitjes',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/bedrijfsuitje-met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/weekendje-weg':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],'/bed-breakfast':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],
 '/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
@@ -145,10 +160,13 @@ function verberg(root){[].forEach.call(root.children,function(x,i){if(i===0||x.i
 function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var hero=document.querySelector('.content > .relative.overflow-hidden')||document.querySelector('.content > div');if(!hero||!hero.parentElement)return false;
  var root=hero.parentElement,w=document.createElement('div');w.id='bw-inline-aanbod';w.style.background='#F7F4EE';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';var h4=w.querySelector('h4');if(c[2])h4.textContent=c[2];else h4.parentNode.remove();
+ if(c[4]&&c[2]){var sub=document.createElement('p');sub.textContent=c[4][0];sub.style.cssText='font-size:15px;opacity:.75;margin:0';h4.parentNode.insertBefore(sub,h4);h4.classList.remove('mb-6');var tx=document.createElement('p');tx.textContent=c[4][1];tx.style.cssText='max-width:720px;margin:0 auto 28px;line-height:1.6';h4.parentNode.appendChild(tx)}
  fr=document.createElement('iframe');fr.title=c[2]||'Arrangement';fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
  fr.style.cssText='display:block;width:100%;border:0;height:900px;min-height:400px;background:transparent;overflow:hidden';
- window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(det?'&arrangement='+det+'&ids='+det+'&detail=1':(c[1]?'&ids='+c[1]:'')+(c[0]===B?'&filter=1':'')+(c[3]?'&typen='+encodeURIComponent(c[3]):'')));
- w.firstChild.appendChild(fr);root.insertBefore(w,hero.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
+ window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(det?'&arrangement='+det+'&ids='+det+'&detail=1':(c[1]?'&ids='+c[1]:'')+(c[0]===B?'&filter=1&sort=prijs':'')+(c[3]?'&typen='+encodeURIComponent(c[3]):'')));
+ // Intro- en programmablokken (zoals buswhisky.com) blijven boven het aanbod staan.
+ var na=hero;if(!det)while(na.nextElementSibling&&/altijd inbegrepen|voorbeeldprogramma/i.test(na.nextElementSibling.textContent||''))na=na.nextElementSibling;
+ w.firstChild.appendChild(fr);root.insertBefore(w,na.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
 window.addEventListener('message',function(e){if(!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
  if(m.lees&&S[m.lees]){location.href='/activiteiten/'+S[m.lees];return}
