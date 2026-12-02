@@ -74,6 +74,7 @@ window.__bwVbZet=function(fr,url){setTimeout(function(){try{laad(fr,url)}catch(e
 window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)return;var l=document.querySelectorAll('iframe');
  for(var i=0;i<l.length;i++){var f=l[i];if(f.contentWindow!==e.source||!f.__bwLokaal)continue;var u=String(m.bwEcht);
   if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget\?/.test(u))return;
+  try{if(m.waarom==='offerte'&&window.__bwVbProg&&window.matchMedia('(min-width:1024px)').matches){var q=new URL(u).searchParams,ar=q.get('arrangement');if(ar){window.__bwVbProg(ar,'Programma',q.get('category')||'',q.get('bwklik')||'');return}}}catch(x){}
   zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
 })();
 /* VISITBUS_REVIEWS_FOOTER_20261130 */
@@ -2073,7 +2074,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         '#bw-prog.open .bw-prog-doos{transform:none}' +
         '#bw-prog .bw-prog-kop{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#1a1a1a;color:#fff}' +
         '#bw-prog .bw-prog-kop span{font-size:15px;letter-spacing:.04em;text-transform:uppercase;font-weight:700}' +
-        '#bw-prog .bw-prog-dicht{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px}' +
+        '#bw-prog .bw-prog-dicht{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px;outline:none;box-shadow:none;border-radius:0;-webkit-appearance:none;appearance:none}#bw-prog .bw-prog-dicht:focus,#bw-prog .bw-prog-dicht:focus-visible{outline:none;box-shadow:none}#bw-prog .bw-prog-dicht:hover{opacity:.7}' +
         '#bw-prog .bw-prog-body{flex:1;overflow-y:auto;padding:0;overflow:hidden}' +
         '#bw-prog iframe{display:block;width:100%;border:0;height:100%;background:transparent}' +
         'html.bw-prog-open{overflow:hidden}';
@@ -2086,7 +2087,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       setTimeout(function () { try { o.remove(); } catch (x) {} }, 200);
       try { if (vorigeFocus && vorigeFocus.focus) vorigeFocus.focus(); } catch (x) {}
     }
-    function open(id, titel, cat) {
+    function open(id, titel, cat, klik) {
       css(); if (ov) sluit();
       vorigeFocus = document.activeElement;
       ov = document.createElement('div'); ov.id = 'bw-prog'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
@@ -2100,7 +2101,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
       try { ov.querySelector('.bw-prog-dicht').focus({ preventScroll: true }); } catch (x) {}
-      var u = ORI + '/reserveren/widget?category=' + (cat || 'vergaderingen') + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1';
+      var u = ORI + '/reserveren/widget?category=' + (cat || 'vergaderingen') + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1' + (klik ? '&bwklik=' + klik : '');
       fr.setAttribute('src', u); // echte widget: alleen die toont het volledige programma
 
     }
