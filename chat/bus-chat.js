@@ -11,5 +11,5 @@ import('https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@61a3b3f1/chat/bu
 // 22 nov 2026: geminificeerde kern (jsDelivr, 24 KB i.p.v. 52 KB over de lijn); lukt die niet, dan de volledige kern.
 // 1 dec 2026: jsDelivr @main liep uren achter. De kern laadt uit een vaste commit; de publicatieflow (zkFUopn4EMQN08am) zet
 // __busCoreSha automatisch na elke nieuwe kern. Lukt de vaste commit niet, dan @main als vangnet.
-var __busCoreSha = '14c2b01f', __busPin = 'https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@' + __busCoreSha + '/chat/';
+var __busCoreSha = '54cdd0ca', __busPin = 'https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@' + __busCoreSha + '/chat/';
 import(__busPin + 'bus-chat-core.min.js').catch(function (e) { console.warn('[BUS] vaste kern (min) mislukt', e); return import(__busPin + 'bus-chat-core.js'); }).catch(function (e) { console.warn('[BUS] vaste kern mislukt, @main laden', e); return import(__busBase + 'bus-chat-core.min.js?v=' + Math.floor(Date.now() / 3600000)); }).catch(function (e) { console.warn('[BUS] geminificeerde kern mislukt, volledige kern laden', e); return import(__busBase + 'bus-chat-core.js?v=' + Math.floor(Date.now() / 3600000)); }).catch(function (e) { console.error('[BUS] widget laden mislukt', e); });
