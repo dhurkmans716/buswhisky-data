@@ -136,12 +136,12 @@ var B='bedrijfsuitjes',V='vergaderingen';
 var KOP_BU=['Bekijk hier alle arrangementen','Je kunt online eenvoudig beschikbaarheid checken, een offerte aanvragen, de datum in optie nemen of meteen een reservering maken.'];
 // 2 dec 2026 (Dennis): /bedrijfsuitjes begint zoals buswhisky.com (video, intro, voorbeeldprogramma, dan het aanbod met deze kop);
 // Hele dag toont ALLE bedrijfsuitjes, ook met overnachting; bedrijfsuitjes standaard op prijs oplopend (sort=prijs).
-var P={'/bedrijfsuitjes':[B,'','Bedrijfsuitjes',TYP,KOP_BU],'/gratis-busvervoer':[B,'','Al onze bedrijfsuitjes',TYP],
+var P={'/bedrijfsuitjes':[B,'','',TYP],'/gratis-busvervoer':[B,'','Al onze bedrijfsuitjes',TYP],
 '/bedrijfsuitjes/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],'/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],
 '/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,'','Al onze bedrijfsuitjes',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/bedrijfsuitje-met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/weekendje-weg':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],'/bed-breakfast':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],
-'/vergaderen':[V,'','Onze vergaderarrangementen'],'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
+'/vergaderen':[V,'',''],'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
 '/heisessies-strategiedagen':[V,'17793283,17793235,17793261,17796664','Arrangementen voor heisessies en strategiedagen'],
 '/vergaderen-met-overnachting':[V,'17793235,17793261,17796664,17796744','Vergaderen met overnachting']};
 var S={18522570:'lunch-4x4-ecotrail-whiskytour',20327328:'lunch-laser-kleiduifschieten-whiskytour',19617961:'laser-kleiduifschieten-middag',19310420:'suppen-kanovaren-fluisterboot',
@@ -165,7 +165,7 @@ function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var h
  fr.style.cssText='display:block;width:100%;border:0;height:900px;min-height:400px;background:transparent;overflow:hidden';
  window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+c[0]+'&lang=nl&launcher=0&modal=1&inline=1'+(det?'&arrangement='+det+'&ids='+det+'&detail=1':(c[1]?'&ids='+c[1]:'')+(c[0]===B?'&filter=1&sort=prijs':'')+(c[3]?'&typen='+encodeURIComponent(c[3]):'')));
  // Intro- en programmablokken (zoals buswhisky.com) blijven boven het aanbod staan.
- var na=hero;if(!det)while(na.nextElementSibling&&/altijd inbegrepen|voorbeeldprogramma/i.test(na.nextElementSibling.textContent||''))na=na.nextElementSibling;
+ var na=hero;if(!det&&c[2])while(na.nextElementSibling&&/altijd inbegrepen|voorbeeldprogramma/i.test(na.nextElementSibling.textContent||''))na=na.nextElementSibling;
  w.firstChild.appendChild(fr);root.insertBefore(w,na.nextSibling);verberg(root);setTimeout(function(){verberg(root)},1500);return true}
 window.addEventListener('message',function(e){if(!fr||e.source!==fr.contentWindow)return;var m=e.data||{};if(!m.bwInline)return;
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
