@@ -2115,15 +2115,26 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     // Capture op window: gaat voor de document-handler van Rosegaar (booking-widget.js) die #reserveren-links naar de pop-up stuurt.
     window.addEventListener('click', function (e) {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      var a = e.target && e.target.closest ? e.target.closest('.bw-arr a[href*="arrangement="]') : null; if (!a) return;
+      // 2 dec 2026: ook de Offerte/Optie-knoppen op de arrangementpagina's (/vergaderen/<slug>, /bedrijfsuitjes/<slug>) openen op desktop de brede pop-up.
+      var a = e.target && e.target.closest ? e.target.closest('.bw-arr a[href*="arrangement="], a[href^="#reserveren"][href*="arrangement="][href*="bwklik="]') : null; if (!a) return;
       var mm = (a.getAttribute('href') || '').match(/[?&]arrangement=(\d+)/); if (!mm) return;
+      var hr = a.getAttribute('href') || '', kc = (hr.match(/[?&]category=([a-z]+)/) || [])[1] || '', kk = (hr.match(/[?&]bwklik=(optie|offerte)/) || [])[1] || '';
       var desktop = window.matchMedia('(min-width:1024px)').matches;
       meet(mm[1], desktop ? 'desktop' : 'mobiel');
       if (!desktop) return; // mobiel: gewone reserveerwidget, schermvullend
       e.preventDefault(); e.stopImmediatePropagation();
       var k = a.closest('.k'), h = k ? k.querySelector('h3') : null;
-      open(mm[1], h ? h.textContent.trim() : '');
+      open(mm[1], h ? h.textContent.trim() : '', kc, kk);
     }, true);
+    // 2 dec 2026: oude activiteitpagina's (/activiteiten/<slug>, titel "Product", canonical naar de backend) gaan naar de nieuwe arrangementpagina.
+    try {
+      var OUD = {'12-uurs-vergaderarrangement-alles-inclusief':'/vergaderen/12-uurs-vergaderarrangement','24-uurs-arrangement-1-pers-kamer-alles-inclusief':'/vergaderen/24-uurs-vergaderarrangement','32-uurs-arrangement-1-pers-kamer-alles-inclusief':'/vergaderen/32-uurs-vergaderarrangement','48-uurs-arrangement-1-pers-kamer-alles-inclusief':'/vergaderen/48-uurs-vergaderarrangement','56-uurs-arrangement-1-pers-kamer-alles-inclusief':'/vergaderen/56-uurs-vergaderarrangement','lunch-laser-kleiduifschieten-whiskytour':'/bedrijfsuitjes/4x4-ecotrail-lunch-laser-kleiduifschieten-tour','4x4-ecotrail-middag':'/bedrijfsuitjes/4x4-ecotrail-middag','4x4-ecotrail-whiskytour-pubquiz-middag':'/bedrijfsuitjes/4x4-ecotrail-tour-pubquiz-middag','4x4-ecotrail-kleiduifschieten-whiskygames':'/bedrijfsuitjes/4x4-ecotrail-kleiduifschieten-weilandgames','4x4-ecotrail-kleiduifschieten-suppen-kanovaren':'/bedrijfsuitjes/4x4-ecotrail-kleiduifschieten-suppen-kanovaren','winterse-dropping-pubquiz-overnachting':'/bedrijfsuitjes/winterse-dropping-pubquiz-overnachting','4x4-ecotrail-laser-kleiduifschieten-pubquiz-avond':'/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-pubquiz-avond','4x4-ecotrail-laserkleiduifschieten-tour-whiskystokerij-pubquiz-overnachting':'/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-tour-stokerij-pubquiz-overnachting','laser-kleiduifschieten-middag':'/bedrijfsuitjes/laser-kleiduifschieten-middag','4x4-ecotrail-laser-kleiduifschieten-whisky-middag':'/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-tour-middag','suppen-kanovaren-fluisterboot':'/bedrijfsuitjes/suppen-kanovaren-fluisterboot','summer-event':'/bedrijfsuitjes/summer-event','4x4-ecotrail-overnachting':'/bedrijfsuitjes/4x4-ecotrail-overnachting','4x4-ecotrail-avond':'/bedrijfsuitjes/4x4-ecotrail-avond','lunch-4x4-ecotrail-whiskytour':'/bedrijfsuitjes/lunch-4x4-ecotrail-tour','whisky-4x4-weekend':'/bedrijfsuitjes/4x4-tour-weekend','weekend-actief-in-brabant':'/bedrijfsuitjes/weekend-actief-in-brabant','suppen-kanovaren-fluisterboot-overnachting':'/bedrijfsuitjes/suppen-kanovaren-fluisterboot-overnachting','4x4-ecotrail-whiskytour-pubquiz-avond':'/bedrijfsuitjes/4x4-ecotrail-tour-pubquiz-avond','whisky-weilandgames':'/bedrijfsuitjes/weilandgames','weilandgames':'/bedrijfsuitjes/weilandgames','ontdekkingstocht-door-brabant':'/bedrijfsuitjes/ontdekkingstocht-door-brabant'};
+      var om = location.pathname.match(/^\/activiteiten\/([^\/]+)\/?$/);
+      if (om && OUD[om[1]]) location.replace(OUD[om[1]] + location.hash);
+      // Links naar die oude pagina's direct naar de nieuwe laten wijzen.
+      var vervang = function () { [].forEach.call(document.querySelectorAll('a[href*="/activiteiten/"]'), function (x) { var hm = (x.getAttribute('href') || '').match(/\/activiteiten\/([^\/?#]+)\/?$/); if (hm && OUD[hm[1]]) x.setAttribute('href', OUD[hm[1]]); }); };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', vervang); else vervang();
+    } catch (x) {}
   } catch (e) { try { console.warn('[BUS] kaart-programma visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_KAART_PROGRAMMA_20261201 =====
