@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120107);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120201);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -20,6 +20,9 @@ function meBron(){try{var m=JSON.parse(localStorage.getItem('bw-r-index')||'null
 function BOOT(A){try{
  var O=window.URLSearchParams,QS=new URL(A.echt).search;
  function P(i){if(i===undefined||i===''||i===location.search)i=QS;return new O(i)}P.prototype=O.prototype;try{Object.setPrototypeOf(P,O)}catch(e){}window.URLSearchParams=P;
+ // 2 dec 2026 (Dennis: Lees meer op mobiel deed niets): render.js leest new URL(location.href); in srcdoc is dat about:srcdoc, dus
+ // arrangement/detail vielen weg en de detailpagina toonde alleen de dichte tegel. Lees daarom de echte widget-URL.
+ var OU=window.URL;function NU(u,b){if(b===undefined&&String(u)===location.href&&/^about:/.test(location.href))u=A.echt;return b===undefined?new OU(u):new OU(u,b)}NU.prototype=OU.prototype;try{Object.setPrototypeOf(NU,OU)}catch(e){}window.URL=NU;
  function naar(extra,waarom){try{var u=new URL(A.echt);Object.keys(extra||{}).forEach(function(k){var v=extra[k];if(v==null||v==='')u.searchParams.delete(k);else u.searchParams.set(k,String(v))});parent.postMessage({bwEcht:u.href,waarom:waarom||''},'*')}catch(e){}}
  function vanUrl(x){var e={};try{var s=String(x),i=s.indexOf('?');new O(i>=0?s.slice(i).split('#')[0]:'').forEach(function(v,k){e[k]=v})}catch(err){}return e}
  window.__bwNav=function(x){naar(vanUrl(x),'nav');return true};
