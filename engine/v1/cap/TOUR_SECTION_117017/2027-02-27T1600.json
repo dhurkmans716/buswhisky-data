@@ -1,1 +1,1 @@
-{"capacity":24,"entries":{"kmt-20412885-W-2027-02-27":{"qty":6,"status":"CONFIRMED","owner":"KMT-20412885","source":"BASELINE","at":"2026-11-24T06:16:18.832Z"}}}
+{"capacity":24,"entries":{"kmt-20412885-W-2027-02-27":{"qty":6,"status":"CONFIRMED","owner":"KMT-20412885","source":"BASELINE","at":"2026-11-24T06:16:18.832Z"},"rest:af56b65a19349b80":{"qty":4,"status":"CONFIRMED","owner":"rest:af56b65a19349b80","source":"BASELINE","at":"2026-12-02T10:46:44.851Z"}}}
