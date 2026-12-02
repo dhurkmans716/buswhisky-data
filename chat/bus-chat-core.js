@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120203);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120204);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1539,6 +1539,9 @@ window.addEventListener('CookiebotOnConsentReady',function(){if(modal)hideNative
 // ===== FANZONE_AANMELDFORM_20261202 =====
 // 2 dec 2026 (Dennis): "invoervelden meteen op de site, zoals bij de nieuwsbrief". Eén aanmeldformulier voor de Bus Fanzone
 // (EUR 10 welkomsttegoed, bron=deel) dat zowel in de footer staat als in de fanzonelaag bij ?fanzone=1&aanmelden=1&bron=...
+// 2 dec 09:10 (Dennis): alleen voornaam, achternaam en mail (conversie); adres en telefoon vult de fan aan in de fanzone
+// ("Maak je profiel af" voordat tegoed gebruikt wordt). Nieuwe fan gaat meteen ingelogd de fanzone in (login uit het
+// antwoord van n8n, Deellink 10 nov); een bestaande fan krijgt zijn inloglink per mail.
 // Het formulier wordt in de browser gebouwd (geen n8n-run om het te tonen) en post rechtstreeks naar /webhook/fanzone-api;
 // buswhisky.com geldt daar als eigen origin, dus zonder formuliertoken. Straat en plaats vult PDOK in op postcode+huisnummer.
 (function () {
@@ -1551,7 +1554,7 @@ window.addEventListener('CookiebotOnConsentReady',function(){if(modal)hideNative
     s.textContent = '.bfa{--bfa-goud:#C7A225;--bfa-rand:rgba(255,255,255,.35);--bfa-veld:rgba(13,11,9,.55);--bfa-tekst:#fff}'
       + '.bfa.bfa-zone{--bfa-goud:#E3A857;--bfa-rand:#5A3B1E;--bfa-veld:#14110F;--bfa-tekst:#F3EBDD}'
       + '.bfa form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}'
-      + '@media(min-width:768px){.bfa:not(.bfa-zone) form{grid-template-columns:repeat(4,1fr)}}'
+      + '.bfa form{grid-template-columns:1fr}@media(min-width:768px){.bfa:not(.bfa-zone) form{grid-template-columns:1fr 1fr 1.3fr}}'
       + '.bfa .bfa-v{display:flex;flex-direction:column;gap:4px;min-width:0}'
       + '.bfa .bfa-v span,.bfa legend{font:500 13px/1.3 Inter,system-ui,sans-serif;color:var(--bfa-tekst);opacity:.9}'
       + '.bfa input[type=text],.bfa input[type=email],.bfa input[type=tel]{width:100%;box-sizing:border-box;height:46px;padding:0 12px;border-radius:8px;border:1px solid var(--bfa-rand);background:var(--bfa-veld);color:var(--bfa-tekst);font:16px/1.2 Inter,system-ui,sans-serif;outline:none}'
@@ -1586,32 +1589,11 @@ window.addEventListener('CookiebotOnConsentReady',function(){if(modal)hideNative
       + veld(p + 'vn', 'naam', 'Voornaam', 'text', 'autocomplete="given-name" maxlength="40"')
       + veld(p + 'an', 'achternaam', 'Achternaam', 'text', 'autocomplete="family-name" maxlength="60"')
       + veld(p + 'em', 'email', 'Mailadres', 'email', 'autocomplete="email" inputmode="email" maxlength="120"')
-      + veld(p + 'tel', 'telefoon', 'Telefoonnummer', 'tel', 'autocomplete="tel" inputmode="tel" maxlength="20"')
-      + veld(p + 'pc', 'postcode', 'Postcode', 'text', 'autocomplete="postal-code" maxlength="10"')
-      + veld(p + 'hn', 'huisnummer', 'Huisnummer', 'text', 'maxlength="10"')
-      + veld(p + 'st', 'straat', 'Straat', 'text', 'autocomplete="address-line1" maxlength="80"')
-      + veld(p + 'pl', 'plaats', 'Plaats', 'text', 'autocomplete="address-level2" maxlength="60"')
-      + jn('bezocht', 'Ben je al eens bij Bus geweest?') + jn('camper', 'Heb je een camper?')
       + '<p class="bfa-melding" role="status" hidden></p>'
       + '<button class="bfa-knop" type="submit">' + (o.knop || 'Word fan en krijg &euro; 10') + '</button>'
       + '<p class="bfa-klein">' + PRIV + '</p></form>';
     var f = root.querySelector('form'), m = root.querySelector('.bfa-melding'), k = root.querySelector('.bfa-knop');
     function $(n) { return f.querySelector('[name="' + n + '"]'); }
-    // PDOK: straat en plaats invullen
-    var pc = $('postcode'), hn = $('huisnummer'), st = $('straat'), pl = $('plaats'), tm = null, laatst = '';
-    function zoek() {
-      var pp = String(pc.value || '').toUpperCase().replace(/\s+/g, ''), h = String(hn.value || '').trim().match(/^\d+/);
-      if (!/^\d{4}[A-Z]{2}$/.test(pp) || !h) return; var key = pp + '|' + h[0]; if (key === laatst) return; laatst = key;
-      fetch('https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?fq=type:adres&rows=1&q=' + encodeURIComponent('postcode:' + pp + ' AND huisnummer:' + h[0]))
-        .then(function (r) { return r.json(); }).then(function (j) {
-          var d = j && j.response && j.response.docs && j.response.docs[0]; if (!d) return;
-          if (d.straatnaam && !st.dataset.zelf) st.value = d.straatnaam; if (d.woonplaatsnaam && !pl.dataset.zelf) pl.value = d.woonplaatsnaam;
-        }).catch(function () {});
-    }
-    function later() { clearTimeout(tm); tm = setTimeout(zoek, 350); }
-    pc.addEventListener('input', later); hn.addEventListener('input', later);
-    st.addEventListener('input', function () { st.dataset.zelf = st.value ? '1' : ''; });
-    pl.addEventListener('input', function () { pl.dataset.zelf = pl.value ? '1' : ''; });
     function meld(t) { m.textContent = t; m.hidden = !t; }
     function ga(e, d) { try { if (window.gtag) gtag('event', e, d || {}); } catch (x) {} }
     var gestart = false;
@@ -1620,20 +1602,25 @@ window.addEventListener('CookiebotOnConsentReady',function(){if(modal)hideNative
       e.preventDefault(); meld('');
       var leeg = [].slice.call(f.querySelectorAll('input[type=text],input[type=email],input[type=tel]')).filter(function (i) { return !String(i.value || '').trim(); });
       var mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String($('email').value || '').trim());
-      var radio = ['bezocht', 'camper'].filter(function (n) { return !f.querySelector('[name="' + n + '"]:checked'); });
-      if (leeg.length || radio.length) { meld('Vul alle velden in en kies bij beide vragen Ja of Nee, dan staat je € 10 klaar.'); (leeg[0] || f.querySelector('[name="' + radio[0] + '"]')).focus(); return; }
+      if (leeg.length) { meld('Vul je voornaam, achternaam en mailadres in, dan staat je € 10 klaar.'); leeg[0].focus(); return; }
       if (!mailOk) { meld('Vul een geldig mailadres in.'); $('email').focus(); return; }
       var b = new URLSearchParams(); b.set('actie', 'aanmelden'); b.set('bron', o.bron || 'deel'); b.set('k', '');
-      ['naam', 'achternaam', 'email', 'telefoon', 'postcode', 'huisnummer', 'straat', 'plaats'].forEach(function (n) { b.set(n, String($(n).value || '').trim()); });
-      b.set('bezocht', f.querySelector('[name="bezocht"]:checked').value); b.set('camper', f.querySelector('[name="camper"]:checked').value);
-      var tekst = k.innerHTML; k.disabled = true; k.textContent = 'Even geduld, je tegoed wordt klaargezet...';
+      ['naam', 'achternaam', 'email'].forEach(function (n) { b.set(n, String($(n).value || '').trim()); });
+      var tekst = k.innerHTML; k.disabled = true; k.textContent = 'Je fanzone wordt klaargezet...';
       fetch(API, { method: 'POST', credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: b.toString() })
         .then(function (r) { return r.json(); }).then(function (j) {
           if (j && j.ok) {
             ga('bw_fanzone_aanmelden', { bw_plek: o.plek || '' });
             var vn = String($('naam').value || '').trim().replace(/[<>&"]/g, '');
-            root.innerHTML = '<div class="bfa-klaar"><strong>Welkom bij Bus' + (vn ? ', ' + vn : '') + '!</strong>Check je mail: daarin staat de knop naar je fanzone met je € 10 tegoed. Zie je hem niet binnen een paar minuten, kijk dan even in je spam.</div>';
-            if (typeof o.klaar === 'function') o.klaar();
+            var tok = (j.login && /^[A-Za-z0-9_-]{30,80}$/.test(String(j.login))) ? String(j.login) : '';
+            if (tok && window.busFz && window.busFz.openFanzone) {
+              root.innerHTML = '<div class="bfa-klaar"><strong>Welkom bij Bus' + (vn ? ', ' + vn : '') + '!</strong>Je fanzone met je € 10 tegoed gaat open.</div>';
+              if (typeof o.klaar === 'function') o.klaar(true);
+              window.busFz.openFanzone({ login: tok });
+              return;
+            }
+            root.innerHTML = '<div class="bfa-klaar"><strong>' + (j.bestaand ? 'Je bent al fan' : 'Welkom bij Bus') + (vn ? ', ' + vn : '') + '!</strong>Check je mail: daarin staat de knop naar je fanzone. Zie je hem niet binnen een paar minuten, kijk dan even in je spam.</div>';
+            if (typeof o.klaar === 'function') o.klaar(false);
             return;
           }
           k.disabled = false; k.innerHTML = tekst;
@@ -1972,12 +1959,12 @@ window.addEventListener('CookiebotOnConsentReady',function(){if(modal)hideNative
     }
     var w = document.createElement('div'); w.className = 'bfz-lok';
     w.innerHTML = '<div class="bfz-lok-w"><div class="bfz-lok-kop"><div class="bfz-lok-logo">BUS WHISKY<span>FANZONE</span></div><button type="button" class="bfz-lok-x" aria-label="Sluiten">&times;</button></div>'
-      + '<h1>Word fan en krijg &euro; 10</h1><p class="bfz-lok-sub">Meld je aan als Bus-fan. Je krijgt &euro; 10 tegoed voor je volgende bezoek aan ons restaurant, de B&amp;B of een rondleiding, en je eigen flessenwand in de fanzone.</p>'
+      + '<h1>Word fan en krijg &euro; 10</h1><p class="bfz-lok-sub">Meld je aan als Bus-fan en ga meteen je fanzone in. Je krijgt &euro; 10 tegoed voor je volgende bezoek aan ons restaurant, de B&amp;B of een rondleiding, en je eigen flessenwand in de fanzone.</p>'
       + '<div class="bfz-lok-kaart"></div><p class="bfz-lok-log">Al fan? <a href="#" data-login>Log in op je fanzone</a></p></div>';
     ov.appendChild(w);
     w.querySelector('.bfz-lok-x').onclick = function () { sluit(); };
     w.querySelector('[data-login]').onclick = function (e) { e.preventDefault(); w.remove(); fr.style.display = ''; open({}); };
-    window.__busFzAanmeld(w.querySelector('.bfz-lok-kaart'), { zone: true, plek: 'link', bron: 'deel' });
+    window.__busFzAanmeld(w.querySelector('.bfz-lok-kaart'), { zone: true, plek: 'link', bron: 'deel', klaar: function (ingelogd) { if (ingelogd) { w.remove(); fr.style.display = ''; } } });
     try { if (window.gtag) gtag('event', 'bw_fanzone_aanmeldlink', { bw_bron: 'deel' }); } catch (e) {}
   }
   function aanmDirect(a) {
