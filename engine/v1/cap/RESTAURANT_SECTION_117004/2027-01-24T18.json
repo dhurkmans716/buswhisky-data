@@ -1,1 +1,1 @@
-{"capacity":60,"entries":{"co:CO-1795977579599-WDLC5L":{"qty":2,"status":"HOLD","expires_at":"2026-11-29T18:59:43.709Z","owner":"CO-1795977579599-WDLC5L","at":"2026-11-29T18:39:43.709Z"}}}
+{"capacity":60,"entries":{"npl-e5fd2228495c802b":{"qty":3,"status":"CONFIRMED","owner":"nappkin-handmatig","source":"BASELINE","at":"2026-12-02T06:01:53.989Z"}}}
