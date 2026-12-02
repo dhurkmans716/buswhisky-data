@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-02T06:32:15.248Z",
+  "gegenereerd": "2026-12-02T11:02:22.342Z",
   "bron": "vers",
   "arrangement": {
     "id": "17793235",
@@ -15,8 +15,8 @@
   "datums": [
     {
       "datum": "2026-12-02",
-      "beschikbaar": true,
-      "status": "beschikbaar"
+      "beschikbaar": false,
+      "status": "niet-beschikbaar"
     },
     {
       "datum": "2026-12-03",
