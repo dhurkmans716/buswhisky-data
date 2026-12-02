@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-01T05:00:45.726Z",
+  "gegenereerd": "2026-12-02T05:00:45.702Z",
   "schaal": 10,
   "arrangementen": [
     {
@@ -27,12 +27,36 @@
       "reviewsUrl": "reviews/18795159.json"
     },
     {
+      "id": "19617909",
+      "naam": "4x4 Ecotrail, Laser kleiduifschieten & Whisky | middag",
+      "score": 9,
+      "aantalBeoordelingen": 79,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/19617909.json"
+    },
+    {
+      "id": "19638837",
+      "naam": "4x4 Ecotrail, laserkleiduifschieten, tour whiskystokerij, pubquiz & overnachting",
+      "score": 8,
+      "aantalBeoordelingen": 79,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/19638837.json"
+    },
+    {
       "id": "19893479",
       "naam": "4x4 Ecotrail, Laser kleiduifschieten & Pubquiz | avond",
       "score": 7,
       "aantalBeoordelingen": 7,
       "aantalGastenboek": 3,
       "reviewsUrl": "reviews/19893479.json"
+    },
+    {
+      "id": "19893954",
+      "naam": "Winterse dropping, Pubquiz & overnachting",
+      "score": 7,
+      "aantalBeoordelingen": 5,
+      "aantalGastenboek": 0,
+      "reviewsUrl": "reviews/19893954.json"
     },
     {
       "id": "19972945",
