@@ -110,7 +110,7 @@ var ORI='https://buswhisky.com',fr=null;
 function verberg(root){[].forEach.call(root.children,function(x,i){if(i===0||x.id==='bw-inline-aanbod'||x.tagName==='STYLE'||x.tagName==='SCRIPT')return;var t=x.textContent||'';
  if(x.querySelector('.outings-slider-next,.swiper-container-outings')||x.querySelectorAll('a[href*="/activiteiten/"]').length>=2||/Wat voor uitje zoek je/i.test(t))x.style.display='none'})}
 function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var hero=document.querySelector('.content > .relative.overflow-hidden')||document.querySelector('.content > div');if(!hero||!hero.parentElement)return false;
- var root=hero.parentElement,w=document.createElement('div');w.id='bw-inline-aanbod';w.style.background='#F7F4EE';
+ var root=hero.parentElement,w=document.createElement('div');w.id='bw-inline-aanbod';w.style.background='#fff';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';w.querySelector('h4').textContent=c[2];
  fr=document.createElement('iframe');fr.title=c[2];fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
  fr.style.cssText='display:block;width:100%;border:0;height:900px;min-height:400px;background:transparent;overflow:hidden';
@@ -141,7 +141,7 @@ var P={'/bedrijfsuitjes':[B,'','Bedrijfsuitjes',TYP,KOP_BU],'/gratis-busvervoer'
 '/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,'','Al onze bedrijfsuitjes',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/bedrijfsuitje-met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/weekendje-weg':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],'/bed-breakfast':['bb','8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt','Onze B&B weekendarrangementen'],
-'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
+'/vergaderen':[V,'','Onze vergaderarrangementen'],'/vergaderarrangementen':[V,'','Onze vergaderarrangementen'],'/vergaderzalen':[V,'','Onze vergaderarrangementen'],
 '/heisessies-strategiedagen':[V,'17793283,17793235,17793261,17796664','Arrangementen voor heisessies en strategiedagen'],
 '/vergaderen-met-overnachting':[V,'17793235,17793261,17796664,17796744','Vergaderen met overnachting']};
 var S={18522570:'lunch-4x4-ecotrail-whiskytour',20327328:'lunch-laser-kleiduifschieten-whiskytour',19617961:'laser-kleiduifschieten-middag',19310420:'suppen-kanovaren-fluisterboot',
@@ -158,7 +158,7 @@ var ORI='https://buswhisky.com',fr=null;
 function verberg(root){[].forEach.call(root.children,function(x,i){if(i===0||x.id==='bw-inline-aanbod'||x.tagName==='STYLE'||x.tagName==='SCRIPT')return;var t=x.textContent||'';
  if(det?/\bpy-20\b/.test(x.className):(x.querySelector('.outings-slider-next,.swiper-container-outings')||x.querySelectorAll('a[href*="/activiteiten/"]').length>=2||/Wat voor uitje zoek je/i.test(t)))x.style.display='none'})}
 function bouw(){if(document.getElementById('bw-inline-aanbod'))return true;var hero=document.querySelector('.content > .relative.overflow-hidden')||document.querySelector('.content > div');if(!hero||!hero.parentElement)return false;
- var root=hero.parentElement,w=document.createElement('div');w.id='bw-inline-aanbod';w.style.background='#F7F4EE';
+ var root=hero.parentElement,w=document.createElement('div');w.id='bw-inline-aanbod';w.style.background='#fff';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';var h4=w.querySelector('h4');if(c[2])h4.textContent=c[2];else h4.parentNode.remove();
  if(c[4]&&c[2]){var sub=document.createElement('p');sub.textContent=c[4][0];sub.style.cssText='font-size:15px;opacity:.75;margin:0';h4.parentNode.insertBefore(sub,h4);h4.classList.remove('mb-6');var tx=document.createElement('p');tx.textContent=c[4][1];tx.style.cssText='max-width:720px;margin:0 auto 28px;line-height:1.6';h4.parentNode.appendChild(tx)}
  fr=document.createElement('iframe');fr.title=c[2]||'Arrangement';fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
