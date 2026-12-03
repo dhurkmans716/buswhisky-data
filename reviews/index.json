@@ -1,12 +1,20 @@
 {
-  "gegenereerd": "2026-12-02T05:00:45.702Z",
+  "gegenereerd": "2026-12-03T05:00:45.141Z",
   "schaal": 10,
   "arrangementen": [
+    {
+      "id": "18212800",
+      "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | avond",
+      "score": 8,
+      "aantalBeoordelingen": 148,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/18212800.json"
+    },
     {
       "id": "18522570",
       "naam": "Lunch | 4x4 ecotrail | Whiskytour",
       "score": 9,
-      "aantalBeoordelingen": 31,
+      "aantalBeoordelingen": 32,
       "aantalGastenboek": 8,
       "reviewsUrl": "reviews/18522570.json"
     },
@@ -49,14 +57,6 @@
       "aantalBeoordelingen": 7,
       "aantalGastenboek": 3,
       "reviewsUrl": "reviews/19893479.json"
-    },
-    {
-      "id": "19893954",
-      "naam": "Winterse dropping, Pubquiz & overnachting",
-      "score": 7,
-      "aantalBeoordelingen": 5,
-      "aantalGastenboek": 0,
-      "reviewsUrl": "reviews/19893954.json"
     },
     {
       "id": "19972945",
