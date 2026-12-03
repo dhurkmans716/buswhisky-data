@@ -1,0 +1,97 @@
+{
+  "gegenereerd": "2026-12-03T20:22:12.242Z",
+  "aantal": 15,
+  "aantalVisitbus": 10,
+  "reviews": [
+    {
+      "naam": "Ad Verkuylen",
+      "tekst": "We did tour the facility and it was super interesting and well put together.",
+      "datum": "2026-11-05",
+      "vb": true
+    },
+    {
+      "naam": "Benjamin Hebels",
+      "tekst": "Lovely diner and a tour, great whisky, beer and food. The whisky and beer are made in house, and the food is sources localy. Great and friendly service by Ursula and Mathijs, Fun, interesting and knowledgeable tour by Rik. It always tastes better close to the source.",
+      "datum": "2026-03-15",
+      "vb": false
+    },
+    {
+      "naam": "Vinyl Love",
+      "tekst": "Amazing place with tasty food make with love and awesome whisky made on spot. Also service is natural and helpfull So it makes me feel very good there :)",
+      "datum": "2025-06-08",
+      "vb": false
+    },
+    {
+      "naam": "Chiel van Ewijk",
+      "tekst": "Had an amazing tour, tasting, dinner and stay at Bus. Learned a lot and it was good fun too!",
+      "datum": "2024-03-10",
+      "vb": true
+    },
+    {
+      "naam": "Monika Herz",
+      "tekst": "We had a Tour of the Bus Whisky facilities, a 4 course menu and we stayed at their B&B. It was our first time tasting Dutch Whisky and we were impressed. The food was excellent and the B&B rooms were small and basic but clean. Also breakfast was very good. The staff is very friendly.",
+      "datum": "2024-02-28",
+      "vb": false
+    },
+    {
+      "naam": "SHM van Nuland",
+      "tekst": "Our experience at Bus Whisky was great! We enjoyed the weekend deal with tasty food and a guided tour of the distillery. The history and vision of the company alone is well worth the visit. Keep up the good work!",
+      "datum": "2022-12-19",
+      "vb": false
+    },
+    {
+      "naam": "willem ensbergen",
+      "tekst": "Fantastic tour, unique ambiance, relaxed people and good food. Will be coming back😊",
+      "datum": "2022-07-24",
+      "vb": true
+    },
+    {
+      "naam": "Rob Z",
+      "tekst": "Beautiful and relaxing location for a weekend of good food and drinks. Local products combined with some excellent cooking ensures a perfect diner and breakfast. Good choice of wines, beers and obviously the delicious whisky from BUS distillery. Rooms are basic and clean, staff is very friendly. We would absolutely recommend this location !!",
+      "datum": "2020-12-14",
+      "vb": false
+    },
+    {
+      "naam": "Madhur Bhargava",
+      "tekst": "Nice wedding venue. We were here to attend a friend's wedding. There is plenty of parking which already helps. The farm is plenty spacious to host a big dance/celebration floor. There are also rooms on-site for overnight stay.",
+      "datum": "2025-06-09",
+      "vb": true
+    },
+    {
+      "naam": "Chiel van Ewijk",
+      "tekst": "We had a great time. Authentic place. Sustainable and craft products.",
+      "datum": "2024-03-10",
+      "vb": true
+    },
+    {
+      "naam": "Marvin Ranzijn",
+      "tekst": "We (BluePrint Automation) are very satisfied. The 4x4 Ecotrail activity was great fun and afterwards we enjoyed a delicious BBQ. This location is definitely recommended if you want to have a nice day/evening with your team or department. The rooms are small, but fine if you want to stay for 1 night.",
+      "datum": "2023-11-01",
+      "vb": true
+    },
+    {
+      "naam": "patheesen",
+      "tekst": "Great venue for a wedding, it’s an all in one option. Everything was well taken care of.",
+      "datum": "2023-04-16",
+      "vb": true
+    },
+    {
+      "naam": "marianne faro",
+      "tekst": "Nice venue for a meeting with overnight stay. Meeting room is different than the one-size-fits-all versions: with a fireplace and a couch. For food we had the bbq that we could make ourselves. Pubquiz included. Rooms ok for 1 night.",
+      "datum": "2022-11-12",
+      "vb": true
+    },
+    {
+      "naam": "Daniel Martin",
+      "tekst": "Used for the day for an offsite work function. Unique and great location that really allowed the team to focus and collaborate. Some different team building actives vs. the norm, highlight of which was a fascinating walking talking tour of the venue with the owner, a real entrepreneur full of resilience. Would definitely use again!",
+      "datum": "2022-07-20",
+      "vb": true
+    },
+    {
+      "naam": "Vinay Simha",
+      "tekst": "Fantastic venue for business and team outing. Stay here with team building activities are highly recommended. Vegan options do not exist..But, don't hesitate to request. Beautiful & scenic farms around this place. All in all - ' home away from home' ☺️👍",
+      "datum": "2018-07-01",
+      "vb": true
+    }
+  ]
+}
