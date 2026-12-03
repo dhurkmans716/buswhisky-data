@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-11-30T05:00:15.944Z",
+  "gegenereerd": "2026-12-03T11:08:11.804Z",
   "arrangement": {
     "id": "17793261",
     "naam": "32-uurs arrangement (1 pers. kamer) alles inclusief"
@@ -7,10 +7,10 @@
   "beoordeling": {
     "score": 8,
     "schaal": 10,
-    "aantalBeoordelingen": 604
+    "aantalBeoordelingen": 632
   },
   "deelscores": {
-    "Algehele verzorging": 8.6,
+    "Algehele verzorging": 8.5,
     "Ontbijt/lunch/diner": 8.4,
     "Vriendelijkheid bediening": 8.9,
     "Inrichting kamer": 7.4,
@@ -18,9 +18,17 @@
     "Comfort bed": 7.5,
     "Comfort douche": 7.1,
     "Algemene oordeel": 8.2,
-    "Aantal metingen": 572
+    "Aantal metingen": 598
   },
   "gastenboek": [
+    {
+      "datum": "30 november",
+      "naam": "KC De Aventurijn",
+      "aantalPersonen": 40,
+      "cijfer": 8,
+      "tekst": "Wat een fijne plek om samen twee dagen te werken en vooral ook met elkaar te verbinden. De locatie droeg echt bij aan de sfeer van deze studie-tweedaagse. De rust, de fijne ruimtes en de gastvrijheid maakten dat we even uit de dagelijkse hectiek konden stappen en alle ruimte hadden om met elkaar in gesprek te gaan. Een plek die niet alleen praktisch goed verzorgd was, maar ook bijdroeg aan de inspiratie, ontspanning en het samen zijn. We kijken met veel plezier terug op deze twee dagen!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-KC-De-Aventurijn-20329745"
+    },
     {
       "datum": "16 november",
       "naam": "Jeroen Bosch Ziekenhuis",
@@ -172,14 +180,6 @@
       "cijfer": 6,
       "tekst": "Mooie rustige plek waar je met je team zowel de ruimte hebt om inhoudelijk aan de slag te gaan als elkaar op een informele manier te leren kennen. Jammer dat niet alle wensen die wel besproken waren bij de reservering goed zijn doorgekomen waardoor we zelf flexibel met ons tijdschema om moesten gaan.",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Stroomm-20150984"
-    },
-    {
-      "datum": "6 november",
-      "naam": "Politie eenheid Rotterdam",
-      "aantalPersonen": 14,
-      "cijfer": 8,
-      "tekst": "Mooie rustige en relaxte omgeving om een paar \"heidagen\" te hebben met je team. Verzorging is prima, eten is goed en meer dan voldoende, het was schoon en eigenlijk was aan alles gedacht. Zo niet dan was het met een vraag opgelost.",
-      "referentieUrl": "https://www.heischehoeve.com/referenties-Politie-eenheid-Rotterdam-20178587"
     }
   ],
   "bron": "https://www.heischehoeve.com/vergaderlocatie-32_uurs_arrangement_(1_pers._kamer)_alles_inclusief"
