@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120305);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120306);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -79,6 +79,27 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
   try{if(m.waarom==='offerte'&&window.__bwVbProg&&window.matchMedia('(min-width:1024px)').matches){var q=new URL(u).searchParams,ar=q.get('arrangement');if(ar){window.__bwVbProg(ar,'Programma',q.get('category')||'',q.get('bwklik')||'');return}}}catch(x){}
   zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
 })();
+/* VISITBUS_CAMPER_20261203 */
+// 3 dec 2026 (Dennis: "zorg dat mensen op deze pagina meerdere dagen kunnen reserveren zoals ook op buswhisky.com"). Op visitbus.nl
+// openen links naar #camperplaats (en ?open=camperplaats) dezelfde camperkalender als op buswhisky.com (hele periode, camperflow),
+// in een pop-up in de visitbus-huisstijl (rechte hoeken).
+(function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window||window.__camperPopup)return;window.__camperPopup=true;
+var CAL='https://dhurkmans716.github.io/camper/camper-kalender_2.html',modal,frame;
+var css='#camperplaats-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:2147483647;display:none;align-items:center;justify-content:center;padding:16px}'
++'#camperplaats-modal .cp-box{position:relative;width:100%;max-width:960px;height:90vh;background:#fff;border-radius:0;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}'
++'#camperplaats-modal iframe{border:0;width:100%;height:100%;display:block}'
++'@media(max-width:600px){#camperplaats-modal{padding:0}#camperplaats-modal .cp-box{max-width:none;width:100%;height:100vh;height:100dvh}}';
+function taal(){var l=(document.documentElement.lang||'nl').toLowerCase().slice(0,2);return(l==='en'||l==='de')?l:'nl'}
+function bouw(){var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);modal=document.createElement('div');modal.id='camperplaats-modal';modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');
+ var box=document.createElement('div');box.className='cp-box';frame=document.createElement('iframe');frame.title='Camperplaats reserveren';box.appendChild(frame);modal.appendChild(box);document.body.appendChild(modal);
+ modal.addEventListener('click',function(e){if(e.target===modal)dicht()})}
+function open(){if(!modal)bouw();var l=taal(),u=CAL+'?embed=1'+(l!=='nl'?'&lang='+l:'');if(frame.getAttribute('data-loaded')!==u){frame.src=u;frame.setAttribute('data-loaded',u)}modal.style.display='flex';document.body.style.overflow='hidden'}
+function dicht(){if(modal){modal.style.display='none';document.body.style.overflow=''}}
+window.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('.open-camperplaats,a[href="#camperplaats"],a[href$="#camperplaats"]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();open()},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')dicht()});
+window.addEventListener('message',function(e){if(e&&e.data==='camper-close')dicht()});
+function auto(){var go=false;try{if(location.hash==='#camperplaats')go=true;if(new URLSearchParams(location.search).get('open')==='camperplaats')go=true}catch(e){}if(go){open();try{history.replaceState(null,'',location.pathname)}catch(e){}}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',auto);else auto();})();
 /* VISITBUS_REVIEWS_FOOTER_20261130 */
 // 30 nov 2026 (Dennis: visitbus.nl alcoholneutraal, nooit de naam De Heische Hoeve). Google-reviews op visitbus.nl die een drankje
 // of de oude naam noemen worden niet getoond (de tekst van een gast passen we niet aan); is er geen review over, dan verdwijnt het
@@ -184,7 +205,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window)return;
 var ORI='https://buswhisky.com',pad=location.pathname.replace(/\/+$/,'')||'/';
 var M={'/meer-bij-bus':[['rondleidingen','tours','42SA1mn,79BAxWL,R9QCpTf','Rondleidingen'],['workshops','tours','8qDW2f7,VQqxkyQ,PW7hBwF','Workshops stoken']],
-'/camperplaatsen':[[null,'bb','VfVGRnM','Camping Culinair']]};
+'/camperplaatsen':[['camping-culinair','bb','VfVGRnM','Camping Culinair']]};
 var L=M[pad];if(!L)return;var frs=[];
 function blok(s){var w=document.createElement('div');w.className='bw-inline-sectie';w.style.background='#F7F4EE';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';w.querySelector('h4').textContent=s[3];
