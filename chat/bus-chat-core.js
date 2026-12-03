@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120306);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120307);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2177,6 +2177,20 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] oker visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_OKER_20261203 =====
+// ===== VISITBUS_HOME_ZOEK_20261203 (3 dec 2026, Dennis: "zoekformulier weg" op de homepage) =====
+// Het Rosegaar-zoekformulier "Ik ben op zoek naar" (form x-data=outingsForm) staat vast in het sjabloon van de homepage
+// en is niet via WordPress of Drive-R uit te zetten; op visitbus.nl/ verbergen we het.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || document.getElementById('bw-vb-homezoek')) return;
+    var p = location.pathname.replace(/\/+$/, '');
+    if (p !== '' && p !== '/nl') return;
+    var s = document.createElement('style'); s.id = 'bw-vb-homezoek';
+    s.textContent = 'html body form[x-data^="outingsForm"]{display:none!important}';
+    (document.head || document.documentElement).appendChild(s);
+  } catch (e) { try { console.warn('[BUS] homezoek visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_HOME_ZOEK_20261203 =====
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
