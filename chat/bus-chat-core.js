@@ -204,8 +204,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 // eigen sectie (ankers #rondleidingen en #workshops blijven werken); theatershow blijft zoals hij is. Pop-up verandert niet.
 (function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window)return;
 var ORI='https://buswhisky.com',pad=location.pathname.replace(/\/+$/,'')||'/';
-var M={'/meer-bij-bus':[['rondleidingen','tours','42SA1mn,79BAxWL,R9QCpTf','Rondleidingen'],['workshops','tours','8qDW2f7,VQqxkyQ,PW7hBwF','Workshops stoken']],
-'/camperplaatsen':[['camping-culinair','bb','VfVGRnM','Camping Culinair']]};
+var M={'/meer-bij-bus':[['rondleidingen','tours','42SA1mn,79BAxWL,R9QCpTf','Rondleidingen'],['workshops','tours','8qDW2f7,VQqxkyQ,PW7hBwF','Workshops stoken']]};
+// 3 dec 2026 (Dennis): Camping Culinair op /camperplaatsen is een eigen sfeerblok met reserveerknop, geen widgettegel meer.
 var L=M[pad];if(!L)return;var frs=[];
 function blok(s){var w=document.createElement('div');w.className='bw-inline-sectie';w.style.background='#F7F4EE';
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';w.querySelector('h4').textContent=s[3];
