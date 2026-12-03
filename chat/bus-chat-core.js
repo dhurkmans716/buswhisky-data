@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120204);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120301);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2138,6 +2138,20 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] kaart-programma visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_KAART_PROGRAMMA_20261201 =====
+// ===== VISITBUS_OKER_20261203 (3 dec 2026, Dennis: "huisstijl hard bewaakt") =====
+// Op visitbus.nl krijgen de vaste knoppen (Reserveren, cadeaubon, chat) dezelfde oker als de knoppen Offerte en Optie
+// (#c68828, theme-primary van de site), met witte tekst en iconen. buswhisky.com houdt zijn eigen goud.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || document.getElementById('bw-vb-oker')) return;
+    var s = document.createElement('style'); s.id = 'bw-vb-oker';
+    s.textContent = 'html body #booking-widget .bw-launchers button,html body #bwChatKnop,html body #n8n-chat .chat-window-toggle{background:#c68828!important;background-color:#c68828!important;color:#fff!important}' +
+      'html body #booking-widget .bw-launchers button:hover,html body #bwChatKnop:hover,html body #n8n-chat .chat-window-toggle:hover{background:#a8721f!important;background-color:#a8721f!important;color:#fff!important}' +
+      'html body #booking-widget .bw-spinner{border-top-color:#c68828!important}';
+    (document.head || document.documentElement).appendChild(s);
+  } catch (e) { try { console.warn('[BUS] oker visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_OKER_20261203 =====
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
