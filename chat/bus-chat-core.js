@@ -346,7 +346,7 @@ var __busChatModule = import('https://cdn.jsdelivr.net/npm/@n8n/chat@1.44.7/dist
   function bwGa4(naam, ms, extra) {
     try {
       var g = typeof window.gtag === 'function' ? window.gtag : function () { (window.dataLayer = window.dataLayer || []).push(arguments); };
-      var p = { send_to: 'G-0S69HE9T00', value: Math.max(0, Math.round(ms)), bw_ms: Math.max(0, Math.round(ms)), bw_klasse: bwKlasse(ms), bw_toestel: /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'iOS' : /Android/.test(navigator.userAgent) ? 'Android' : /Windows/.test(navigator.userAgent) ? 'Windows' : /Mac OS/.test(navigator.userAgent) ? 'Mac' : 'overig', bw_build: String(window.__busBuild || '') };
+      var p = { value: Math.max(0, Math.round(ms)), bw_ms: Math.max(0, Math.round(ms)), bw_klasse: bwKlasse(ms), bw_toestel: /iPhone|iPad|iPod/.test(navigator.userAgent) ? 'iOS' : /Android/.test(navigator.userAgent) ? 'Android' : /Windows/.test(navigator.userAgent) ? 'Windows' : /Mac OS/.test(navigator.userAgent) ? 'Mac' : 'overig', bw_build: String(window.__busBuild || '') };
       for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) p[k] = extra[k];
       g('event', naam, p);
     } catch (e) {}
@@ -2064,7 +2064,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     window.__bwVbKaartProg = 1;
     var ORI = 'https://buswhisky.com', ov = null, fr = null, doos = null, vorigeFocus = null;
     function meet(id, apparaat) {
-      var p = { send_to: 'G-0S69HE9T00', content_id: id || '', content_type: 'vergaderingen', apparaat: apparaat };
+      var p = { content_id: id || '', content_type: 'vergaderingen', apparaat: apparaat };
       try { if (typeof window.gtag === 'function') window.gtag('event', 'bw_programma_open', p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', 'bw_programma_open', p)); } catch (x) {}
     }
     function css() {
@@ -2152,7 +2152,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var m = e.data || {}; if (!m.bwConversie) return;
       if (!/^https:\/\/(www\.)?buswhisky\.com$/.test(e.origin) && e.origin !== 'null') return;
       var sleutel = m.bwConversie + '|' + m.id + '|' + Math.floor(Date.now() / 10000); if (gemeld[sleutel]) return; gemeld[sleutel] = 1;
-      var p = { send_to: 'G-0S69HE9T00', bron: 'bus-widget', soort: m.bwConversie, content_category: m.cat || '', content_id: m.id || '', aantal_personen: m.pax || 0 };
+      var p = { bron: 'bus-widget', soort: m.bwConversie, content_category: m.cat || '', content_id: m.id || '', aantal_personen: m.pax || 0 };
       try { if (typeof window.gtag === 'function') window.gtag('event', 'vraag_offerte_aan', p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', 'vraag_offerte_aan', p)); } catch (x) {}
       try { (window.dataLayer = window.dataLayer || []).push({ event: 'bus_me_' + m.bwConversie, bus_category: m.cat || '', bus_product_id: m.id || '', bus_pax: m.pax || null }); } catch (x) {}
       try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_category: m.cat || '' }); } catch (x) {}
