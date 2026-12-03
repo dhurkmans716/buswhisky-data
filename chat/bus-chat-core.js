@@ -211,12 +211,14 @@ function blok(s){var w=document.createElement('div');w.className='bw-inline-sect
  w.innerHTML='<div class="container pt-16 pb-16"><div class="text-center"><h4 class="py-4 mb-6"></h4></div></div>';w.querySelector('h4').textContent=s[3];
  var fr=document.createElement('iframe');fr.title=s[3];fr.setAttribute('scrolling','no');fr.setAttribute('allow','payment');
  fr.style.cssText='display:block;width:100%;border:0;height:700px;min-height:300px;background:transparent;overflow:hidden';
- window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+s[1]+'&lang=nl&launcher=0&modal=1&inline=1&ids='+s[2]);w.firstChild.appendChild(fr);frs.push(fr);return w}
+ window.__bwVbZet(fr,ORI+'/reserveren/widget?category='+s[1]+'&lang=nl&launcher=0&modal=1&inline=1&ids='+s[2]);fr.__bwCat=s[1];w.firstChild.appendChild(fr);frs.push(fr);return w}
 function bouw(){if(document.querySelector('.bw-inline-sectie'))return true;var ct=document.querySelector('.content');if(!ct||!ct.children.length)return false;
  var ok=false;L.forEach(function(s){var w=blok(s);if(s[0]){var o=document.getElementById(s[0]);if(!o)return;var t=o;while(t.parentElement&&t.parentElement!==ct)t=t.parentElement;if(t.parentElement!==ct)return;
   o.removeAttribute('id');w.id=s[0];ct.insertBefore(w,t);t.style.display='none';ok=true}else{var h=ct.querySelector(':scope > .relative.overflow-hidden')||ct.firstElementChild;ct.insertBefore(w,h.nextSibling);ok=true}});
  if(ok&&location.hash){var a=document.getElementById(location.hash.slice(1));if(a)setTimeout(function(){window.scrollTo({top:a.getBoundingClientRect().top+window.scrollY-90})},300)}return ok}
 window.addEventListener('message',function(e){var fr=null;frs.forEach(function(f){if(f.contentWindow===e.source)fr=f});if(!fr)return;var m=e.data||{};if(!m.bwInline)return;
+ // 3 dec 2026 (Dennis): tegels op /meer-bij-bus en /camperplaatsen openen op desktop de brede pop-up, net als B&B en M&E.
+ if(m.lees&&window.__bwVbProg&&window.matchMedia('(min-width:1024px)').matches){window.__bwVbProg(String(m.lees),m.titel||'Programma',fr.__bwCat||'',m.klik||'');return}
  if(m.h>200)fr.style.height=Math.ceil(m.h)+'px';
  if(typeof m.top==='number'){var y=fr.getBoundingClientRect().top+window.scrollY+m.top-110;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}});
 function start(){if(bouw())return;var n=0,iv=setInterval(function(){if(bouw()||++n>40)clearInterval(iv)},250)}
