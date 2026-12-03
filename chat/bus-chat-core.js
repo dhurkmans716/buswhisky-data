@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120308);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120309);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2204,6 +2204,66 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] tegels visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_TEGELS_GELIJK_20261203 =====
+// ===== VISITBUS_REVIEWS_POSITIEF_20261203 (3 dec 2026, Dennis: "alleen positieve reviews"; Havé-Digitap, Eindhoven Airport en LEXCOM weg) =====
+// Het Google-reviewblok op visitbus.nl toont 3 willekeurige reviews uit Drive-R (daar hebben we geen rechten). Hier tonen we alleen
+// positieve reviews zonder drank of de oude naam; reviews van de uitgesloten afzenders en met een minpunt vallen weg. Blijven er
+// minder dan 3 over, dan halen we (max 3x, zonder n8n) dezelfde pagina opnieuw op voor andere reviews en vullen we aan.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || window.__bwVbReviews) return;
+    window.__bwVbReviews = true;
+    var UIT = /hav[eé]\s*-?\s*digitap|eindhoven\s*airport|lexcom/i;
+    var NEE = /heische\s*hoeve|whisky|wisky|bier|wijn|proe[fv]|borrel|drank|cocktail|\bgin\b|tappen|shot|alcohol|dorstvlegel/i;
+    var MIN = /min-?\s*punt|minpunt|vlekken|hygi|koud|jammer|helaas|teleur|minder|slecht|klacht|matig|enigszins|kraak|vies|vuil|lawaai|te duur|niet (goed|schoon|lekker|warm)|maar\b|echter|wel erg/i;
+    var POS = ['border-gray-800 lg:pr-20 lg:border-r-2', 'border-gray-800 lg:px-20 lg:border-r-2', 'border-gray-800 lg:pl-20'];
+    function grids(doc) {
+      var out = [];
+      [].forEach.call(doc.querySelectorAll('h2,h3,h4'), function (h) {
+        if (!/op google/i.test(h.textContent || '')) return;
+        var c = h.closest('.container'); var g = c && c.querySelector('.grid');
+        if (g) out.push(g);
+      });
+      return out;
+    }
+    function info(it) {
+      var t = (it.querySelector('h5') || it).textContent || '';
+      var a = ((it.querySelector('div') || {}).textContent || '').trim();
+      return { t: t, a: a, ok: !!t.trim() && !UIT.test(a) && !UIT.test(t) && !NEE.test(t.replace(/Bus Whisky/gi, '')) && !NEE.test(a) && !MIN.test(t) };
+    }
+    function zet(g, items) {
+      while (g.firstChild) g.removeChild(g.firstChild);
+      items.slice(0, 3).forEach(function (it, i) { it.className = POS[i] || POS[2]; it.style.display = ''; g.appendChild(it); });
+      var sec = g.closest('.bg-black') || g.closest('.container');
+      if (sec) sec.style.display = items.length ? '' : 'none';
+    }
+    function run() {
+      var gs = grids(document); if (!gs.length) return;
+      gs.forEach(function (g) {
+        var goed = [], gezien = {};
+        [].slice.call(g.children).forEach(function (it) { var i = info(it); gezien[i.a] = 1; if (i.ok) goed.push(it); });
+        zet(g, goed);
+        if (goed.length >= 3) return;
+        var poging = 0;
+        (function haal() {
+          if (goed.length >= 3 || poging >= 3) { zet(g, goed); return; }
+          poging++;
+          fetch(location.pathname + '?bwr=' + Date.now() + poging, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (html) {
+            var d = new DOMParser().parseFromString(html, 'text/html');
+            grids(d).forEach(function (g2) {
+              [].slice.call(g2.children).forEach(function (it) {
+                var i = info(it); if (gezien[i.a]) return; gezien[i.a] = 1;
+                if (i.ok && goed.length < 3) goed.push(document.importNode(it, true));
+              });
+            });
+            zet(g, goed); haal();
+          }).catch(function () { zet(g, goed); });
+        })();
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true }); else run();
+  } catch (e) { try { console.warn('[BUS] reviews visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_REVIEWS_POSITIEF_20261203 =====
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
