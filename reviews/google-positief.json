@@ -1,2850 +1,3170 @@
 {
-  "gegenereerd": "2026-12-03T20:24:37.610Z",
-  "aantal": 474,
-  "aantalVisitbus": 225,
+  "gegenereerd": "2026-12-03T20:30:15.066Z",
+  "aantal": 452,
+  "aantalVisitbus": 158,
   "reviews": [
     {
       "naam": "Bert Kuijpers",
       "tekst": "Rondleiding gehad Goed verzorgd Veel geleerd over de geschiedenis van Bus en het distilleren van whisky",
       "datum": "2026-11-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Stan De Groot",
       "tekst": "Ontzettend genoten van onze overnachting plus rondleiding en avondeten. De whisky is erg lekker en het verhaal erachter is ook ontzettend interessant. Het personeel is ontzettend vriendelijk en doen ook met passie hun best.",
       "datum": "2026-11-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Denise Tump",
       "tekst": "Heel fijn gegeten. 2 personen met verschillende allergieën en dat werd makkelijk aangepast. Leuk gepresenteerd en lekkere gerechten. De whisky proeverij was ook top",
       "datum": "2026-11-22",
+      "nl": true,
       "vb": false
-    },
-    {
-      "naam": "Sanna Millenaar",
-      "tekst": "Super leuke ervaring, enthousiaste gids en heerlijk gegeten, top bediening en heerlijk ontbijt, kamers zijn erg klein en erg gehorig",
-      "datum": "2026-11-19",
-      "vb": true
     },
     {
       "naam": "Charles Webster",
       "tekst": "Pure gezelligheid, heerlijk eten en drinken en geweldig vriendelijk personeel. Helemaal top.",
       "datum": "2026-11-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Kees de Jong",
       "tekst": "Geweldig! (Ook speciaalbieren staan op de kaart). Geweldig diner gehad helemaal top . En natuurlijk heerlijke whisky's mogen proeven. Dit is echt een aanrader!",
       "datum": "2026-11-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Annelies Eveleens",
       "tekst": "Wij hadden een rondleiding ,5 gangen diner, en overnachting geboekt. Rondleiding met Willem was erg leuk. Hij praat met veel passie en humor over de Whisky. Het Restaurant is super gezellig ingericht, Ursela en Lars geven super vriendelijke service. Al met al het is echt een aanrader voor lekker te genieten en Whisky te proeven. Prachtig bedrijf",
       "datum": "2026-11-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ad Verkuylen",
       "tekst": "We did tour the facility and it was super interesting and well put together.",
       "datum": "2026-11-05",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Wouter",
       "tekst": "Super leuke rondleiding gehad bij Bus Whisky. Deze rondleiding werd gedaan door Owen. Owen die was erg enthousiast en betrok de groep goed bij het distileerproces! Voor ons een 10/10!",
       "datum": "2026-10-31",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Kevin van Hout",
       "tekst": "Geweldige ervaring, van ontvangst tot vertrek ons echt vermaakt! Lekker gegeten en fijne sfeer.",
       "datum": "2026-10-29",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "jolwn",
       "tekst": "Wat een beleving! De rondleiding, de proeverij, het eten, in een woord: geweldig. De B en B kamer was eenvoudig, knus en schoon.",
       "datum": "2026-10-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Maickel Lelieveld",
       "tekst": "Een unieke en verrassend leuke ervaring! De locatie is prachtig en de rondleiding erg interessant, zelfs als je eigenlijk helemaal geen whiskyliefhebber bent. 😄 Wij begonnen met een gave 4x4 Eco Trail, waarna we zelf pizza’s mochten maken en bakken. Alles was gezellig geregeld en het personeel maakte er echt iets leuks van. Een geslaagd personeelsfeest op een bijzondere locatie! 🍕🚙🥃",
       "datum": "2026-10-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Gérard Kostelijk",
       "tekst": "Leuk om eens te zien hoe je Whisky maakt ! Bus Whisky Distillers hebben ook een goed restaurant. Goede smaken. De winkel van Bus Whisky Distillers is mooi ingericht en er zijn voldoende verschilllende whiskys te koop ;-)",
       "datum": "2026-10-14",
+      "nl": true,
       "vb": false
-    },
-    {
-      "naam": "Marco van der Lucht",
-      "tekst": "Leuke lokatie. Leuke rondleiding. Goeie uitleg. Mooi verhaal. Aanrader om te doen. Helemaal met een 3,4 of 5 gangen menu in het restaurant. Na het eten 10 meter lopen naar je kleine kamer waar alles aanwezig is.",
-      "datum": "2026-10-13",
-      "vb": true
     },
     {
       "naam": "Annick D",
       "tekst": "Heel leuke plaats om met de camper te bezoeken. Er zijn ook kamers beschikbaar. Super leuke rondleing en lekker eten!",
       "datum": "2026-10-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "johan in het groen",
       "tekst": "Heerlijk weekendje met de camper. heerlijk gegeten. Gastvrij ontvangen . Super heren.",
       "datum": "2026-10-03",
-      "vb": true
-    },
-    {
-      "naam": "ernst van der weerd",
-      "tekst": "Voor de tweede keer ook nog zeer interessant. Van mij zou de groep tijdens de rondleiding wat kleiner mogen en de proeverij wat groter 😉. Diner is geweldig, met whisky pairing top! Voor liefhebbers.",
-      "datum": "2026-09-11",
-      "vb": false
-    },
-    {
-      "naam": "Oliver Heinemann",
-      "tekst": "WoMo auf einem der mehr als 20 Plätze geparkt! Top Strom, Ver- und Entsorgung👍 Destilleriebesuch gut organisiert. Internetseite in verschiedenen Sprachen 👍 Einziger kleiner Wehrmutstropfen: Guide hat nur in Holländisch die Destillerieprozesse erklärt. Aber das ist okay. Es ist ein lokaler Erzeuger. Passt!",
-      "datum": "2026-09-09",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Larissa Zeldenrijk",
       "tekst": "Wat een geweldige locatie is dit. Twee nachten gebleven eerste avond de rondleiding en 5 gangendiner gehad. Heerlijk echt dikke pluim en de rondleiding heel interessant en super leuk vertelt.",
       "datum": "2026-09-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Nick Drenthe",
       "tekst": "Heel leuk concept, lekkere whisky, lekker eten en leuke mensen. Je kunt echt merken dat het team van Bus gepassioneerd bezig is met hun producten",
       "datum": "2026-09-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Familie van den Boomen",
       "tekst": "Leuke locatie, leuke rondleiding en heerlijk gegeten",
       "datum": "2026-09-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Chris Decaluwé",
       "tekst": "Wij hebben een nacht verbleven op de camping en werden bediend aan de deur. Een heel lekker menu op basis van whisky 😋 vooraf hebben we de distellerie bezocht met de mogelijkheid om whisky aan te kopen. Een gezellige en sfeervolle beleving !",
       "datum": "2026-09-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Brigitte Bouts",
       "tekst": "Een geweldige ervaring, alles klopt. De rondleiding, duurzaamheid, proeverij, diner, kamers, ontbijt. Gastvrijheid we hebben genoten. Zeker een aanrader.",
       "datum": "2026-09-05",
-      "vb": false
-    },
-    {
-      "naam": "IDEENcenter Schmidtke",
-      "tekst": "Sehr toller Standplatz mit kleinem See und viel Grün. Natürlich auch den Whisky probiert, sehr lecker. Wir kommen gerne wieder. Das Personal ist sehr bemüht und absolut freundlich.",
-      "datum": "2026-08-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Trudy Keyzers-verhoeven",
       "tekst": "Heerlijk 5 gangen verrassing diner gegeten. Veel variatie ook voor een vegan! Leuke sfeer: we waanden ons even op vakantie!",
       "datum": "2026-08-02",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Gita Brink",
       "tekst": "Mooie rondleiding gehad door de brouwerij. Prachtige omgeving, heerlijk gegeten met gezellige mensen in de bediening. Lekker geslapen in een eenvoudige kamer! Een aanrader!!",
       "datum": "2026-07-27",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Ad van Groesen",
       "tekst": "Fantastische plaats om even te vertoeven. Leuke rondleiding en een gigantische lekkere 5 gangen menu gehad!! Helemaal een top weekend!!🙋🏻‍♂️👍🏼🥰",
       "datum": "2026-07-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "André Spitteler",
       "tekst": "We hebben een leuke rondleiding gekregen met een Nederlands uitleg over Whisky.",
       "datum": "2026-07-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "YourTravel Manita",
       "tekst": "Leuke rondleiding gehad in de whiskystokerij van Bus Whisky met uiteraard een proeverij. Daarna een heerlijk 3-gangen menu gehad in het gezellige restaurant met super aardig personeel. Top!",
       "datum": "2026-07-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bart van Gils",
       "tekst": "Lekker geproefd ,leuke rondleiding , Michelin waardig restaurant ,super lekker gegeten 👍top ,gaan zeker nog een keer",
       "datum": "2026-07-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Renaat Burggraeve",
       "tekst": "Een bezoek aan deze distilleerderij is zeker de moeite waard. Fantastische locatie, ook al kom je met de camper zoals ik deed, heel leuke enthousiaste rondleiding en aansluitend een fantastisch diner.. het was zonde om weg te moeten gaan.. Ik hoop dat er ooit nog eens een tweede rol tartan geweven wordt, want ik hou me zeker aanbevolen voor een kilt met gilet en pet in de huiskleuren!!",
       "datum": "2026-07-13",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bart",
       "tekst": "We hebben een enorm leuk weekend gehad, met een goede rondleiding en een heerlijk diner. Al het personeel heeft duidelijk passie voor hun vak. Aanrader!",
       "datum": "2026-07-12",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Whiskeybar on Tour",
       "tekst": "We hebben met vrienden de rondleiding gehad, die werkelijk fantastisch was. Daarna het 3 gangen verassings diner. Wat wederom super lekker was. De camperplek met stroom is ook bijzonder goed te noemen. Dus een echte aanrader.",
       "datum": "2026-07-11",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "A Ketelaars",
       "tekst": "We hebben genoten van een heerlijk middag en avond bij Bus Whisky. De rondleidingen was erg interessant en vermakelijk. Het eten was geweldig en van hoog niveau. Je proef dat men hier werkt met passie voor het vak. Alle gerechten zijn zoveel mogelijk lokaal en biologisch. De bediening doet er alles aan om er een geweldige avond van te maken. De ambiance is heel relaxed en je voelt je er meteen thuis. Een pareltje in het Brabantse landschap.",
       "datum": "2026-07-10",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Tobias Sonnenmoser",
       "tekst": "Habe an der Whisky Führung teilgenommen. Sehr empfehlenswert mit absolut nettem Personal. Hier spürt man definitiv die Leidenschaft hinter dem Produkt. Das Highlight war dann das Abendessen. Preis Leistung lange lange nichts besseres erlebt.",
       "datum": "2026-06-09",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Tom Wagener",
       "tekst": "De kamers zijn erg knus en voegen veel toe aan de totale beleving. Het personeel is altijd vriendelijke en staat je goed en vriendelijk te woord. Zeker wanneer het over Whisky gaat. En de complete beleving in combinatie met de lokatie is dit een verblijf die lang bij zal blijven. Ik kom zeker terug! Extra tip: neem tijdens het heerlijke diner de proeverij van 6 Whisky's.",
       "datum": "2026-06-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Cindy De Maeyer",
       "tekst": "Heel mooie streek Toffe rondleiding Goed gelachen en verrassend lekker gegeten. De keuken was volledig op de hoogte van mijn diabeet en ik kreeg dan ook een aangepast dessert. Top service van a tot z.",
       "datum": "2026-05-31",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Geert Teughels",
       "tekst": "Camping Culinair was een fijne beleving én ontdekking. Een heerlijk concept met whiskyparing bij elke gang. De medewerkers waren vriendelijk en de sfeer was gezellig en gemoedelijk. Wij komen zeker terug.",
       "datum": "2026-05-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ed Muller",
       "tekst": "Prachtige locatie en een goede service. Het eten heerlijk en tevens de whisky ook.",
       "datum": "2026-05-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "H.Steinzen",
       "tekst": "Camping culinair ein tolles Event bei Buswhisky. Sehr leckeres Essen und Getränke am/im eigenen Camper! Absolut empfehlenswert. Wir kommen wieder! Camping 4-Gänge-Dinner mit Wein- oder Whisky-Pairing Live-Cooking am offenen Feuer Übernachtung bei der Destillerie Ein Glas Bus Whisky am Lagerfeuer",
       "datum": "2026-05-19",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Anja Mouws",
       "tekst": "We gingen voor het camper arrangement. Na een zeer hartelijk welkom deelgenomen aan de rondleiding met proeverij. Op een leuke manier wordt het verhaal van Bus Whisky verteld! Het diner werd in de avond aan je camper gebracht! Wat een super leuke ervaring! Kwaliteit was zeer goed! De locatie is sowieso al fantastisch! we hadden uitzicht op een wijngaard...het leek wel of we in Frankrijk waren!",
       "datum": "2026-05-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Loes Leeuwenburgh",
       "tekst": "Heel leuk uitje. Vriendelijke ontvangst, leuke rondleiding en heerlijk gegeten. Aanrader",
       "datum": "2026-05-18",
+      "nl": true,
       "vb": true
-    },
-    {
-      "naam": "Christian Ronge",
-      "tekst": "Toller kleiner Campingplatz und echt guter Whisky. Camping culinary war super.",
-      "datum": "2026-05-17",
-      "vb": false
     },
     {
       "naam": "Janet Lee",
       "tekst": "Echt top! Heerlijk eten en drinken. Geweldige bediening bij je camper. We stonden op de camperplaats en hadden een 4 gangendiner met whisky arrangement. Gezellig, op z'n Brabants. We hebben genoten. En als je van duurzaam en biologisch houdt ben je hier helemaal op je plek.",
       "datum": "2026-05-15",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Karin Huschka",
       "tekst": "Met de camper een nachtje bij Bus met het diner. Wat een geweldige ervaring. Rondleiding door de distilleerderij en daarna proeven en proeven en proeven. Bij het eten kwamen alle whisky’s aan bod. En de wijn optie was ook heerlijk. We hebben onze bordjes afgelikt. Een dikke vette 10.",
       "datum": "2026-05-15",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bart Van Ginneken",
       "tekst": "Zeer leuke rondleiding en proeverij. Gastvrij personeel, lekker eten en Brabantse Bourgondische gezelligheid. Heerlijke whisky!",
       "datum": "2026-05-11",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Joyce hamers",
       "tekst": "Wat een mooie en sfeervolle ambiance , hebben heerlijk aan het water gestaan met de camper wat een rust ! Verder ziet alles er keurig en verzorgd uit ,eten in het restaurant was heerlijk ! Vriendelijk personeel Komen zeker terug 🤩",
       "datum": "2026-05-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Nadine Smets",
       "tekst": "Zeer mooie omgeving, zeer vriendelijke mensen, goede uitleg bij rondleiding. En dan nog het heerlijke eten. We hebben genoten van een heerlijke lunch.",
       "datum": "2026-05-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marjolein Driessen",
       "tekst": "Supermooie plek op eco bio whisky destilleerderij. Geen douch aanwezig.",
       "datum": "2026-04-30",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Wendy Buurman",
       "tekst": "Absoluut een aanrader. We hebben een rondleiding gehad, 5 gangen diner, overnachting en ontbijt. Leuke sfeer!",
       "datum": "2026-04-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Frank van Ravels",
       "tekst": "Wat een geweldige ambiance! Als whisky liefhebber toch overwogen om een bezoek te plannen aan de distilleerderij. Dat was een absoluut genoegen. We hebben een gepassioneerde rondleiding gehad en toch (weer) wat geleerd over whisky-maken. Ook het restaurant was top! Lokale ingrediënten werden verwerkt in de gerechten. Heerlijk. Een absolute aanrader (ook als je geen whisky liefhebber bent).",
       "datum": "2026-04-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jake Everhard",
       "tekst": "Aanrader. Super leuk arrangement: rondleiding, eten en slapen in de BnB. Heel relaxte sfeer. Grappige rondleiding van de Dutch Whisky Dude met veel humor. Het eten was heel erg lekker en de whisky van Bus smaakt mij prima. Merk om te blijven volgen en ik kom zeker een keer terug.",
       "datum": "2026-04-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Giovanni Boghaert",
       "tekst": "Een unieke locatie, stukje Schotland in Nederland. Rust, beleving, eten, drinken, logies het plaatje klopt volledig. Een plaats waar je zeker eenmaal in je leven moet geweest zijn",
       "datum": "2026-04-15",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "joop Spijker",
       "tekst": "Voor mijn verjaardag dit bijzondere uitje gekregen van mijn kinderen. Een complete verassing. leuke rondleiding en uitleg over het maken van whisky, heerlijk 4 gangen diner en uiteindelijk ook heerlijk geslapen. Kortom genoten van begin tot einde. Super locatie, zeer vriendelijk personeel. Erna & Joop",
       "datum": "2026-04-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Robert van den Aker",
       "tekst": "Mooie plek lekker voor de whisky liefhebber met mogelijkheid rondleiding en diverse eetmogelijkheden",
       "datum": "2026-04-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bettina Michels",
       "tekst": "Wir hatten ein Camping Dinner Event gebucht und waren begeistert. Super leckeres Essen, toller Whisky und eine schöne Location. Danke an das gesamte Team für das tolle Erlebnis 😀",
       "datum": "2026-04-06",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Ben Van den Bosch",
       "tekst": "Een top weekend! Een leuk ontvangst, vrij snel daarna een interactieve uitleg over het gehele duurzaam gebeuren van de distilerie en het BUS-concept. Gevolgd door een uitgebreid meergangen menu aan de camper en gepairde bus-whiskey. Met top bediening en leuke ambiance gebracht door het gehele persononeel, shout out naar Teuntje en Lars. Een aanrader voor allen die lekker willen eten, drinken en zich goed willen ontspannen!",
       "datum": "2026-04-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Filip Dk",
       "tekst": "Met dochter en schoonzoon met de camper, rondleiding in de distilleerderij was top! Whisky tasting en daarna Aperitief aan het kampvuur, eten werd geserveerd aan de camper, eten nogmaals top, Top bediening ook met dank aan Teuntje en Lars,... ons zie je zeker terug! Echte aanrader!",
       "datum": "2026-04-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Willem Blom",
       "tekst": "Leuke locatie. Proeverij en rondleiding zijn prima.",
       "datum": "2026-03-19",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Dirk De Coeyer",
       "tekst": "Toffe plek om te camperen. Rondleiding is tof om te doen en wordt gegeven door een expert! Leuke locatie om te wandelen en te fietsen, we verbleven er één nacht en namen de 5 gangen verassingsmenu waarbij we door Ursula en Andre met een topservice en uitermate vriendelijkheid werden bediend. Wij komen zeker nog eens een keertje terug!",
       "datum": "2026-03-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Benjamin Hebels",
       "tekst": "Lovely diner and a tour, great whisky, beer and food. The whisky and beer are made in house, and the food is sources localy. Great and friendly service by Ursula and Mathijs, Fun, interesting and knowledgeable tour by Rik. It always tastes better close to the source.",
       "datum": "2026-03-15",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Vanessa Vanthournout",
       "tekst": "We hebben genoten van een heerlijk uitje, een interessante uitleg met proeverij, en een fantastisch 5 gangen diner die als hoogstaand genoemd mag worden! En natuurlijk ook een perfecte nachtrust in de B&B met een lekker ontbijtje als afsluiter",
       "datum": "2026-03-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marina",
       "tekst": "Wat een geweldige ambiance en heel erg sfeervol is het bij bus whisky. Heel erg lekker en voor al gezellig en enthousiast personeel.( Hè Mingo😉). Ze kunnen vol overgave vertellen over het mooie bedrijf wat ze daar hebben neergezet. Het eten is een experience op zich en een echte aanrader. Ook daar een overnachting bij te doen is aan te bevelen. Wij hebben een top weekend gehad iig. Jan en Marina",
       "datum": "2026-03-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Henk Postma",
       "tekst": "Wauw!! wat hebben we genoten. Super vriendelijk en kundig personeel. Alles klopt gewoon, van de rondleiding tot aan het ontbijt. De slaapkamer was schoon en alles is aanwezig. Top geregeld.",
       "datum": "2026-02-03",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Radboud Van Klaveren",
       "tekst": "Vandaag per toeval beland op de camperplaats Bus whisky in Loosbroek ,wat een geweldige plek en wat hebben we genoten van de rondleiding door de distilleerderij (en wat een leuke en leerzame tour gegeven door Rob). Daarop sluitend heerlijk gegeten met elk gerecht een bijpassende whisky 👌😜",
       "datum": "2026-01-31",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bob Teunissen",
       "tekst": "Fijne medewerkers. Leuke grappige + interessante rondleiding . Eten was ook super",
       "datum": "2026-01-18",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Gerard van Hintum",
       "tekst": "Lekker gegeten in aansprekende omgeving en geholpen door vriendelijk, gastvrij personeel.",
       "datum": "2025-03-18",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "saskia bsch",
       "tekst": "Heerlijk gegeten, fantastische sfeer, super ontvangst en gastvrijheid, gezellig, een prachtig bedrijf waar we zeker gaan terugkomen",
       "datum": "2025-12-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "carolien eggens",
       "tekst": "Wij waren op camping culinair, wat een fantastische belevenis. Heerlijk eten en drinken bezorgd bij de camper door super enthousiaste en passievolle mensen. Genoten! Echt een aanrader",
       "datum": "2025-12-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Peter Guntlisbergen",
       "tekst": "Top avond gehad alles was tot in de puntjes verzorgd !",
       "datum": "2025-12-22",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Gerard Bosboom",
       "tekst": "Wat een mooi bedrijf! Enthousiaste mensen, geweldige service en alles wordt met heel veel liefde (en vakmanschap) gedaan. Absolute aanrader! Volgende keer B&B en blijven eten.",
       "datum": "2025-12-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "lot van deursen",
       "tekst": "Fantastisch! Echt een aanrader! Zowel de rondleiding, als het eten, als de overnachting. Zeker de moeite en waar voor je geld.",
       "datum": "2025-12-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Wilco Van Lankveld",
       "tekst": "Heerlijk gegeten, alles bereid met biologische lokale producten",
       "datum": "2025-11-17",
-      "vb": true
-    },
-    {
-      "naam": "Carla Verbruggen",
-      "tekst": "Alles klopte, goed verhaal heerlijke smaken. Verbeterpunt voor ons was duidelijkheid we wisten niet zo goed hoe alles in elkaar zat",
-      "datum": "2025-11-09",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Gerrit van den Berg",
       "tekst": "Een zeer sfeervol restaurant met een vlotte en uiterst correcte bediening voor een redelijke prijs.",
       "datum": "2025-10-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jo Krill",
       "tekst": "Leuk dat Nederland zo'n goede en bekroonde whisky heeft. Bus is top. En de rondleiding in combinatie met een heerlijke proeverij en een zeer smakelijk 3 gangen menu maakte het bezoek tot een top middag/avond. Combineer dat met een zeer warme sfeer en enorm goed personeel (deskundig en vriendelijk) en ik zou niet weten waarom je Bus whisky niet zou bezoeken. Doen.",
       "datum": "2025-10-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Debbie Langwerden",
       "tekst": "Hele fijne ervaring gehad! We hebben de tour bij Robert gehad. Erg leuke interactie, stelt ook vragen aan het publiek. Eten was heerlijk en de ober erg vriendelijk! Komen zeker nog eens terug :)",
       "datum": "2025-09-20",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "robert klaassen",
       "tekst": "Wat een fijne plek met mensen die weten wat service is. Zeer vriendelijk geholpen en geweldige 2 dagen gehad. Keuken erg goed met lekkere passende wijnen. Overnachting in heel sfeervolle kamer. Ontbijt ruime keuze met streekproducten of van eigen land. Whisky rondleiding heel fijn en bekwaam vol enthousiasme verteld. Echt een aanrader voor een bezoek",
       "datum": "2025-09-15",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "REOD GAMING",
       "tekst": "Voor de 2 keer de rondleiding gehad en zeer informatief en gezellige sfeer",
       "datum": "2025-07-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Vinnie V",
       "tekst": "Zeer positief verrast over de gerechten ! Verassingsmenu is avond vullend en meer dan voldoende!",
       "datum": "2025-07-12",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Andre Zielinski",
       "tekst": "Top locatie en top bedrijf. Lekker eten en drinken. Alles goed geregeld. Gezellige medewerkers, zeer behulpzaam. Leuke activiteiten. Echt aan te bevelen. Wij zijn met 50 persoenen geweest.",
       "datum": "2025-06-12",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Vinyl Love",
       "tekst": "Amazing place with tasty food make with love and awesome whisky made on spot. Also service is natural and helpfull So it makes me feel very good there :)",
       "datum": "2025-06-08",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Bernie Engeln",
       "tekst": "Wat een leuk arrangement. Rondleiding, Whiskey proeven en overnachten met camper of in een kamer met een uitgebreid ontbijt is zeer de moeite waard.",
       "datum": "2025-06-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "john engeln",
       "tekst": "Wij hebben zeer genoten van ons verblijf, de rondleiding en het eten.",
       "datum": "2025-05-30",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Evelien Tuijtelaars",
       "tekst": "Wat een prachtige plek! De whisky tour was erg leuk en leerzaam en de lunch plank was fantastisch. De visie van dit bedrijf krijgt echt een 10!",
       "datum": "2025-05-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jan Peters",
       "tekst": "Mooie omgeving, mooie entourage, leuke en vriendelijke mensen, lekker eten en heerlijke whisky. Zeer de moeite waard.",
       "datum": "2025-05-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Carla v.d.Gugten",
       "tekst": "Geweldig genoten, ook als je niet van whisky houd. Gezellige sfeer en top rondleiding gekregen. Wij stonden op de camping bij de vijver. Ontbijt zeer uitgebreid en lekker. 5 gangen diner geweldig ook daar hele aardige bediening. Teuntje toppertje. Zeker de moeite waard om nog een keer naar toe te gaan.",
       "datum": "2025-04-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marco Voorthuis",
       "tekst": "Dikke 5 sterren. Eten top! Drinken top! Whisky top! Rondleiding top! Gastvrijheid top! Dus..... aanrader!",
       "datum": "2025-04-20",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Evert Jan Schouten",
       "tekst": "Een geweldige ervaring. Mooi om het verhaal van Bus Whisky te zien en horen tijdens de rondleiding. Daarna genoten van een heelijk diner en een fijne overnachting.",
       "datum": "2025-04-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "ellen mathijssen",
       "tekst": "Hele mooie locatie. Het restaurant is sfeervol ingericht. En de lunch was erg goed. De rondleiding was leuk om mee te maken en er werd boeiend verteld. Het was een leuke ervaring!",
       "datum": "2025-04-07",
-      "vb": true
-    },
-    {
-      "naam": "Renée Cools",
-      "tekst": "Rondleiding was leuk, met passie verteld. Extra bijzonder vanwege de duurzame insteek! Heerlijk gegeten! Duurde even, dus lekker kunnen tafelen!",
-      "datum": "2025-03-30",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Hjalmar Fontijn",
       "tekst": "Gezellig met Ruud van Gils de tour gedaan. Ruud was erg vriendelijk, wist veel over de whisky en het brouwproces en vertelde daar graag over. Absoluut taart-waardig 😜",
       "datum": "2025-03-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ilona van Eijs",
       "tekst": "Ontzettend leuke en leerzame rondleiding. Mooie locatie en een gezellige sfeer. Ontzettend gastvrij!",
       "datum": "2025-02-18",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bernie Nolte-Gommans",
       "tekst": "Het was heel gezellig. Leuk personeel. Goed eten en hele lekkere whisky. Een echte aanrader",
       "datum": "2025-02-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Aad Dekker",
       "tekst": "Hele leuke en leerzame rondleiding gehad van Ruud. Hij zit bomvol kennis en weet dat heel plezierig over te brengen. Een prachtige rondleiding voor alle whisky liefhebbers.",
       "datum": "2022-03-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Richard de Lange",
       "tekst": "Wat een bijzonder verhaal is BUS whisky. Super rondleiding en tasting van bevlogen medewerker!",
       "datum": "2025-01-24",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Remco de Vette",
       "tekst": "Voor de derde keer geweest i.c.m. Bus Whisky-deal, was (opnieuw) top.",
       "datum": "2025-01-12",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Anita Braat",
       "tekst": "Een dikke 10 voor alles, was cadeau voor ons en was het echt waard we hebben genoten. Heel gastvrij!",
       "datum": "2024-11-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Gé Koedam",
       "tekst": "We hebben ons uitstekend vermaakt! Leuke tour door het bedrijf en heerlijk gegeten en gedronken. Tot een volgende keer.",
       "datum": "2022-09-26",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Henri den Hollander",
       "tekst": "Super fijne atmosfeer, en prachtig duurzaam concept.",
       "datum": "2024-09-29",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Thea van der Wal",
       "tekst": "Super informatieve rondleiding gehad van Rob👌🏻en daarna heerlijk gegeten met super attente bediening. Kortom een super arrangement 👌🏻",
       "datum": "2024-09-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ireen Haring",
       "tekst": "Goed eten en ze schenken bijzondere en goede Nederlandse wijnen, dat is echt super! Vriendelijke bediening!",
       "datum": "2024-09-10",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Vincent Fleurke",
       "tekst": "Lekker gegeten voor een goede prijs, na een leuke en interessante rondleiding en een heerlijke whisky-proeverij",
       "datum": "2024-08-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Stephanie De Weijer",
       "tekst": "Super leuke en enthousiaste rondleiding gehad. Mooi te zien en horen hoe dit bedrijf innovatief en duurzaam is en wat ze hebben bereikt in korte tijd. Aansluitend een heerlijke proeverij gedaan. Aanrader als je van whisky houd.",
       "datum": "2024-08-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Laura Kuipers",
       "tekst": "Wij hebben een bezoek aan de whiskystokerij gebracht. Leuk om een kijkje achter de schermen te krijgen. Verder een heerlijk 4 gangen verrassingsmenu. En natuurlijk de whisky getest. Iedereen is bijzonder vriendelijk. Leuk uitje.",
       "datum": "2024-07-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Arne Mulder",
       "tekst": "Wat een superleuk bedrijf met een mooi verhaal. We hebben een hele leuke avond gehad en lekker gegeten en gedronken.",
       "datum": "2024-07-13",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Sander de Haan",
       "tekst": "Gisteren hebben we een rondleiding gedaan, inclusief proefglas whisky en maaltijd op de vrijdag (de vrijdag aanbieding). We vonden het erg leuk en mooi om te zien hoe het bedrijf met passie, een mooi en ecologisch verantwoordelijk product probeert neer te zetten. De whisky die we proefde was heerlijk zacht en het driegangen menu was eveneens geweldig. Wij komen snel een keer terug.",
       "datum": "2024-07-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jelleke Wielsma",
       "tekst": "We hebben de whisky tour gedaan inclusief diner, overnachting en ontbijt. De rondleiding was leuk en leerzaam. De whisky om te proeven lekker. Het diner was heerlijk! De overnachting prima. En het ontbijt uitgebreid en lekker. En de bediening was uitermate vriendelijk. Een aanrader!",
       "datum": "2024-07-10",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nynke Abbink",
       "tekst": "Leuke rondleiding, gezellige sfeer, heerlijk eten en lekker blondbiertje. Knusse kamer.",
       "datum": "2024-06-11",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "fran Scuderi",
       "tekst": "Geweldige ervaring met heerlijk eten, wisky proeverij, super rondleiding en fantastische overnachting",
       "datum": "2024-06-04",
+      "nl": false,
       "vb": false
-    },
-    {
-      "naam": "Diek Viehoff",
-      "tekst": "Ondanks de regen bleef de sfeer bij de kampeerders en het personeel goed. Personeel was zeer gastvrij. Eten was erg lekker. Verbeterpuntjes: gratin was wat flauw; borden misschien voorverwarmen op de rijdende grill? Jams bij het ontbijt mogen meer pit hebben. We willen zeker terugkomen!",
-      "datum": "2024-05-22",
-      "vb": true
     },
     {
       "naam": "mirjam o",
       "tekst": "Wat een heerlijk uitje. Goede rondleiding in een goed doordachte whisystokerij. Heerlijk 4 gangen menu en ontbijt. Vriendelijk en meedenkend personeel die ok in is voor grapjes.",
       "datum": "2024-05-18",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Danny Schaar",
       "tekst": "Met Hemelvaart genoten van het camping culinair arrangement. Een leuke rondleiding, heerlijk gegeten en een supergezellige bediening. Zeker een aanrader",
       "datum": "2024-05-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Suzan te Slaa",
       "tekst": "Wat een geweldig bedrijf! Duurzaam, vriendelijk en een uitstekende whisky! We hebben erg genoten van de hele tour en van het eten!",
       "datum": "2024-05-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jan Dop",
       "tekst": "Fantastische ervaring met leuke mensen en boeiende verhalen.",
       "datum": "2024-04-24",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Astrid Scholte",
       "tekst": "Hele leuke rondleiding. Heerlijk gegeten, bijzondere hapjes.lekker drankjes. Gluten en lactose vrij!!! Echt een aanrader!!!",
       "datum": "2024-04-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Cindy Van Den Heuvel",
       "tekst": "Wauw wat een fantastische ervaring en sfeer hebben we hier opgedaan. De rondleiding was interessant er werd gelachen en geproefd. Het diner was super, de dranken en wijn kaart uitgebreid. De overnachting in de B&B was top, goed bed. Ontbijt wederom heerlijk met mooie verse lokale producten. Echt een aanrader.",
       "datum": "2024-04-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Helene Beerlage",
       "tekst": "Top! Rondleiding door de whiskystokerij gekregen door Ruud. Alles werd duidelijk en met veel humor uitgelegd. Daarna op het terras genoten van een wiskyproeverij, heerlijk gedineerd (sfeervol restaurant ook) en geslapen. Absolute aanrader!",
       "datum": "2024-04-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Antoine Giezen",
       "tekst": "Sfeervol, vriendelijk personeel, goed eten, lekkere whisky. Rondleiding en lunch is een prima combi bij Nederlands eigen whiskymaker Aanrader",
       "datum": "2024-03-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Brenda Uneken",
       "tekst": "Geweldig leuke ervaring, heerlijk bier en heerlijke whisky. Het voor- en nagerecht geserveerd op duigen van een whiskyvat . Sfeer in het restaurant is super. Eten heerlijk, met veelal lokale producten. Ook het eigen gebrouwen bier smaakte naar meer. Top arrangement!",
       "datum": "2024-03-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marjon Bus",
       "tekst": "Hartelijke mensen mooi bedrijf er wordt nagedacht om alles zo milieu vriendete doen echt mooi!",
       "datum": "2024-03-12",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Chiel van Ewijk",
       "tekst": "Had an amazing tour, tasting, dinner and stay at Bus. Learned a lot and it was good fun too!",
       "datum": "2024-03-10",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Theo Naus",
       "tekst": "Leuke rondleiding gehad met proeverij en vier gangen menu. Whisky is prima kwaliteit, keuken ook. Kom zeker eens terug.",
       "datum": "2024-03-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "marjan koopmans",
       "tekst": "Wat een prachtige whisky, respect voor jullie streven naar duurzaamheid en kwaliteit. Eten was heerlijk, vriendelijke mensen en gezellige sfeer. We hebben genoten en komen zeker terug!",
       "datum": "2024-03-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Henrie van Zoggel",
       "tekst": "Wij hebben deelgenomen aan de rondleiding door de whiskybrouwerij. Geweldig leuk, erg goede uitleg en persoonlijk.",
       "datum": "2024-03-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rolph Klijn",
       "tekst": "Een heel leuke rondleiding, heerlijk gegeten in een ontspannen sfeer met echte aandacht voor de gasten. En een lekker biertje 🍺 en glaasje whisky 🥃 natuurlijk 😇. Top uitje.",
       "datum": "2024-02-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Chantal Vlassak",
       "tekst": "Geweldige ervaring! Leuke rondleiding door het bedrijf. Eten en drinken is fantastisch! Super leuk personeel! Zeker aan te raden! Wij komen zeker terug!!",
       "datum": "2024-01-31",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Mieke Jansen",
       "tekst": "Wat een superleuke beleving. Top locatie - genoten - geslapen - tour gedaan - diner- ontbijt en whisky proeverij",
       "datum": "2024-01-27",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Lukasz Ko",
       "tekst": "Świetne miejsce, można zobaczyć ekologiczną produkcję whisky i piwa . Także zjeść ekologiczne jedzenie od pobliskich chodowców. Sielski klimat . Świetna restauracja.",
       "datum": "2024-01-19",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "C van den Heuvel",
       "tekst": "Leuke rondleiding en whisky proeverij en fantastisch gegeten! Personeel top, eten top, kortom; geweldige avond gehad!",
       "datum": "2023-12-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Anke van Hest",
       "tekst": "Een unieke ervaring met geweldig eten geserveerd door kundig personeel in een sfeervolle omgeving. De tour door de destilleerderij was erg leerzaam en een plezier om naar te luisteren. De Bus Whisky maakte de dag compleet. Bedankt, lieve mensen van Bus Whisky.",
       "datum": "2023-12-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Carin van der Linde",
       "tekst": "Fantastiche ervaring, mooie plek, prachtbedrijf, enthousiaste en kundige mensen!",
       "datum": "2023-12-18",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Robin",
       "tekst": "Een hele fijne plek voor een distilleerderij. Mooie omgeving en een fijne tour gehad. Zeker een aanrader! Ik kom vaker weer terug!",
       "datum": "2023-12-16",
-      "vb": true
-    },
-    {
-      "naam": "Milan van Woudenberg",
-      "tekst": "Eten was top, service was goed. Leuke rondleiding alleen was de groep wat aan de grote kant waardoor het wat lang duurde wat eigenlijk niet had gehoeven na mijn mening.",
-      "datum": "2023-12-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Rick Bomans",
       "tekst": "We hebben een interessante whisky-rondleiding gehad van Ruud. De passie is wel duidelijk. Daarna een heerlijk 5-gangen diner met seizoensgroenten, in een prettige ambiance. Het is absoluut een aanrader. Rick Atelier De Heerlijkheid in Bokhoven",
       "datum": "2023-12-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ben van der Burg",
       "tekst": "Prima weekend met hele vriendelijke bediening en interessante rondleiding. Mooi bedrijf!",
       "datum": "2021-12-19",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Anne-Marie van den Berge",
       "tekst": "Leuke mensen Bij Bus Whisky. Lekker gegeten en geslapen en bovendien een leuke rondleiding van Ruud. De Whisky van Bus is zeer binnenkort bij ons te koop.",
       "datum": "2023-11-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Fam Termeer",
       "tekst": "De vier gangenlunch was erg lekker, het personeel is erg vriendelijk en de rondleiding was erg interessant. Ga zo door",
       "datum": "2023-10-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Colinda van Ekeren",
       "tekst": "Heel fijn ontvangst ,werdt gelijk alles goed uitgelegd. Kamers op en top gezellig en netjes ingericht. Goede uitleg door de gids over het ontstaan vd de BenB eigen Whisky distilleren. Lekker gegeten. Zeker een aanrader.",
       "datum": "2023-09-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Wout Mes",
       "tekst": "Heerlijke, zeer uitgebreide lunch met tussendoor een rondleiding met een proefglaasje Whisky.",
       "datum": "2023-08-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Tom Traa",
       "tekst": "Mooi complex, vriendelijke bediening, heerlijk eten. Al met al top gewoon!",
       "datum": "2023-08-28",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Stefano Blezer",
       "tekst": "Geluncht en een BUS whisky rondleiding en tasting ondervonden: Inspirerende, ambitieuze en mensgerichte plek!",
       "datum": "2023-08-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rik",
       "tekst": "Heerlijke plek! Super personeel! Goed eten, rondleiding en tasting gehad, daarna heerlijk gegeten met openhaardje en super bediening 🙏😊",
       "datum": "2021-05-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Timo Vagevuur",
       "tekst": "Erg leuke rondleiding gehad op de distilleerderij.",
       "datum": "2023-07-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Paul van de Rijdt",
       "tekst": "Ontzettend leuke ervaring , heerlijke whisky,goed eten ,bediening erg vriendelijk,kamers netjes verzorgt goed bed in een woord top.",
       "datum": "2023-07-25",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Linda Hoogmoed",
       "tekst": "Afgelopen weekend geweest, was erg leuk, enthousiaste rondleiding gehad en whisky geproefd. Het vier gangen diner was heerlijk en we zijn een nachtje blijven slapen, was helemaal super! Linda en Theo",
       "datum": "2023-07-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "blueshark53",
       "tekst": "Leuke tour, goede uitleg. De locatie is heel leuk en prima geregeld.",
       "datum": "2023-07-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "arienda blaakman",
       "tekst": "We hebben genoten van jullie bedrijf, een leuke informatieve rondleiding en lekker gegeten",
       "datum": "2023-07-22",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "judith peter daan amy stukker",
       "tekst": "Whisky proeverij, 4 gangen menu overnachting met ontbijt. Alles perfect geregeld. En ziet er sfeervol uit. Personeel super vriendelijk",
       "datum": "2023-07-15",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Nadia Sarphatie",
       "tekst": "Leuk om een all-inn arrangement te nemen en je lekker te laten verwennen. De rondleiding was vermakelijk, de proeverij heerlijk, het diner zat goed in elkaar en de mogelijkheid tot overnachting maakt het af. De kamers zijn eenvoudig, de bedden hadden iets beter gekund.",
       "datum": "2023-07-11",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Hans van den Hooven",
       "tekst": "Mooie lokatie, vriendelijke bediening en service en een schitterend duurzaam concept van de Bus Whisky. Gezellige rondleiding.",
       "datum": "2023-07-10",
-      "vb": false
-    },
-    {
-      "naam": "Chris Reijtenbagh",
-      "tekst": "Leuke kleine whisky stokerij, met de mogelijkheid voor overnachting en eten. Mooi informatief verhaal gehouden door Ruud",
-      "datum": "2023-07-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jeanne Delien",
       "tekst": "Zeer leuke locatie,heldere uitleg over hoe jullie wishky stoken,vriendelijke en leuke bediening. Zeker een aanrader voor een bezoek.TOPPY!",
       "datum": "2023-07-01",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Bob Reijne",
       "tekst": "Super leuke plek, heerlijk gegeten en fijn personeel.",
       "datum": "2023-06-26",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Nicole Kleijburg",
       "tekst": "We hebben echt een super middag en avond gehad. Het eten was heerlijk de rondleiding leuk en informatief en de whisky lekker. Heel gezellig ook om zo met de camper rond de vijver te staan.",
       "datum": "2023-05-29",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Irma Veerhoek",
       "tekst": "We hebben het camping culinair weekend gedaan was super goed verzorgd",
       "datum": "2023-05-29",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Diana Ehren",
       "tekst": "Wij zijn hier zondag geweest. Toevallig ook prachtig weer. Heerlijk op het terras gezeten. Leuke en interessante rondleiding gehad door Ruud. Daarna 4 gangen diner met lekkere wijn. Zijn hier blijven slapen. Hele mooie omgeving en supervriendelijk personeel. Allemaal met humor :)",
       "datum": "2023-05-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Karin Kaalverink-Baas",
       "tekst": "Alles was perfect, camping, whisky proeven, het eten was super en het ontbijt ook. Super aardig personeel die alle aandacht voor je hebben.",
       "datum": "2022-06-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Kaylee de Snayer",
       "tekst": "De locatie is enorm mooi, er hangt een fijne sfeer die past bij een whisky restaurant. Het personeel was vriendelijk, het eten heerlijk! Alles was bovenverwachting. De rondleiding was zeer informatief en werd op een leuke en begrijpelijke manier verzorgd. We komen zeker nog eens terug!",
       "datum": "2023-05-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Richard Schreurs",
       "tekst": "Toffe deal: rondleiding, diner, overnachting en ontbijt. De tour bij Bus was zeer interessant, het eten was geweldig. En lekker geslapen in de omgebouwde varkensstallen. Zeer aan te bevelen!",
       "datum": "2023-05-22",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jorien van den Bogert",
       "tekst": "Erg leuke rondleiding en super lekker gegeten. Zowel vleesgerechten als vegan was heerlijk! Complimenten aan Sidney. Goede bediening en gezellige sfeer",
       "datum": "2023-05-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Martijn Van Elzakker",
       "tekst": "Prachtige locatie, leuke rondleiding gehad, heerlijk diner en ontbijt en zeer vriendelijke mensen. Ze maken veel gebruik van streekproducten en de sfeer is gemoedelijk. Voor herhaling vatbaar!",
       "datum": "2023-05-03",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Monica Van Hummel",
       "tekst": "Wat een mooi bedrijf, en terecht met enthousiaste en trotse medewerkers.",
       "datum": "2023-04-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Rob Degenkamp",
       "tekst": "Pracht locatie. Heel leuke rondleiding. Lekkere wiskey proeven. Heerlijk gegeten. Prima kamer. Lekker ontbijt. Gewoon perfect.",
       "datum": "2023-04-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "RL De Jong",
       "tekst": "Top weekeind gehad met de camper . Interessante rondleiding , veel van opgestoken . Zeer gastvrije medewerkers , 4 gangen diner bij de camper was zeker de moeite waard Aanrader .",
       "datum": "2023-04-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "astrid damen van dijk",
       "tekst": "We hebben geweldig weekend gehad . Met een grote groep vrienden hebben we genoten van de rondleiding en proeverij... Het diner en ontbijt was verrukkelijk en voor iedereen wat wils .. Ook met glutenvrij en lactosevrij werd rekening gehouden... De medewerkers gaven ons een thuis gevoel.. We komen zeker nog een keer terug..",
       "datum": "2023-04-17",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rudi Beuker",
       "tekst": "Geweldig genoten van zowel de rondleiding alsmede het diner. Kortom een aanrader!",
       "datum": "2023-04-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Leny Mulders",
       "tekst": "Wij hebben een heel leuke rondleiding gehad van John. Hij weet heel geanimeerd te vertellen. Ruud is ook een heel enthousiaste verteller. En het proefglaasje whisky was heerlijk.",
       "datum": "2023-04-10",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Joke Cribbelier",
       "tekst": "De rondleiding door Ruud en John was heel informatief, gezellig en lekkere whisky. Het diner was prima verzorgd én lekker en werd bij de camper bezorgd.",
       "datum": "2023-04-10",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Astrid den Boer",
       "tekst": "Leuke lokatie. Rondleiding was interessant, grappig, leerzaam. Heerlijk gegeten!",
       "datum": "2023-04-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Wendy de Jager",
       "tekst": "Hele leuke rondleiding door man met humor Ruud. En heerlijke lunch.",
       "datum": "2023-04-10",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Koos Meerendonk van",
       "tekst": "mooi bedrijf met heerlijk enthausiste mensen. het eten was helemaal top. en de whisky verrukkelijk.",
       "datum": "2023-04-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Claudia W",
       "tekst": "Supergave sfeervolle plek. Zowel op de sfeervolle buitenplaats als binnen is het goed toeven. Leuke rondleiding gehad, heerlijk gegeten en de whisky... lekker! Aanrader :-)",
       "datum": "2023-04-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Esther van Drenth",
       "tekst": "Een must voor iedere whisky liefhebber! Heerlijk gegeten, geanimeerde en informatieve whisky rondleiding gehad en bier uit eigen brouwerij gedronken. Maximaal genoten. En over alles is nagedacht!",
       "datum": "2023-04-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Frank",
       "tekst": "Goed en lekker eten met een super leuke bediening met verrassingseffect (Bus-koortje)op het eind.",
       "datum": "2023-04-03",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Thomas Cohen",
       "tekst": "fantastische beleving! gastvrij, goed eten en een prachtige locatie",
       "datum": "2021-08-07",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Monique Ansems",
       "tekst": "Wat een heerlijke plek om te verblijven. Rondleiding gehad door Ruud, interessant en vol humor (van ons mag hij de volgende keer op de voorpagina van het magazine) Whisky proeverij met aansluitend een smaakvol diner vol bijzondere gerechten. De B en B kamers beschikken over alles wat je nodig hebt om een nacht te verblijven. Het lokale ontbijt was ook heerlijk. We hebben dik Genoten. Zeker voor herhaling vatbaar!",
       "datum": "2023-03-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Debbie Doekbrijder",
       "tekst": "Lekker relaxte plek met heerlijk eten en drinken. Ligt ook prachtig! Een leuke rondleiding door Ruud. Wij hadden een arrangement (rondleiding/4-gangen diner/logies/ontbijt) voor 99,50 pp en daarnaast voor 40€ pp voor drankjes rond het diner (aperitief/proeverij, wijn en koffie na).",
       "datum": "2023-03-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Maurice Rutgrink",
       "tekst": "Eerder hier geweest. Was goed bevallen, dus kom je terug. Wederom goed",
       "datum": "2023-03-11",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "John Mollema",
       "tekst": "Verrassende en heerlijke gerechten en bieren. Fijne bediening. Je kunt er ook nog eens goed zitten. Aanrader!",
       "datum": "2023-03-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bas van Nistelrooij",
       "tekst": "Leuke rondleiding, heerlijk eten en goede whisky. Heel vriendelijk persoon en een mooie omgeving. Zeker een aanrader!",
       "datum": "2023-02-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Dirk Uittenbogaard",
       "tekst": "Helemaal goed. Plezierig, interessant, vriendelijk en heerlijk gegeten in Whisky stijl - gerechten geserveerd op duigen. Top",
       "datum": "2023-02-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rosette Rijnsent-Brandes",
       "tekst": "Wij vonden de Valentines actie erg leuk en hebben genoten van de rondleiding, het heerlijke eten en de nacht in de B&B, en dan ook nog een lekker boeren ontbijt maakt het helemaal af.",
       "datum": "2023-02-16",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "ruud marcus",
       "tekst": "Een bijzondere ervaring als je bedenkt dat ze alles bijna zelf produceren. Van gerstekorrel tot een whiskeyborrel met alle merchandicing er omheen. Van B&B, restaurant, bedrijfsfeestjes",
       "datum": "2023-02-15",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Mignon Hems",
       "tekst": "Super mooie locatie, er wordt met veel passie over het bedrijf verteld en de klantvriendelijkheid is super!",
       "datum": "2023-02-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Peter verhoeven",
       "tekst": "Met zijn zessen (zwagers en schoonzus sen) een heel leuke informatieve middag gehad. Het verhaal, over de whiskey was zeer interessant. Lekker geluncht daar en nog een whysky proeverij gedaan. Kortom een perfect uitje voor ons .Zeer de moeite waard.",
       "datum": "2023-02-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Neeltje Pennings",
       "tekst": "Gisterenavond met vrienden hier gegeten. Wat een aanrader! Mooie ambiance, betrokken en enthousiast personeel en heerlijk eten. Het was echt een avondje uit. We hebben genoten.",
       "datum": "2023-02-05",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Hans",
       "tekst": "Leuke interessante rondleiding gehad, lekkere whisky geproefd. Mooi dat we zoiets ook gewoon in Nederland hebben. Genoten van het verrassingsmenu en vriendelijke bediening. Overnachten is een aanrader om de volgende ochtend na uitgebreid ontbijt afscheid te nemen. Komen graag nog een keer terug!",
       "datum": "2023-02-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jeroen Kemerink",
       "tekst": "Zelden zo'n openhartige bedrijfsfilosofie gezien, mislukkingen die uiteindelijk tot een prachtig succes leiden. Leuke tour en misschien wel het meest belangrijke; fijne smaak!",
       "datum": "2022-09-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Lennart van Gils",
       "tekst": "Het was een leerzame ervaring om hier een rondleiding te krijgen en het hele proces van gerst tot whisky eens te aanschouwen. Hier worden met veel zorg mooie producten gemaakt waaronder de geweldige Bus whisky",
       "datum": "2023-01-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Eric van der Walle",
       "tekst": "Lekker gegeten, mooie rondleiding door het complex van Bus, gegeven door Ruud. Hij neemt je mooi mee in het proces en houdt de uitleg opvallend makkelijk om te begrijpen. Zeer aan te raden!",
       "datum": "2023-01-30",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Pieter Pieterse",
       "tekst": "Heerlijke whisky’s met een geweldig concept met betrekking tot duurzaam produceren .",
       "datum": "2023-01-29",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "K. Baars",
       "tekst": "Een superleuke middag gehad. Heerlijk (lunch)gerechten en leuke rondleiding! Echt een leuke ervaring en je hoeft niet eens van whisky te houden:-)",
       "datum": "2023-01-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "ronnie leerves",
       "tekst": "Leuke rondleiding van ruud gehad en daarna een heerlijk diner. Na een goede nachtrust nog een lekker ontbijt genuttigd. We hebben er geweldig genoten.",
       "datum": "2023-01-16",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Wouter Hagoort",
       "tekst": "Tóp rondleiding, heerlijke gegeten en geweldig persoonlijke aandacht!",
       "datum": "2023-01-15",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Nelleke en Dick Zandbergen",
       "tekst": "Gistermiddag aangekomen op deze mooie locatie. Whiskytour gehad van Joep; enthousiaste verteller. Heerlijk gegeten in het gezellige restaurant. En super geslapen in de B&B. Lekker ontbijt. Super verzorgd door vriendelijk personeel. Een aanrader!!",
       "datum": "2023-01-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Lise",
       "tekst": "Interesant en leuke tour gehad. Daarna genoten van een heerlijk verrassend 3 gangen diner! Leuk en sociaal personeel die open staat voor een praatje!",
       "datum": "2023-01-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Remco Marcussen",
       "tekst": "Fantastisch leuke, lekkere en interessante middag gehad icm een lunch. Deze was ook erg lekker en afwisselend, dus een aanrader.",
       "datum": "2023-01-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Carolien Paijralbe",
       "tekst": "Rondleiding van Ruud gehad, heerlijk gegeten en prima sfeer.",
       "datum": "2022-12-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "SHM van Nuland",
       "tekst": "Our experience at Bus Whisky was great! We enjoyed the weekend deal with tasty food and a guided tour of the distillery. The history and vision of the company alone is well worth the visit. Keep up the good work!",
       "datum": "2022-12-19",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Will Keuren",
       "tekst": "Leuk restaurant in mooie omgeving met vriendelijk personeel en lekkere whisky !",
       "datum": "2022-12-11",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Lieke Luiken",
       "tekst": "Gezellig, knus, zeer interessant verhaal en leuk verteld door Ruud en ook nog eens heerlijk geluncht.",
       "datum": "2022-12-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bas Drummert",
       "tekst": "Gezellig personeel, leuke rondleiding, heerlijke keuken en mooie filosofie achter het bedrijf!!",
       "datum": "2022-12-03",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marian Boeve",
       "tekst": "Een super leuke ervaring. Vriendelijk ontvangst, een goed verhaal, en vooral lekker eten en drinken. Zeker een aanrader!",
       "datum": "2022-11-22",
+      "nl": true,
       "vb": false
-    },
-    {
-      "naam": "Katrien van bommel",
-      "tekst": "Rondleiding met overnachting en 4 gangen diner gedaan bij Bus. Rondleiding door Lex, hij weet veel te vertellen en is enthousiast, daardoor erg boeiend en leuk om naar te luisteren. 4 gangen diner was goed geregeld en erg lekker. Super vriendelijke bediening. Locatie is sfeervol, veel hout in de aankleding. Kleine, schone kamers, geweldige douche, snel warm en lekkere harde straal. Prima ontbijt.",
-      "datum": "2022-11-15",
-      "vb": true
     },
     {
       "naam": "Ben Beerling",
       "tekst": "Heerlijk gegeten en hele goede aandacht voor allergie en intoleranties door al het bedienend personeel en de keuken! Super, we hebben genoten.Tot een volgende keer!",
       "datum": "2022-11-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ellie de Witte",
       "tekst": "Prachtige locatie, vriendelijk personeel, goede uitleg over hun bedrijf en lekkere whisky en eten",
       "datum": "2022-11-13",
-      "vb": false
-    },
-    {
-      "naam": "Patrick Sengers",
-      "tekst": "Heerlijke whiskey! Leuke rondleiding (wellicht een beetje een te grote groep -+35 mensen voor 1 begeleider) met goede uitleg. Ook lekker gegeten. We komen zeker terug.",
-      "datum": "2022-11-11",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Lizette van Erve",
       "tekst": "Gisteren geweest met mijn beste vriend. We hebben genoten!! Heerlijk eten, geweldige bediening en een super leuke rondleiding gehad van Ruud!!!! Echt een top dag gehad. Komen zeker nog een keer terug!! 5* dik verdiend!!!!!!!",
       "datum": "2022-11-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marieke Koopmans",
       "tekst": "Fantastich lekker gegeten in een heerlijke ambiance.",
       "datum": "2022-11-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Elise Van de Giessen",
       "tekst": "We waren zeer aangenaam verrast door de heerlijke combinatie van verrassende gerechten en de rondleiding door de whisky stokerij. Het (horeca)personeel was attent en vriendelijk. En het verhaal over het ontstaan van Bus Whisky, maakten dat we niet met lege handen naar huis konden rijden. Wij komen zeker een keer terug!",
       "datum": "2022-11-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Celina Derksen",
       "tekst": "Een prachtige locatie met een fijne gezellige sfeer. We hebben gebruik gemaakt van de middag deal. Heerlijk eten, 4 gangen diner en een leuke rondleiding. We hebben echt een heerlijke middag gehad.",
       "datum": "2022-11-01",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "john de brouwer",
       "tekst": "leuke rondleiding. Prima kamer voor 1 nacht en geweldig eten",
       "datum": "2022-10-31",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Bastian Foerster",
       "tekst": "Heerlijke plek, lekker ontspannen genieten van een lunch en de zelf gemaakte bieren en whiskey.",
       "datum": "2022-10-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Elise",
       "tekst": "Gisteren een whisky proeverij/rondleiding gehad hier. Erg leuk en interessant om te zien hoe ze zijn ontstaan en hoe het bedrijf werkt. De whisky was ook erg lekker en wat een leuke bediening. Zeker een aanrader",
       "datum": "2022-10-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ellen Meester",
       "tekst": "Leuk ontvangst, wat een sfeervolle plaats. Leuke rondleiding, heerlijke whisky geproefd en o zo heerlijk gegeten. We zijn echt verwend. Een aanrader voor een gezellig uitje. Het personeel is ook zo aardig, je voelt je echt welkom",
       "datum": "2022-10-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Piet Hensen",
       "tekst": "Interessante en leuke rondleiding. Ook de lunch in het restaurant was prima verzorgd. En de 4x4 ecotrail was een echte belevenis. Alles goed geregeld dus.",
       "datum": "2022-10-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Egwin Van De Weerd",
       "tekst": "Leuke leerzame rondleiding, lekkere whisky. Na de rondleiding heerlijke lunch.",
       "datum": "2022-10-22",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "monique nagelkerke",
       "tekst": "Heel leuke rondleiding, met veel goede en grappige informatie, door zeer kundig teamlid. Lunch prima verzorgd, met meer dan aardig personeel. Aanrader !",
       "datum": "2022-10-17",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Wout Oliemeulen",
       "tekst": "Wij hebben genoten van de rondleiding! Heel duidelijk uitleg ! Eten was gezonder lekker ,keurig verzorgd en een sfeervol restaurant! Gewoon genoten komen zeker nog terug",
       "datum": "2022-10-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Tineke en Maurice van Wijk",
       "tekst": "Onwijs leuke rondleiding en proeverij gehad. Aanrader voor een ander dagje uit",
       "datum": "2022-10-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Esther M",
       "tekst": "Leuke rondleiding, eerlijke producten en zeer sfeervolle locatie!",
       "datum": "2022-10-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marcel Hovens",
       "tekst": "Erg leuke locatie, rondleiding en voortreffelijk diner.",
       "datum": "2022-10-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "william Bloemberg",
       "tekst": "Hebben diner arrangement geboekt met de rondleiding. Heel lekker gegeten en de rondleiding was leuk en informatief. De bediening is zeer gastvrij en zorgen voor een goede sfeer. Echte aanrader en we gaan hier zeker nog naar terug.",
       "datum": "2022-10-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ellen Bijnen",
       "tekst": "Ruud, wat kon je mooi vertellen over de historie en alles rondom BUS Whisky. Rondleiding, proeverij en lunch was helemaal goed en wat een leuke locatie.!We hebben er erg van genoten en weer een mooie ervaring rijker. Dank je wel!",
       "datum": "2022-09-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Sjoerd Bos",
       "tekst": "Top locatie, fijne sfeer, leuke rondleiding, prima eten, leuke B&B en zeer vriendelijk personeel.",
       "datum": "2022-09-12",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "N Teunissen",
       "tekst": "Arrangement met B&B geboekt bij Bus Whisky. Was een leuke ervaring. Bus Whisky is een mooi bedrijf op een prachtige locatie, gerund door zeer gepassioneerde mensen. Uiterst vriendelijke ontvangst, leuke rondleiding, lekker geborreld en daarna een uitstekend 4-gangendiner, dat eigenlijk ook 4 sterren verdiend. Daarna heerlijk geslapen in de B&B. Het was een leuke beleving en zeker voor herhaling vatbaar.",
       "datum": "2022-09-11",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Herman Bos",
       "tekst": "Wat een belevenis die ook nog eens door Marloes tot grote tevredenheid heeft geleid. Haar grote enthousiasme en de aandacht van de keuken voor mijn dieet heeft het tot een culinair genoegen gemaakt. Chapeau en tot ziens. Herman en Joanny",
       "datum": "2022-09-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Raymond Zuidwijk",
       "tekst": "Een super leuke ambiance, vriendelijk personeel, geweldig concept en duurzaam uitgevoerd. We hebben een fantastische rondleiding en proeverij gehad. Het eten is geweldig. Iedereen is even vriendelijk en het is absoluut een aanrader om hier naar toe te gaan.",
       "datum": "2022-09-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jo Wetzels",
       "tekst": "Super leuke locatie met een uitstekende prijs kwaliteit verhouding prachtig gelegen centraal in Nederland. Een aanrader. De kamers zijn netjes en er is aan alles gedacht. Appel met mesje erbij, flesje water, scheersetje, tandenborstel, allemaal op de kamer. Goed eten, prima ontbijt, super diner en bovendien lekkere whisky ;)",
       "datum": "2022-08-29",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bianca Kotterink",
       "tekst": "Altijd weer een leuke ervaring! Lekker eten en alles van eigen bodem (letterlijk) Echt een aanrader om hier aan te gaan. Lunch, diner, whisky proeven",
       "datum": "2022-08-28",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Frans thijssen",
       "tekst": "Interessante rondleiding bij Bus Whisky. Daarna heerlijk genoten van het menu. Echt een aanrader. Opvallendste aan het bezoek is dat alle medewerkers, receptioniste, serveersters, koks en Joep vrolijkheid en plezier uitstralen.",
       "datum": "2022-08-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Fred Sas",
       "tekst": "Een sfeervolle belevenis. de ontvangst was hartelijk met goede uitleg, de rondleiding door Ruud was zeer leuk gedaan en informatief. Het eten was erg lekker en goed. De bediening erg behulpzaam en goed. Het ontbijt uitgebreid en lekker.",
       "datum": "2022-08-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "joop ketting",
       "tekst": "We hebben met vrienden genoten van een heerlijk verrassend 4gangen diner met tussendoor een rondleiding in de whisky stokerij. Bijzonder vriendelijke medewerkers, fantastische koks en een leuke gezellige locatie.",
       "datum": "2022-08-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nadia van Delft",
       "tekst": "Super leuke workshop van Marcel gehad. Met veel passie en enthousiasme heeft hij ons meegenomen in het gehele proces.",
       "datum": "2022-08-01",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Frans de Bruijn",
       "tekst": "erg naar ons zin gehad. 1e keer was sept 2020 en nu nog eens gedaan. nog even goed. aardig personeel in het restaurant ook. en de 2 meter 10 lange kok is klasse. zowel met het koken voor het diner en hij verzorgde het hele ontbijt. die moeten jullie houden.",
       "datum": "2022-07-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Lex Aantrekker, den",
       "tekst": "Ab-so-luut geweldig!!! Een begrijpelijke rondleiding met veel achtergrondinfo over het distilleren en het ontstaan van BUS; verder heerlijk gegeten, lekker geslapen op goeie bedden (Hästens!!) en een zeer goed verzorgd ontbijt. Tel daarbij de zeer kundige en vriendelijke bediening op en je hebt alles voor een TOP-ervaring!!!",
       "datum": "2022-07-26",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "willem ensbergen",
       "tekst": "Fantastic tour, unique ambiance, relaxed people and good food. Will be coming back😊",
       "datum": "2022-07-24",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Bob van Dongen",
       "tekst": "Een culinaire verassing ‘in the middel of nowhere”! Genieten, pur sang, in het prachtige Brabantse landschap met daarboven op als dikke bonus: een whiskey stokerij! En wat voor een: een van de duurzaamste whiskey’s in de wereld. Prettige hulp, begeleiding en uitleg ontvangen tijdens ons bezoek. Kortom, een pareltje!",
       "datum": "2022-07-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Edith Vergouw",
       "tekst": "We hebben genoten van de rondleiding die met veel passie en enthousiasme gegeven werd. Daarna heerlijk gegeten voor een zeer schappelijke prijs. Volgende keer doe we er een overnachting bij om ook te kunnen genieten van de fijne plek. Het restaurant personeel was heel vriendelijk en had kennis van de gerechten. Bedankt voor de fijne middag en avond Dennis en collega's!",
       "datum": "2022-07-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Von Gijben",
       "tekst": "Heerlijk gegeten en gedronken. Leuk en gastvrij personeel .",
       "datum": "2022-07-12",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Marielle Ruijgrok",
       "tekst": "Goed eten en een hele leuke informatieve rondleiding door René in de distilleerderij",
       "datum": "2022-07-05",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Helma Weterings",
       "tekst": "We zijn erg vriendelijke ontvangen, en kundige en leuke uitleg ban de rondleiding en de lunch was echt voortreffelijk, voor herhaling vatbaar we hebben genoten😍",
       "datum": "2022-07-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Elise Bergman",
       "tekst": "Geweldige middag gehad, Heerlijk gegeten en een leerzame rondleiding gehad met een gids met kennis van zaken,mooi zo'n bedrijf met zoveel passie.",
       "datum": "2022-07-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Deborah",
       "tekst": "Hele leuke rondleiding en proeverij. Erg leerzaam en wordt met een beetje humor gebracht. Daarnaast was het eten in het restaurant ook erg lekker en goed verzorgd.",
       "datum": "2022-06-25",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "robert van de wiel",
       "tekst": "Mooi verhaal (dank Ruud voor de rondleiding), mooi bedrijf en top whiskey. Kom nog eens terug!",
       "datum": "2022-06-20",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Kees Weij",
       "tekst": "Erg leuke ambiance, restaurant, whisky stomerij en bier brouwerij. Er is een camping, een b en b, een winkel en nog veel meer. Wij waren hier voor de workshop whisky stoken en dat was een mooie totaal ervaring.",
       "datum": "2022-06-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Paul van Tellingen (PvT)",
       "tekst": "Super locatie, enthousiaste mensen en lekker eten. Wij hebben hier, met veel plezier, een workshop whisky stoken gevolgd, echt een kijkje in de keuken waarbij we alle handelingen zelf uit mochten voeren onder begeleiding van Master Distiller Marcel. Daarna afgesloten met een whisky proeverij. De lunch is trouwens ook zeker de moeite waard, lekker en uitgebreid, we hebben 's avonds niets meer hoeven te eten. Zeker een aanrader! Bedankt Marcel!",
       "datum": "2022-06-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Maria van der Aa",
       "tekst": "Zeer mooie locatie, heerlijk eten en whiskey en een duidelijke rondleiding.",
       "datum": "2022-06-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Cor van der Nat",
       "tekst": "Als je van whisky houd moet je hier zeker een keer heen, leuke en informatieve rondleiding, heerlijk eten in een gezellige ambiance",
       "datum": "2022-06-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ruud Wassink",
       "tekst": "Echt een aanrader .. na een warm welkom en uitleg .. een geweldige rondleiding en proefverij van een overheerlijke whisky van eigen bodem .. een fantastisch vier gangen maaltijd in een super toffe gelegenheid .. leuk ingericht en een zeer smaakvolle maaltijd met duidelijke uitleg van producten van eigen bodem .. na een overnachting in één van de b&b kamers een overheerlijk ontbijt .. al met al geweldig genoten!!",
       "datum": "2022-05-02",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Frits Koffijberg",
       "tekst": "Interessante rondleiding. Vooral na afloop proeven hoe de whisky smaakt die niet te koop is wegens succes, dus uitverkocht. Ook leuk gesprek gevoerd met andere deelnemers over hun visie op whisky en andere dranken. Zo hoor je nog eens wat.",
       "datum": "2022-05-31",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Manfred van de Griendt",
       "tekst": "Heerlijk ongedwongen camping, leuke whisky stokerij met goede whisky. The best is yet to come. Heerlijk gegeten en ontbeten. Dat alles met lokale producten op de meest duurzame whisky stokerij ter wereld.",
       "datum": "2022-05-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "helma van breda",
       "tekst": "Het was top,we hebben een gezellige avond gehad en heerlijk gegeten. Complimenten voor Joeri,Tim,Jessica,Esther en de rest.",
       "datum": "2022-05-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Petra van Teeffelen",
       "tekst": "De rondleiding was erg leuk, met name de vertelwijze van Dennis😀 Het diner aansluitend in het restaurant was fantastisch. Erg lekker en mooi gepresenteerd door een humoristische gastvrouw. Top!",
       "datum": "2022-05-12",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Gijs van der Heijden",
       "tekst": "Wat een geweldige ambiance en heerlijk eten. Eigenlijk zijn vijfsterren niet voldoende! Echt top....",
       "datum": "2022-04-28",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Lilian Steenhuisen",
       "tekst": "Wat een geweldige plek. En leuke rondleiding door de wiskey stokerij en daarna op het terras in de laatste zon gevolgd door een heerlijk etentje in het sfeervolle mooie restaurant. Vol met lichtjes, kaarsjes. Super vriendelijke bediening. En ook nog eens voor de vega liefhebbers een speciale groene kaart. Eindelijk eens fantasievol kunnen eten. Wat een top dag!! Bedankt",
       "datum": "2022-04-28",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Eveline Blok (Eveline_maakt_het)",
       "tekst": "Fantastische en leerzame workshop Whisky stoken gevolgd bij Master Distiller Marcel. Wat een vakman! En uiteraard ook whisky geproefd! Heerlijk! Na de workshop genoten van een goedverzorgde lunch bij de Heische Hoeve. Alles bij elkaar een mooie, inspirerende plek met duurzaamheid hoog in het vaandel! We komen zéker nog eens terug!",
       "datum": "2022-04-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "jm rutten",
       "tekst": "Gastvrijheid staat bovenaan bij deze gedreven mensen",
       "datum": "2022-04-24",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "wim",
       "tekst": "Fantastisch concept, genoten van het Paasarrangement rondleiding door de Whiskey stokerij, dineren (erg goed verzorgd 4 gangendiner) uitgeserveerd bij de camper door hele vrolijke bediening), kamperen en een smakelijk ontbijt uit de goed verzorgde ontbijtmand. Mooie winkel inclusief streekproducten en alles in een prachtige omgeving. Echte aanrader en nieuwe ervaring!",
       "datum": "2022-04-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Alex Welters",
       "tekst": "Het is een beleving. Ik raad het 1ieder aan ze hebben ook 1vega kaart dus voor ieder iets wils. Geniet als je er bent of laat het je overkomen.. Fijne bediening en gezellig.",
       "datum": "2022-04-17",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ronald Kruizinga",
       "tekst": "Het was ons tweede bezoek en we hebben weer genoten, we werden bij aankomst zelf herkend door Chantal. Het diner arrangement en de ontbijtbox waren geweldig. Ook het personeel is super vriendelijk met name Marieke die ons het eten bracht. Een aanrader.",
       "datum": "2022-04-16",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Brenda van den Berg",
       "tekst": "Geweldige ambiance!!! Super gezellig ingericht. Lekker eten. Alles in stijl van de whisky die ze maken. Het was net een minivakantie!",
       "datum": "2022-04-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "maurice swanenberg",
       "tekst": "Net een geweldige rondleiding gehad van Ruud! Hier nog meer geleerd en genoten dan tijdens mijn rondleiding in Schotland. Oprecht een hele sterke aanrader!",
       "datum": "2022-03-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Han de Raaff",
       "tekst": "Leuke rondleiding, Brabantse gezelligheid en heerlijk gegeten. Een aanrader",
       "datum": "2022-03-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Thijs Evers",
       "tekst": "Wat een heerlijke zondagmiddag. We begonnen met een geweldige rondleiding in de distilleerderij door eigenaar Dennis, gevolgd door een dram Bus whisky. Daarna geborreld in het gezellige restaurant en genoten van een overvloedig 4-gangen menu en jullie typisch Brabantse gastvrijheid. @team BUS: we komen graag nog een keer terug!",
       "datum": "2022-03-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Roel Wolfert",
       "tekst": "Heerlijk geluncht, mooie omgeving en leuke originele gerechten op de kaart. Lokale producten voeren de boventoon!",
       "datum": "2022-03-21",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Alexander Westdijk",
       "tekst": "We hebben een top weekend gehad hele leuke en interessante rondleiding en uitleg hoe de whiskey wordt gestookt. Lunch en diner waren ook super. Echt klasse. We komen zeker terug. Het bedienend personeel is heel vriendelijk.",
       "datum": "2022-03-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nellie van Eijk",
       "tekst": "Een verjaardagscadeau voor mijn man: een rondleiding door de Whiskystokerij en een viergangen diner. Alles was perfect geregeld. We hebben genoten, met dank aan een enthousiaste Ruud(geniet van je slagroomtaart ;) van Bus Whisky, lekker eten en de super vriendelijke bediening van de Heische Hoeve.",
       "datum": "2022-03-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rob Heeren",
       "tekst": "Onder enthousiaste begeleiding een rondleiding gehad. Zeker een aanrader!!",
       "datum": "2022-02-26",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Kim H.",
       "tekst": "Top ervaring. Hele leuke whisky rondleiding gehad, uniek verhaal. Heerlijk gegeten en het personeel is zeer vriendelijk.",
       "datum": "2022-02-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Vincent Kappé",
       "tekst": "Schitterend bedrijf vol passie en liefde voor de producten in een geweldige omgeving... tot snel!",
       "datum": "2022-02-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Audriëtte van Hoek",
       "tekst": "Wat een ontzettend relaxed weekend! Zeker een aanrader. Enthousiaste rondleiding, leuke ambiance, lokale producten, leuke vriendelijke bediening . Gezellig wandelen. Wij komen graag nog eens terug.",
       "datum": "2022-02-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jaqueline Stins",
       "tekst": "Heerlijke overnachting gehad. Leuke rondleiding en uitleg over de whisky.En super gegeten. Echt een aanrader!!",
       "datum": "2022-02-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Parel Administratie & Advies",
       "tekst": "Geweldig weekend gehad bij Bus Whisky Distillers, leuke rondleiding en heel lekker eten dat op verassende wijze werd geserveerd !!",
       "datum": "2022-02-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marc Ritter",
       "tekst": "We hebben echt een super weekend gehad op de “lockdown-camping” Whisky proeverij en een 5 gangen diner wat gewoon aan de camper (of caravan) deur werd bezorgd. Zeer vriendelijk personeel en leuk ook dat je gewoon een plekje zelf mag zoeken waar je wil staan. T schijnt dat ze dit ook in de zomer doen….wij komen zeker weer terug!",
       "datum": "2022-01-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Susan van Erp",
       "tekst": "We hebben genoten van de whiskey proeverij en het heerlijke diner en ontbijt in onze camper. Het wordt allemaal super leuk gepresenteerd.",
       "datum": "2022-01-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Sezelke de Wolf",
       "tekst": "Genoten van de camping lockdown deal. Op een zeer originele manier culinair verwend door een veelal jong en enthousiast team mensen die zich duidelijk niet uit het veld lieten slaan door de beperkingen in deze tijd. Heerlijk gegeten. Goed verzorgde sanitaire voorzieningen. Mooie kampeerplek, heel leuk gedaan met die vuurschalen en lichtjes rond de vijver.",
       "datum": "2022-01-22",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "P Jochems",
       "tekst": "Gewoon geweldig zoals het verzorgt is, we hebben genoten van een Lockdown aragement.leuke whiskey proeverij en een heerlijk diner in onze caravan. Medewerkers heel vriendelijk. We zijn echt weer heerlijk verwend in deze vervelende tijd. We komen zeker nog een keer terug.",
       "datum": "2022-01-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marian Willekes",
       "tekst": "Op kerstavond een heerlijk diner...lockdown deal in je eigen camper! Wat een geweldig concept. Wij waren er in april ook en het eten blijft van een zeer hoge kwaliteit! Gezellig aangekleed met lichtjes... een prachtig begin van kerst 2021! Dank jullie wel!",
       "datum": "2021-12-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jurgen Janssen",
       "tekst": "We hebben kerstavond een heerlijk 4 gangen diner gegeten in onze camper, geserveerd door een zeer charmante kerstvrouw. Was helemaal af en we komen zeker een keer terug voor de rondleiding door de whisky distilleerderij.",
       "datum": "2021-12-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "G GIJSBERTSEN",
       "tekst": "Een geweldig leuke ervaring en heerlijk gegeten in onze eigen camper. Echte aanrader",
       "datum": "2021-12-20",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Okko Venema",
       "tekst": "Wat hebben we genoten van de rondleiding en uitleg van de whiskystokerij, het heerlijke diner wat op een originele manier bij ons bij de camper werd gebracht. En dan de volgende morgen een mand vol heerlijkheden als ontbijt. Dit is een echte aanrader!!!",
       "datum": "2021-12-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Yvette Bastian",
       "tekst": "Wow, wat hebben wij genoten! De enthousiaste rondleiding, het heerlijke diner in de camper, mooie plek aan het meertje waar we met de kids tot laat in de avond tussen de gangen door heerlijk bij het vuurtje konden zitten. En om het helemaal af te maken de super uitgebreide ontbijtmanden de dag erna. Alles klopte! Dit is nu omdenken als ondernemer. Complimenten ook voor de super hartelijke bediening. Bedankt voor een heel geslaagd weekend.",
       "datum": "2021-12-19",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Anja Eerdmans",
       "tekst": "Hele leuke rondleiding en informatie over Bus Whisky Distillers en daarna een tongstrelend viergangendiner in mijn camper, Buitengewone kwaliteit. Een aanrader",
       "datum": "2021-12-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Yvonne Schreurs",
       "tekst": "Super service en luxe heerlijk programma food & beverage 👍🏼",
       "datum": "2021-12-12",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Jos Welbers",
       "tekst": "Wat een fantastisch bedrijf! Heel fijne ervaring gehad met de mensen van Bus Whisky én de Heische Hoeve. Deze mensen denken met je mee in mogelijkheden en niet in onmogelijkheden! Heel fijn weekend gehad met een leuke rondleiding, lekkere whisky en heerlijk eten! Alles verzorgd door zeer vriendelijke mensen. Speciale dank aan John👍🏼",
       "datum": "2021-12-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Mariska Baks",
       "tekst": "Super vriendelijke ontvangst en bediening. Leuke ervaring heerlijke lokale streekproducten. zeker een aanrader",
       "datum": "2021-11-29",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Paul Pouwels",
       "tekst": "Met een schoonzoon heerlijk gelunched met een mooie glas white pale ale en stout uit eigen brouwerij. Hierna een bijzonder onderhoudende presentatie over de geschiedenis van De Heische Hoeve en een rondleiding door de whisky stokerij. Natuurlijk een aantal flessen meegenomen voor onszelf en de overige schoonzonen.",
       "datum": "2021-11-28",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Dietmar Schneider",
       "tekst": "Exzellente Geschichte zu Destille Wir waren begeistert",
       "datum": "2021-11-24",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Frank Schalke",
       "tekst": "Mooie plek, erg leuke bediening en heel lekker eten!",
       "datum": "2021-11-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Hans van Roon",
       "tekst": "Heerlijk gegeten en een hele leuke rondleiding door de stokerij.",
       "datum": "2021-11-21",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jan Huzink",
       "tekst": "Leuke rondleiding door de stokerij gehad, 'savonds lekker gegeten en gedronken . Ook nog een nachtje blijven slapen en na het ontbijt weer vertrokken.",
       "datum": "2021-11-16",
-      "vb": true
-    },
-    {
-      "naam": "Roy Laarman",
-      "tekst": "We hebben erg genoten van de rondleiding. Erg inspirerende verhalen over het ontstaan van de destilleerderij. Leuk en klein. Ook lekker gegeten. We gaan er zeker nog eens heen om te kijken hoe het er dan voorstaat. Succes voor de komende jaren. Oh ja en lekkere whisky ook",
-      "datum": "2021-11-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Chantal Pennings",
       "tekst": "Hier geweest voor een rondleiding. Wat een bijzonder verhaal achter deze onderneming, vertelt door de eigenaar zelf. Afgesloten onder het genot van een glaasje van het eigen product",
       "datum": "2021-11-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jo-Anne Jacobs",
       "tekst": "Heerlijk gegeten en prachtige plek om te vertoeven. We hebben een heerlijke avond gehad.",
       "datum": "2021-11-13",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "F. Verzantvoort",
       "tekst": "Rondleiding was interessant. Duurzaamheid hoog in het vaandel. Prima single malt whisky van drie jaar oud. Wij zijn benieuwd naar de vijf jaar oude whisky! Gastvrije ontvangst en lekker eten uit de streek. sfeervolle inrichting en heerlijk genieten op het terras. Chapeau Dennis, Ezra & het team!",
       "datum": "2021-11-04",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rian De Lange",
       "tekst": "Wat een mooi concept en wat een leuke gemotiveerde mensen werken hier! De whisky is erg lekker en de ambiance is heel sfeervol. Bovendien is het eten erg lekker. Een aanrader en niet alleen voor whiskyliefhebbers!",
       "datum": "2021-10-28",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Elly Van Tol",
       "tekst": "Duidelijke uitleg over het whisky \" gebeuren \". Vriendelijke mensen. Heerlijk eten.",
       "datum": "2021-10-26",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Paul v.d. camp",
       "tekst": "Heerlijk gegeten en gezellige bediening, helemaal perfect",
       "datum": "2021-10-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Henk van der Graaf",
       "tekst": "Hele leuke rondleiding gehad met aanvullend een glaasje om te proeven. Ook het 4 gangen diner 's avonds was van grote klasse. Een aanrader dit Bus Whisky arrangement.",
       "datum": "2021-10-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jeroen Van Kampen",
       "tekst": "Heerlijk gegeten en zeer gastvrij ontvangen. Zeker een aanrader om daar vaker te gaan eten.",
       "datum": "2021-10-10",
+      "nl": true,
       "vb": true
-    },
-    {
-      "naam": "Helena Lu",
-      "tekst": "Leuke rondleiding goeboekt, door de eigenaar mooie verhalen meegekregen en een kijkje achter de schermen. Een klein slokje na afloop om te proeven uiteraard. Goede whisky! Na de rondleiding een heerlijk hapje gegeten.",
-      "datum": "2021-09-29",
-      "vb": false
     },
     {
       "naam": "Lieve van der Linde",
       "tekst": "We hebben genoten, we hebben het arrangement geboekt met overnachting. De Brabantse hartelijkheid, heerlijke eten en unieke distilleerderij maakten het tot een groot succes. Zeker een aanrader, Groetjes Lieve",
       "datum": "2021-09-28",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ron van Asseldonk",
       "tekst": "Mooie locatie met een leuk vehaal en heerlijke whisky.",
       "datum": "2021-09-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ryan Donkers",
       "tekst": "Mooie locatie, vriendelijke personeel, en heel veel mogelijkheden zoals bijvoorbeeld vergaderingen, spelletjes, elektrische jeeps, overnachtingen en een tour door de whiskey stokerij. De locatie is op een oude varkens boerderij die helemaal omgebouwd is tot vergader ruimte hotel, restaurant en whiskey stokerij/bier brouwerij. Alles hier wordt gemaakt van de lokale producten. Zeker een aanrader voor werk uitjes of vrienden groepen.",
       "datum": "2021-09-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marcel Weijtenburg",
       "tekst": "Fijne whisky proeverij op een mooie lokatie. Prima uitleg en een ontspannen sfeer! Top!",
       "datum": "2021-09-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nicolette Kwetters-van der Kleijn",
       "tekst": "We hebben een ontzettend leuke rondleiding gedaan, heerlijk gegeten en gedronken en daarna overnacht in de B&B. Heel vriendelijk personeel, prachtige locatie. Kortom: een topuitje!",
       "datum": "2021-09-19",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Masja Van Den Broek",
       "tekst": "Een geweldige plek, heerlijke whisky, leuke rondleiding met enthousiaste verhalen en heerlijk eten in het restaurant, met een supersfeertje!",
       "datum": "2021-09-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Floris Noordman",
       "tekst": "Na een rondleiding door de stokerij hebben we hier heerlijk gegeten. De rondleiding zelf was een ervaring. Superleuk en inspirerende verhalen vol toeval, geluk en doorzettingsvermogen. Het eten is fantastisch en de bediening een verademing. Aanrader!",
       "datum": "2021-09-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "C.P.M Meulemans-Reniers",
       "tekst": "Enerverende rondleiding. Prachtig verhaal. Formidabel product. Je kunt er ook lekker eten.",
       "datum": "2021-09-15",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Lonneke Lammerts",
       "tekst": "Een erg leuke en leerzame rondleiding gehad door de whiskeystokerij van Marcel mét een lekker glaasje whisky na... aanrader!",
       "datum": "2021-09-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Milca Graver",
       "tekst": "Alles was geweldig! Super leuke rondleiding, heerlijk eten, ontzettend leuke mensen, prachtige gebouwen en omgeving. Prima kamer. Kortom een aanrader!",
       "datum": "2021-09-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Erik Daub",
       "tekst": "De rondleiding, in combinatie met een goed verzorgde lunch, zorgde voor een unieke ervaring in een authentieke en sfeervolle ambiance! Ik heb vooral genoten van het enthousiasme en de vriendelijkheid van het personeel. Een ervaring om in te lijsten!",
       "datum": "2021-09-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Judith Spierings",
       "tekst": "Super bediening! Super eten! Wat een rust en heerlijk in het groen. Ook super dat er alleen met streek producten gewerkt wordt. ☆",
       "datum": "2021-08-31",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Ineke De Jong",
       "tekst": "Heerlijk gegeten en fijn gekampeerd. Toffe plek met zo veel eigen gemaakte dranken, ingrediënten en gerechten.",
       "datum": "2021-08-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jorn Valster",
       "tekst": "Erg verassend, zelfs een groene \"vegan\" kaart met hele lekkere gerechten.",
       "datum": "2021-08-23",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Robert de Boer",
       "tekst": "Wij waren voor een korte vakantie in Brabant en ons oog viel op een foldertje in het hotel, gevraagd of er nog plaats was voor een rondleiding, dat was er. Erg de moeite waard. Prachtige locatie en de uitleg over het bedrijf en het productieproces was erg prettig en duidelijk, de whisky is ook zeer goed. Lekker van smaak met een prettige afdronk en tinten van vanille. Ik kan dit ten zeerste aanraden.",
       "datum": "2021-08-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Daphne",
       "tekst": "Gezellig restaurant met goede keuze aan verschillende gerechten en vriendelijk personeel. De zelfgemaakte sodas zijn fantastisch! Ook hebben we de whisky rondleiding gehad inclusief een proefglaasje. Zeker een aanrader! Er werd ons veel uitgelegd over het bedrijf zelf een hoe zij hun whisky maken. Heel informatief en de gids wist alles op een enthousiaste manier te vertellen!",
       "datum": "2021-08-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ronald den Haak",
       "tekst": "Leuke ervaring, na afloop heerlijk gegeten op zelfde lokatie.",
       "datum": "2021-08-09",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Nicky Pijnenburg",
       "tekst": "Lekker eten Klaar gemaakt met lokale ingrediënten En top service Een echt aanrader",
       "datum": "2021-08-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "José van Niekerk",
       "tekst": "Wat hebben we genoten van de gastvrijheid, de interessante rondleiding en het heerlijke eten! Alles klopte! We komen graag terug!",
       "datum": "2021-07-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Mark van Os",
       "tekst": "Leuk rondleiding gehad. Alles werd goed en duidelijk uitgelegd door de gastheer. Ook op het terras na de rondleiding goed en vriendelijk geholpen.",
       "datum": "2021-07-18",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Maud van de Weem",
       "tekst": "Super toffe workshop gevolgd waarbij we veel informatie hebben gekregen over het stookproces dat komt kijken bij het maken van whisky. Er werden ook veel mooie en eerlijke ervaringen gedeeld. Echt een aanrader op een super mooie locatie.",
       "datum": "2021-07-11",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "mineke van putten",
       "tekst": "Heerlijk gegeten. Super gastvrije bediening. Prachtige ambiance en prettige sfeer! Gewoon genieten!",
       "datum": "2021-07-05",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Hi Joosten",
       "tekst": "Heel verassend en gezellig, leuke rondleiding en lekker en sfeervol gegeten! Hier komen we zeker nog eens terug!",
       "datum": "2021-07-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Harrie van Dierendonck",
       "tekst": "Hele leuke workshop, echt een aanrader voor de whisky liefhebber.",
       "datum": "2021-07-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ellen Peeters",
       "tekst": "14 dg op de camping vertoefd. Dikke vette aanrader is het! Super vriendelijk personeel, top locatie, zeer sfeervol, eten en drinken om je vingers bij af te likken, in directe omgeving veel wandelmogelijkheden en een giga leuke boerderijwinkel aanwezig. Meer dan chapeau voor allen daar. Wij komen zeker nog eens terug!",
       "datum": "2021-06-29",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "K mindef",
       "tekst": "Voor ons was het een mooie beleving. Hebben genoten van het heerlijke eten, goede bediening en de rondleiding die heel duidelijk werd verteld. Het is een aanrader.",
       "datum": "2021-06-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Piet Verschoor",
       "tekst": "Een hele gezellige ochtend gehad bij Bus whisky, workshop whisky stoken gedaan.",
       "datum": "2021-06-27",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "laura",
       "tekst": "Wat een ludieke plek. Alles goed. Mooie plek, super aardig personeel, leuke activiteiten, goed verzorgd terras, aantrekkelijk winkeltje. Een aanrader voor wie eens anders dan anders wil kamperen.",
       "datum": "2021-06-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Evert Mosch",
       "tekst": "Dit concept wekt super, in combinatie met een bezoek op hun camping, 's avonds broodjes doorgeven 's morgens versgebakken ophalen.",
       "datum": "2021-06-20",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Iris Stevens",
       "tekst": "Wat hebben jullie het geweldig voor elkaar! We hadden de whisky rondleiding, diner, overnachting en ontbijt. Super leuk en interessant om te horen en zien hoe jullie het bedrijf hebben opgebouwd, uitgebreid en nog steeds nadenken over leuke dingen. Echt aan alles is gedacht. Jullie zijn trots op je bedrijf, dat stralen jullie uit. Heel terecht! Wij komen graag nog eens terug.",
       "datum": "2021-06-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Hester Everts",
       "tekst": "Heerlijk gegeten en super bediening. Hele aardige mensen en leuke locatie. Een echte aanrader. Ook de whiskey was lekker :)",
       "datum": "2021-06-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rene Kremers",
       "tekst": "Excursie was echt top, wat een enthousiasme. Mooi om te zien hoe ecologie verbonden word met economie. Ook de manier van kijken naar een crises, crises is kansen, van olie crises, varkens pest naar COVID, elke keer weer nieuwe kansen.",
       "datum": "2021-06-16",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Mike Hanssen",
       "tekst": "Wij hebben gebruik gemaakt van de lockdown deal bij Bus Whisky. Top ervaring, de rondleiding wordt met heel veel enthousiasme gegeven in dit geval bij ons door de eigenaar en de glazen werden 2 keer gevuld top! Het eten smaakte erg goed, en het personeel tijdens het ontbijt en het diner waren erg vriendelijk! De whisky smaakte ook top trouwens ;)",
       "datum": "2021-06-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Floor Schouten",
       "tekst": "Bus Whisky en De Heische Hoeve is een fantastische idyllische omgeving. Marcel heeft ons meegenomen in de wereld van Whisky, het was geweldig! Een toegevoegde waarde aan ons vader-dochter weekend. Bedankt.",
       "datum": "2021-06-06",
+      "nl": true,
       "vb": false
-    },
-    {
-      "naam": "Evelien B",
-      "tekst": "De B&B lockdowndeal, wat een aanrader! Super gastvrij, leuke rondleiding en heerlijk gegeten... Ondanks de Corona een fantastische avond gehad! Niets was teveel, alles kon!",
-      "datum": "2021-06-05",
-      "vb": true
     },
     {
       "naam": "no worrys",
       "tekst": "Heerlijk nachtje gehad ,goede keuken is een aanrader 😀",
       "datum": "2021-06-02",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marleen van Milgen",
       "tekst": "Top tijd gehad bij Bus Whiskey! Wij hadden een weekenddeal met rondleiding, aansluitend dineren, overnachten en ontbijt. Alles was goed geregeld en sloot mooi op elkaar aan. Het 4-gangen diner en ontbijt waren heerlijk! Aanrader!",
       "datum": "2021-05-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rob Z",
       "tekst": "Beautiful and relaxing location for a weekend of good food and drinks. Local products combined with some excellent cooking ensures a perfect diner and breakfast. Good choice of wines, beers and obviously the delicious whisky from BUS distillery. Rooms are basic and clean, staff is very friendly. We would absolutely recommend this location !!",
       "datum": "2020-12-14",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Mark van Zomeren",
       "tekst": "Geweldige ervaring, fantastisch eten, leuke rondleiding en lekkere whisky! Ben benieuwd naar de geur en smaak als er een 12 yo uit komt! De medewerkers leggen ziel en zaligheid in hun werk, super leuk om te zien!",
       "datum": "2020-12-07",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Patricia Hendriks",
       "tekst": "Voortreffelijk uitgebreid diner. Oog voor detail; in aankleding, service en in presentatie van gerechten. Interessante en leuke tour. Daarnaast bewondering voor de creativiteit en wendbaarheid van dit bedrijf in moeilijke tijden! Een echte aanrader voor een heerlijk culinair nachtje weg!",
       "datum": "2020-12-07",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Winifred De boer",
       "tekst": "Wat een toffe locatie en super gegeten en leuke rondleiding whiskey distilleerderij een gezellige plek om te verblijven Knap staaltje omdenken Dennis een schot in de roos nu de olijfbomen gepland komen we ook voor de olie bij je langs",
       "datum": "2020-12-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jo Wetzels",
       "tekst": "We hebben het Lockdown deal arrangement gedaan. Echt heel geslaagd. Heerlijke plek om te vertoeven. Super vriendelijke bediening. Het eten is heel erg goed, in de kamers is aan alles gedacht en we hebben genoten van de rondleiding in de distilleerderij. Wij komen er zeer zeker terug. Een aanrader !!",
       "datum": "2020-12-05",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "John Vermeer",
       "tekst": "Leuke lockdowndeal gehad met ons gezin op mijn eigen verjaardag. Inderdaad, neem geen bitterballen voor het diner, want dat is overvloedig. Ook voor vega's als wij helemaal goed. En een leuk verhaal bij de rondleiding van Dennis.",
       "datum": "2020-11-30",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bram van der Welle",
       "tekst": "Ontzettend leuk en verrassend. Heel lekker diner en puik ontbijt. Echt iets om te doen. Vr gr Bram.",
       "datum": "2020-11-28",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jerry de Cloe",
       "tekst": "Fantastische ervaring. Een interessante rondleiding gekregen met daarna een sublieme 4 gangen diner en heerlijke overnachting. Dit alles begeleid door zeer vriendelijk personeel.",
       "datum": "2020-11-16",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Sandra van Wijngaarden",
       "tekst": "Topplek in mooie omgeving! Rondleiding leuk, 4 gangen diner en ontbijt was heerlijk, knusse schone kamer. Gastvrij!!",
       "datum": "2020-11-09",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Toni Bos",
       "tekst": "Een en al verwennerij met het arrangement bij Bus Whisky! Gezellige ontvangst en accomodatie, vriendelijke bediening die je in de watten legt bij het heerlijke diner. Leuke en interessante rondleiding in de distilleerderij! Aanrader!",
       "datum": "2020-10-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Brord van Hees",
       "tekst": "Heel interessante rondleiding op een schitterende locatie. En, niet onbelangrijk, ....heerlijke whisky!",
       "datum": "2020-08-23",
-      "vb": false
-    },
-    {
-      "naam": "jessica van der lingen",
-      "tekst": "Heerlijke middag en avond gehad bij Bus Whisky Echte ambacht hier🥃🥃👌 Ruiken is proeven. Klein en eerlijk. Wij houden ervan!! Het eten in het restaurant was ook top. Bedankt voor de super leuke rondleiding Groetjes Arno en Jessica",
-      "datum": "2020-09-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Heer Olivier R Bommel",
       "tekst": "Superleuke omgeving. Heerlijk gegeten. Veel gerechten worden met de zelf gestookte Whiskey bereid. Spontaan werd door het vriendelijke personeel een rondleiding aangeboden. Wat een geweldige omgeving, supervriendelijk en opmerkzaam personeel.",
       "datum": "2020-09-17",
-      "vb": false
-    },
-    {
-      "naam": "Gerrie Kokken-Bruijnes",
-      "tekst": "Erg leuke rondleiding (1 uur) in deze (kleine) distilleerderij. Kennis opgedaan van het proces en aan het eind \"de confrontatie met het product\". Er wordt hier een heerlijke whisky gemaakt. Een aanrader (zowel de rondleiding als de whisky). Ook nog gegeten in het bijbehorende restaurant waar in de diverse gerechten de whisky verwerkt wordt. En ook daar werden we blij van!",
-      "datum": "2020-09-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ilona Tielemans",
       "tekst": "Warm ontvangen Bedrijf met brede opzet waar de whisky een onderdeel van is Rondleiding was volledig en alle tijd voor vragen De whisky ervaarde ik als een eerlijke open smaak",
       "datum": "2020-09-12",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rebecca Schaefers-Buijs",
       "tekst": "Super leuke rondleiding gehad met een enthousiaste gids, zeker een bezoekje waard! (en de whisky is top!)",
       "datum": "2020-08-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Grace Romijnders",
       "tekst": "Lekker gegeten op een prachtige locatie, geweldige bediening, we hebben genoten van een heerlijk drie gangen diner en hebben een top-avond gehad.",
       "datum": "2020-08-22",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Antonie Bellemakers",
       "tekst": "Enthousiaste whiskymakers. De liefde en passie voor het product spat er van af. En nog lekker ook.",
       "datum": "2020-08-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nighthawk",
       "tekst": "Het was een leuke rondleiding en van alles gezien en geleerd en geproeft. Aan het eind een leuk aandenken meegenomen van de winkel voor thuis.",
       "datum": "2020-08-19",
-      "vb": false
-    },
-    {
-      "naam": "Edwin Broens",
-      "tekst": "Leuke rondleiding in deze kleinschalige whiskey stokerij",
-      "datum": "2020-07-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Angelique de Groot",
       "tekst": "Wat was het leuk/lekker en gezellig. Heerlijke whisky! P",
       "datum": "2026-10-20",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ruud van Gerwen",
       "tekst": "Met onze vriendengroep zijn we verrast door de vriendelijke service, de enthousiaste begeleiding, eigen ruimte binnen het complex en de aandacht voor ons als groep. Dat natuurlijk naast de zeer kundige inhoudelijke whisky-verhalen.",
       "datum": "2026-10-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Harry Bal",
       "tekst": "Gewoon geweldige locatie... circulair biologisch gemoedelijk",
       "datum": "2026-09-08",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Whiskeybar on Tour",
       "tekst": "Na een leuke rondleiding hebben we het 3 gangen verassingsdiner gehad. Deze was inderdaad super verassende en erg lekker. We hadden de camperplek geboekt, en die is erg fijn te noemen. Dus al met al een echte aanrader",
       "datum": "2026-07-11",
-      "vb": true
+      "nl": true,
+      "vb": false
     },
     {
       "naam": "Fred Kofman",
       "tekst": "Heerlijk er tussenuit. Verl activiteiten, goed restaurant.",
       "datum": "2026-06-20",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Diana Ascencion",
       "tekst": "Wat een verrassend leuke locatie! We hebben een heel gezellig teamuitje achter de rug. De 4x4 ecotrail en het kleiduivenschieten vielen goed in de smaak. Daarna nog een inspirerende rondleiding door de whiskystokerij en een smakelijk diner in het sfeervolle restaurant. Aanrader!",
       "datum": "2026-06-09",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Koen",
       "tekst": "We hebben met een groep van tien personen een fantastische dag gehad bij de Heische Hoeve. De ontvangst was vriendelijk, de lunch was uitstekend verzorgd en de 4x4 Ecotrail was een unieke ervaring voor iedereen. Als afsluiting hebben we genoten van een mooie en interessante whiskytour. Bedankt voor de gastvrijheid en de goede organisatie. We kijken met veel plezier terug op deze dag.",
       "datum": "2026-03-12",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Regina Beijleveld",
       "tekst": "Een top locatie, zeker voor Kerstuitjes. Alles klopt en is goed verzorgd, de mooie locatie zelf, het gastvrouw/ gastheerschap, de off road Jeep tours, heerlijk diners met verse streekgerechten, open haard binnen en buiten, echt een heerlijk sfeervolle plek waar wij zeker steeds weer terug komen!",
       "datum": "2025-12-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Madhur Bhargava",
       "tekst": "Nice wedding venue. We were here to attend a friend's wedding. There is plenty of parking which already helps. The farm is plenty spacious to host a big dance/celebration floor. There are also rooms on-site for overnight stay.",
       "datum": "2025-06-09",
-      "vb": true
-    },
-    {
-      "naam": "Carla Berghout",
-      "tekst": "Camping culinair was ook nu geweldig ondanks de andere opzet. Blij dat we meerdere dagen konden blijven met de camper. Leuke en lieve mensen die iedereen een fijne tijd willen geven",
-      "datum": "2025-05-16",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Arnold R",
       "tekst": "Nette ontvangst. En mensen met gevoel voor humor. Mooi gedaan en gezellig.",
       "datum": "2025-02-17",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "B&B “B&B Tegels en Sanitair” Tegels en Sanitair",
       "tekst": "Super goed georganiseerd bedrijfsuitje, leuke activiteit en heerlijk eten. Zeer gedreven personeel! Onze deelnemers waren allemaal heel enthousiast! Voor herhaling vatbaar",
       "datum": "2025-01-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bob van den Brink",
       "tekst": "Het is een erg mooi en een interresant b&b. Ik had ook geluk met het weer want het sneeuwde lekker 😁",
       "datum": "2025-01-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Margit Van Keulen",
       "tekst": "Teamuitje met overnachting gedaan hier; supermooie en sfeervolle locatie in n landelijke omgeving. Service en kwaliteit echt prima, wij waren zeeer tevreden; een aanrader!",
       "datum": "2024-11-09",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Tom Wagener",
       "tekst": "Erg mooie locatie! De sfeer is er gezellig en de mensen aardig.",
       "datum": "2024-10-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Brushcom TV",
       "tekst": "Wij hebben een fantastisch bedrijfsuitje gehad bij de Heische Hoeve. Het eten was echt heerlijk, de bediening en begeleiding was top. Zo betrokken en vriendelijk. We voelden ons erg welkom en hebben er een feestje van gemaakt.",
       "datum": "2024-10-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marc Fleskens",
       "tekst": "Leuke locatie voor zakelijke heisessie. Ik heb er 2 dagen gezeten. Een rondleiding door de whiskey stokerij is een echte aanrader!",
       "datum": "2024-10-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Frank d'Achard van Enschut",
       "tekst": "Super aardig personeel, leuke activiteiten en een schitterende locatie! Top plek! Vooral het buggy rijden 😁",
       "datum": "2024-10-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Edwin Kruitbosch",
       "tekst": "Wat een fijne plek. Mooie trouwlocatie. Heel fijn eten en mooie wijnen op de kaart. Super vriendelijke medewerkers",
       "datum": "2024-09-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marije Bos",
       "tekst": "We hebben erg genoten! Kamer was prima, en rondleiding en eten waren fantastisch!",
       "datum": "2024-09-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jurriaan Cohrs",
       "tekst": "Prachtige rustige plek, Wij waren er voor een bruiloft. Ruime opzet en veel plek voor verschillende inrichting/ activiteiten",
       "datum": "2024-08-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bram Brantjes",
       "tekst": "Prachtige locatie was er bij een huwelijk met erg veel eigen initiatief. Wat men moest organiseren was prima. Iedereen was blij en ik ook.",
       "datum": "2024-07-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Diana Ophorst",
       "tekst": "We hebben daar een teamuitje gedaan. Buggy rijden en pizza maken. Was super leuk om te doen. Vriendelijk personeel. We hebben er niet geslapen.",
       "datum": "2024-06-24",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Stefan Hoeijmakers",
       "tekst": "We hebben er met eco buggy gereden met een groep. Helemaal top.. daarna met mooie streek en eigen producten voor de BBQ. Goede uitleg en service. Complimenten en een aanrader..",
       "datum": "2024-04-20",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Anna Teebee",
       "tekst": "Ontzettend fijne avond gehad. Wat een top service en begeleiding van Bryan (en Marlies). Bryan heeft ons de hele avond fantastisch geholpen.",
       "datum": "2024-04-09",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Theo Naus",
       "tekst": "Rondleiding bij Bus Whisky gecombineerd met vier-gangen menu, lekker gegeten",
       "datum": "2024-03-12",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Chiel van Ewijk",
       "tekst": "We had a great time. Authentic place. Sustainable and craft products.",
       "datum": "2024-03-10",
-      "vb": true
-    },
-    {
-      "naam": "Nikki van Dijk",
-      "tekst": "Echt een heerlijke ervaring gehad bij de Heische hoeve. De rondleiding in de distilleerderij was leerzaam en gedaan door een gepassioneerde rondleider. Het restaurant heeft voldoende keus, ontzettend leuk personeel en heerlijk eten en drinken van lokale boeren. Echt een aanrader!",
-      "datum": "2024-02-19",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Geertje Damen",
       "tekst": "Een geslaagd kerstkoken en whisky experience. Dank jullie wel voor decservoce en gezelligheid.",
       "datum": "2023-12-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Erik Boss",
       "tekst": "Leuke activiteiten, waaronder het laserkleiduifschieten ;-)",
       "datum": "2023-10-29",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Karin Hegeraat",
       "tekst": "Super leuke rondleiding gehad door Ruud, die vol enthousiasme vertelde over de whisky. Daarna lekker geborreld op het leuke terras en aansluitend heerlijk 3 gangen menu gegeten. Dit werd op een leuke manier opgediend. Personeel is VRIENDELIJK en GASTVRIJ! Aanrader en ik kom er zeker terug!",
       "datum": "2023-10-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "andré Janssen",
       "tekst": "Hele leuke rondleiding door de brouwerij. Super gastvrij personeel. Nette kamers om te overnachten. Het eten is gewoon heerlijk, je proeft meteen dat alles vers bereid is .",
       "datum": "2023-10-10",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Twan Wolters",
       "tekst": "Vandaag een uitje gehad met onze club. Gekozen voor een 4x4 arrangement. De ontvangst door Bryan was vriendelijk en de uitleg over het arrangement was duidelijk. De 4x4 tocht was formidabel. De bediening en het menu waren meer dan goed, zeker voor herhaling vatbaar. Bryan en team Heische Hoeve bedankt voor deze leuke ervaring, namens onze leden en bestuur HDLC zendamateurs",
       "datum": "2023-10-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Henry Hubers",
       "tekst": "Vooral de wishkey stokerij bezocht toch wel indrukwekkende onderneming",
       "datum": "2023-10-05",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Mandy Duijmelink",
       "tekst": "Ideale lokatie voor bruiloften/feesten e.d. Mooi en landelijk met veel mogelijkheden!",
       "datum": "2023-09-04",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Hielke S2",
       "tekst": "Echt leuk! Ik raad het zeker aan, geweldige service.",
       "datum": "2023-07-31",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Kees M",
       "tekst": "Geweldige lokatie voor een familiefeestje, bedrijfsuitje of gewoon gezellig ff gaan eten of borrelen. Wij hebben een bedrijfsuitje gehad met activiteiten en afsluitend met een BBQ. Alles tot in de puntjes verzorgd en geregeld. Echt een aanrader voor plezier en vertier……!!!!",
       "datum": "2023-06-29",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Christine Sijbesma-Welters",
       "tekst": "Het was een geweldige restaurant en de bediening is ook super. Ze gebruiken alles uit hun eigen tuin. De witte wijn is ook heerlijk. Echt een aanrader.",
       "datum": "2023-06-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Erreper",
       "tekst": "Erg mooie en groene locatie met genoeg leuke groepsactiviteiten. Ook geschikt voor bruiloften en feesten. Uitgebreid barbecue arrangement en lekker lokaal bier.",
       "datum": "2023-06-13",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Mark van Herk",
       "tekst": "Hier is het echt geweldig mooi en gezellige. Was een top dag. 100%",
       "datum": "2023-05-29",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Cor Koeling",
       "tekst": "Mooie rustige omgeving. Goede bediening. Bruiloft gevierd.",
       "datum": "2023-05-27",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "patheesen",
       "tekst": "Great venue for a wedding, it’s an all in one option. Everything was well taken care of.",
       "datum": "2023-04-16",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Twan van Bakel",
       "tekst": "Rondleiding Bus Whisky. Fantastisch, mooie beleving. Zeker met de achterliggende gedachte om alles te gebruiken. Succes Dennis en de rest van het team.",
       "datum": "2023-04-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Liset Zwijgers",
       "tekst": "Prachtige locatie, super lekker eten en het personeel Petr, Brian, Sonja en Marieke waren echt super.",
       "datum": "2023-04-02",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Johanna Duinkerke",
       "tekst": "Heel vriendelijk en spontaan personeel stond altijd voor je klaar",
       "datum": "2023-03-13",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "ruud marcus",
       "tekst": "Mooiste is dat ze van korrel naar borrel allemaal in eigen hand hebben. Ze weten welke kwaliteit de vaten,hebben waar de whiskey in wordt gelagerd. De rest van de info staat ook goed vermeld op de site.",
       "datum": "2023-02-17",
-      "vb": false
-    },
-    {
-      "naam": "Judith Schumacher",
-      "tekst": "Prachtig bedrijf heeft men hier. Gastvrij, heerlijke whisky, leuke rondleiding en we hebben zalig gegeten! Vooral leuk ook de kleine details en dank voor de leuke verjaardags verassing. Wij hebben genoten.",
-      "datum": "2023-02-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Michiel Van Baardwijk",
       "tekst": "Super locatie, Whiskey proeverij geweldig geregeld. PERFECT 🥰",
       "datum": "2023-02-05",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Theo van den Oetelaar",
       "tekst": "Rondleiding gehad, heel duidelijk en interessant, fijne gids !!",
       "datum": "2023-01-09",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jacq Oosterwijk",
       "tekst": "Hier een supertoffe dag gehad samen met mijn collega's. Aanrader voor veel gezelligheid met een club vruenden of collega's.",
       "datum": "2022-12-02",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jessy Steenbekkers",
       "tekst": "Voor de derde keer organiseren wij hier onze bedrijfs-hackathon. Snel internet, goede verzorging en mogelijkheid om te overnachten zijn voor ons belangrijke selectie criteria. Het eten is prima, je kunt ook fijn naar buiten waar veel plaatsen zijn waar je met een groepje kunt zitten. De locatie is bourgondisch gezellig, kortom een fantastische omgeving om wat teambuilding te doen.",
       "datum": "2022-11-14",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "marianne faro",
       "tekst": "Nice venue for a meeting with overnight stay. Meeting room is different than the one-size-fits-all versions: with a fireplace and a couch. For food we had the bbq that we could make ourselves. Pubquiz included. Rooms ok for 1 night.",
       "datum": "2022-11-12",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "jo brieer",
       "tekst": "Fantastische lokatie, leuke whiskey tour, lekker geproefd en een heerlijk restaurant. Ik kom gauw terug !",
       "datum": "2022-08-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "albert van den bos",
       "tekst": "Heel interessant. Leuke uitleg. Echt een gezellige plaats om te zijn",
       "datum": "2022-08-04",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Eric Janssen",
       "tekst": "Na een \"valse start\" een middag eten, drinken en een rondleiding door de wiskystokerij van Bus wisky. Een bedrijfje met mensen met passie en doorzetters. Het eten werd in 3 gangen creatief uitgeserveerd en de smaken waren heerlijk. Wij hebben een prima middag beleeft en kan het iedereen aanbevelen die van wisky en lekker eten houd. Aanrader!",
       "datum": "2022-07-30",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Karin H (Kay)",
       "tekst": "Prachtige locatie voor een DIY wedding of evenement. Mooie natuur en diverse mooie zalen en settings inclusief overnachting plekken",
       "datum": "2022-07-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Daniel Martin",
       "tekst": "Used for the day for an offsite work function. Unique and great location that really allowed the team to focus and collaborate. Some different team building actives vs. the norm, highlight of which was a fascinating walking talking tour of the venue with the owner, a real entrepreneur full of resilience. Would definitely use again!",
       "datum": "2022-07-20",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Yvonne DeMul",
       "tekst": "Wij komen al jaren voor een teambuildingsevent voor onze internationale managementleergang bij de Heische Hoeve. Altijd top geregeld, enthousiast personeel, super mooie locatie.",
       "datum": "2022-07-03",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Danny Driessen",
       "tekst": "Geweldig mooie locatie, heerlijk landelijk gebied, ook de eetgelegenheid is super, daarnaast ook nog een top whisky distilleerderij waar je op afspraak een rondleiding kan krijgen",
       "datum": "2022-06-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Arno Lucas",
       "tekst": "De Whisky rondleiding was erg leuk om te doen! Bedankt!",
       "datum": "2022-06-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Hans-Juergen Reumerman",
       "tekst": "Geweldige locatie, midden in het groen, met een heel bijzonder oog voor de klant. Ze brouwen bier en destilleren wiskey. We hebben erg genoten van de luxe borrelplaat op een cozy teras.",
       "datum": "2022-06-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Danny Merkelbag",
       "tekst": "Wow wat is deze locatie een pareltje zeg! De rondleiding door de whisky stokerij wordt ook enorm leuk gegeven.",
       "datum": "2022-06-16",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Liesbeth van der Nat",
       "tekst": "Wat een mooie omgeving en heerlijk eten. Ook de rondleiding was erg leuk en informatief. Een hele leuke middag gehad. @Buswhisky",
       "datum": "2022-06-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Jaco van Beek",
       "tekst": "Mooie locatie, vriendelijk personeel. Buggies mogen iets beter onderhouden worden.",
       "datum": "2022-05-28",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "pw",
       "tekst": "Leuke rondleiding en lekker whisky gehad, het eten was ook heerlijk",
       "datum": "2022-05-26",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ruben Scheer",
       "tekst": "Zeer rustig gelegen restaurant/ bierbrouwerij/ whisky distilleerderij met enthousiast personeel dat graag vertelt over de diverse spijzen en dranken.",
       "datum": "2022-04-06",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Nell vandeSande",
       "tekst": "Fantastische ervaring. Mooie locatie, alles klopt. Fijne rondleiding fantastisch diner en vanochtend heerlijk ontbijt. Een aanrader en vergeet niet de boerderijwinkel te bezoeken!",
       "datum": "2022-03-31",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Els van der graaf",
       "tekst": "Wat een geweldig bedrijf. Wij hebben hier de whisky stokerij bezocht en avonds heerlijk gedineerd, geslapen in de B&B en ontbeten. Alles bijzonder goed.",
       "datum": "2022-03-08",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Dietmar Schneider",
       "tekst": "Top ***** Fantastischer Service Super Essen Es wird auf Wünsche des Gastes eingegangen Alle im Haus haben Zeit für den Gast Gerne wieder",
       "datum": "2021-11-26",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Maarten Jansen",
       "tekst": "Super mooi opgezet. We kwamen hier om een bierpakket op te halen, Bram gaf daarbij een duidelijke en leuke rondleiding. Een mooie lokatie en mooi om te zien hoe alles zo lokaal mogelijk wordt gedaan.",
       "datum": "2021-11-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Clemens Binkhorst",
       "tekst": "Namens onze groep wil ik team Heische Hoeve enorm bedanken voor het gezellige en goedverzorgde programma bierbrouwen en bbq-en. Iedereen in onze groep (bestaande uit dames en heren tussen 45 en 90) heeft er enorm van genoten . Het was een hele leuke workshop en zowel de brouwmiddag als de bbq was met heerlijke streekproducten. Bedankt u heeft er ruim 20 ambassadeurs bij!",
       "datum": "2021-10-14",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Debbie Geertsma",
       "tekst": "Super leuk om dit plekje te bezoeken. Het eten was voortreffelijk diner en ontbijt zo veel variatie.",
       "datum": "2021-08-25",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Antoine le Pecheur",
       "tekst": "Lekker gegeten en een hele leuke rondleiding door de whiskeystokererij gehad.",
       "datum": "2021-08-21",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Lord William Sr De Weerd",
       "tekst": "In 1 woord uitmuntend, het lijkt wel een sterren restaurant",
       "datum": "2021-08-19",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Eva Hebbing",
       "tekst": "Echt een geweldig leuke tijd gehad met onze tentjes op het trouweiland. Schoon sanitair. 2x luxe en 1x vega bbq pakket besteld, deze waren beiden fenomenaal lekker. Al het personeel was ontzettend gastvrij en vriendelijk. Wij komen zeker terug!",
       "datum": "2021-07-26",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Mirella van der Meulen",
       "tekst": "Hartstikke leuk, heerlijk eten, geweldige whisky bij de rondleiding",
       "datum": "2021-07-23",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "André Broens",
       "tekst": "Geweldige locatie. Wat geschiedenis. Wat een perfecte producten. Weergaloos!",
       "datum": "2021-07-21",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Stan",
       "tekst": "Zeer sfeervolle camping. Zowat alle producten van het uitgebreide ontbijt en diner zijn zelfgemaakt of streekproducten. Door de mooie en rustige ligging en de boomgaarden waan je jezelf in het buitenland. Medewerkers met hart voor de zaak die goede service leveren. De whisky-rondleiding is zeker een aanrader.",
       "datum": "2021-06-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Evert Mosch",
       "tekst": "Uniek concept, dineren en ontbijten bij je tent of camper, een super 4 gangen diner met de mobiele BBQ bij je plaats, sjappo dit was echt genieten.",
       "datum": "2021-06-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Han Pommee",
       "tekst": "De Brabantse rust, gezelligheid en lekkere eten+drinken. Top",
       "datum": "2021-06-14",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Emiel Rinkema",
       "tekst": "Mooie fijne camping. We stonden aan de vijver, heel gaaf. Dine aan de camper gebracht, Super ervaring en zeer goed eten...",
       "datum": "2021-06-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Joyce",
       "tekst": "Dineren op je kampeerplek! Ik hoop dat men dit blijft aanbieden. Geweldig genoten!!",
       "datum": "2021-06-01",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "eva van maanen",
       "tekst": "Mooie plek om te eten, drinken en overnachten. Aanrader!",
       "datum": "2021-05-28",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Miranda Koning",
       "tekst": "Wij hebben een heerlijk weekend gehad op de Heische Hoeve. Super gastvrije mensen en erg lekker eten. Samen met onze honden hebben we genoten van de omgeving en de camping. Gewoon een heerlijke plek om rustig te kamperen. Het terras is erg gezellig ingericht en de winkel met streekproducten maakt het bezoek af! De Whisky van Bus viel ook in de smaak. We komen zeker terug!",
       "datum": "2021-05-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Marian Willekes",
       "tekst": "Wat een fantastisch diner en ontbijt .... mensen zijn de hele avond bezig. We hebben genoten!",
       "datum": "2021-05-15",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bert van Goor",
       "tekst": "Super leuk weekend gehad met het lockdown diner kamperen, heerlijk gegeten, super leuk concept, heel erg vriendelijk personeel , kortom zeer zeker een aanrader.",
       "datum": "2021-05-06",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Marjolein Janson-Odijk",
       "tekst": "heerlijk camperdiner met overnachting en ontbijtje",
       "datum": "2021-05-02",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Robert Landsman",
       "tekst": "Een geweldige plek, genoten van diner en ontbijt. Aanrader",
       "datum": "2021-04-28",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "John Ijzelenberg",
       "tekst": "2 nachten met onze camper op de Heische Hoeve gestaan. Wat een verwennerij is het daar. Ook wij hebben gebruik van de lockdown deal gemaakt. In 1 woord geweldig. 4 gangen menu waarvan het hoofdgerecht aan “ huis” werd gebarbecued. En de volgende ochtend een uitstekend ontbijt, hotelwaardig. Alle kwaliteitsproducten uit de streek. Kortom een aanrader!",
       "datum": "2021-04-25",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ed Keller",
       "tekst": "Lockdown deal met camperdiner gedaan. Fijne sfeer en erg lekker gegeten.",
       "datum": "2021-04-17",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Bob Schot",
       "tekst": "Wat hebben wij hier heerlijk gegeten! Het hele plaatje klopt, fantastisch eten en supervriendelijk personeel!",
       "datum": "2020-12-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jack Vijgen",
       "tekst": "Fantastische plek in combinatie met Bus Whisky. GENOTEN van de gastvrijheid en de heerlijke dag/avond",
       "datum": "2020-11-24",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Bas Vd Hooven",
       "tekst": "+*+*+* aanrader+*+*+* Lekker weekend weg met onze camper komen we terecht in Loosbroek en tot onze verbazing vinden we n uitstekende plek . super mooi en gezellig. genoten van het lekkere eten ,drinken. Heel gastvrij personeel. goede voorzieningen om te camperen. Tot de volgende keer. 👍 Gr, underway",
       "datum": "2020-11-22",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Rens Bosma",
       "tekst": "Leuke streekproducten en heerlijk eten. De rondleiding in de whiskeydistilleerderij was ook interessant.",
       "datum": "2020-09-19",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Herman Smit",
       "tekst": "We waren op bezoek bij Bus Whisky, zij zijn gehuisvest in het gebouw van de Heische Hoeve, de nummer 2 distilleerderij van Nederland. Een superleuke en interessante rondleiding met proefglas. Een lekkere zachte whisky. Echt een aanrader!",
       "datum": "2020-09-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Ben van Duuren",
       "tekst": "Mooie omgeving, culinaire lekkerheden kaas, whisky, wijn etc.",
       "datum": "2020-08-31",
+      "nl": false,
       "vb": false
     },
     {
       "naam": "Jolanda Van Helvoirt",
       "tekst": "Samen met het gezin een hele leuke middag gehad! Ze zijn zeer klantvriendelijk! Bedankt voor de leuke middag! Ik raad iedereen dit aan!",
       "datum": "2020-08-08",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Jeannette Steetsel",
       "tekst": "Geweldig mooie plek, top rondleiding gehad en wat heerlijke whisky!!! Ontzettend lieve mensen, hartelijk ontvangen en heel gastvrij! Bedankt voor alles en heel veel s6 met alles, er komen zeker terug ! Groetjes Jeannette",
       "datum": "2020-07-18",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Richard Lodenstijn",
       "tekst": "Schitterende plek, mooie ruime tuin met overal kampeer plekken. Leuke winkel met lekkere producten en erg vriendelijk personeel. Een aanrader!",
       "datum": "2020-06-13",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Sandra Mutsaers",
       "tekst": "Mooie locatie, zeer goede kwaliteit eten en vriendelijk personeel!",
       "datum": "2020-01-09",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "J Koch",
       "tekst": "Knus, gezellig, schone kamers, avontuur, vriendelijk personeel",
       "datum": "2019-11-27",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Olaf",
       "tekst": "Wij hebben met t werk een overnachting met enkele activiteiten gehad. Eigen zaal met tap en div dranken in koelkast, bbq met geweldige streek producten, electro quad rit door de bossen, quiz en s’morgens ontbijt. Alles was super geregeld met een service die ik graag op meerdere plaatsen zou zien! Echt super! Voor herhaling vatbaar!",
       "datum": "2019-11-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Martin Konings",
       "tekst": "Ideale locatie voor jong en oud. Uitje met de collega's gehad en geen vraag was teveel en van alle gemakken voorzien. Ontzettend veel.keuze qua activiteiten. Tevens geslapen daar en ook dat was top, heerlijk ontbijtje de dag erna. Super geregeld daar!",
       "datum": "2019-11-27",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Frank Stultjens",
       "tekst": "Geweldige locatie met een bourgondische insteek. De plek bij uitstek voor een training of vergadering. Daarnaast bieden zij ook leuke activiteiten om te ontspannen. Kortom een echte aanrader voor teambuilding.",
       "datum": "2019-10-30",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "frederique van Taarling",
       "tekst": "Ongelofelijk gezellige middag gehad tijdens uitje van onze personeelsvereniging. Begeleiding tijdens onze activiteit was heel goed, onze eco trail was super tof en de begeleiding tijdens de pizza workshop ongelofelijk enthousiast. Echt voor herhaling vatbaar!",
       "datum": "2019-09-26",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Clarice Teunissen",
       "tekst": "Echt een fantastische dag met allerlei activiteiten gehad voor iedereen geschikt. Echt een super mooie omgeving en locatie, met gastvrij, bekwaam, vriendelijk personeel en heerlijke maaltijden. Echt een aanrader.",
       "datum": "2019-09-23",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Muriel Vermeulen",
       "tekst": "Geweldig leuke dag gehad!! Wederom voor herhaling vatbaar!!!!",
       "datum": "2019-02-19",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Christa van den Hoek",
       "tekst": "Top weekend gehad met ons bedrijf! leuke activiteiten en enthousiaste medewerkers op een super locatie",
       "datum": "2018-11-29",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "thomas jakobsen",
       "tekst": "Wij waren hier met een vrijgezellenfeest, alles was goed geregeld en zag er goed uit. Bij de whiskeyproeverij/stokerij werd alles goes uitgelegd en Ivo vertelde er mooi bij. Het eten en drinken was goed.",
       "datum": "2018-10-05",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Penny Van Dijk",
       "tekst": "Leuke spontane mensen met een vlotte babbel, oog voor duurzaamheid en leuke activiteiten.",
       "datum": "2017-10-10",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Chris Alberts",
       "tekst": "wij waren met onze vereniging bij de Heische hoeve voor een weekend en hebben hier een fantastisch weekend beleeft! Alles was tot in de puntjes geregeld, de activiteiten, het eten, de accommodatie zelf en niet te vergeten het Team van de Heische Hoeve zelf! Niks was teveel gevraagd en de begeleiding tijdens de activiteiten was super!",
       "datum": "2017-09-27",
+      "nl": true,
       "vb": false
     },
     {
       "naam": "Willie Spijkers",
       "tekst": "Hier kun je ontzettend veel doen in een gezellige sfeer",
       "datum": "2017-07-23",
-      "vb": true
+      "nl": false,
+      "vb": false
     },
     {
       "naam": "Guus Hennen",
       "tekst": "Top locatie voor leuke activiteiten met een groep te ondernemen! Goed georganiseerd, en erna lekker barbecue!",
       "datum": "2016-09-18",
+      "nl": true,
       "vb": true
     },
     {
       "naam": "Patrick Stijfs",
       "tekst": "Prima locatie voor teamuitjes. Schone kamers en alles netjes verzorgd Deelgenomen aan de 4x4 jeeptour by night. Ge-wel-dig. Geen negatie punt te vinden. Voldoende lekker eten en heerlijk bier.",
       "datum": "2016-05-26",
+      "nl": true,
       "vb": false
     }
   ]
