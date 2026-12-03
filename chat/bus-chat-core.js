@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120303);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120304);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2140,13 +2140,13 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 // ===== einde VISITBUS_KAART_PROGRAMMA_20261201 =====
 // ===== VISITBUS_OKER_20261203 (3 dec 2026, Dennis: "huisstijl hard bewaakt") =====
 // Op visitbus.nl krijgen de vaste knoppen (Reserveren, cadeaubon, chat) dezelfde oker als de knoppen Offerte en Optie
-// (#c68828, theme-primary van de site), met witte tekst en iconen. buswhisky.com houdt zijn eigen goud.
+// (#c68828, theme-primary van de site), met zwarte tekst en iconen (Dennis 3 dec 12:56). buswhisky.com houdt zijn eigen goud.
 (function () {
   try {
     if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || document.getElementById('bw-vb-oker')) return;
     var s = document.createElement('style'); s.id = 'bw-vb-oker';
-    s.textContent = 'html body #booking-widget .bw-launchers button,html body #bwChatKnop,html body #n8n-chat .chat-window-toggle{background:#c68828!important;background-color:#c68828!important;color:#fff!important}' +
-      'html body #booking-widget .bw-launchers button:hover,html body #bwChatKnop:hover,html body #n8n-chat .chat-window-toggle:hover{background:#a8721f!important;background-color:#a8721f!important;color:#fff!important}' +
+    s.textContent = 'html body #booking-widget .bw-launchers button,html body #bwChatKnop,html body #n8n-chat .chat-window-toggle{background:#c68828!important;background-color:#c68828!important;color:#000!important}html body #booking-widget .bw-launchers button svg,html body #booking-widget .bw-launchers button span,html body #bwChatKnop svg{color:#000!important}' +
+      'html body #booking-widget .bw-launchers button:hover,html body #bwChatKnop:hover,html body #n8n-chat .chat-window-toggle:hover{background:#a8721f!important;background-color:#a8721f!important;color:#000!important}' +
       'html body #booking-widget .bw-spinner{border-top-color:#c68828!important}' +
       // 3 dec 2026: knoppen naar #bw-inline-aanbod (Alle arrangementen, Arrangementen) landen onder de vaste menubalk (85 px).
       'html #bw-inline-aanbod{scroll-margin-top:85px}';
