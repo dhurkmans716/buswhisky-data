@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120302);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120303);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -139,7 +139,7 @@ var B='bedrijfsuitjes',V='vergaderingen';
 var KOP_BU=['Bekijk hier alle arrangementen','Je kunt online eenvoudig beschikbaarheid checken, een offerte aanvragen, de datum in optie nemen of meteen een reservering maken.'];
 // 2 dec 2026 (Dennis): /bedrijfsuitjes begint zoals buswhisky.com (video, intro, voorbeeldprogramma, dan het aanbod met deze kop);
 // Hele dag toont ALLE bedrijfsuitjes, ook met overnachting; bedrijfsuitjes standaard op prijs oplopend (sort=prijs).
-var P={'/bedrijfsuitjes':[B,'','',TYP],'/gratis-busvervoer':[B,'','Al onze bedrijfsuitjes',TYP],
+var P={'/bedrijfsuitjes':[B,'','',TYP],
 '/bedrijfsuitjes/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],'/ochtend-lunch-middag':[B,OLM,'Ochtend, lunch en middag',TYP],
 '/halve-dag':[B,MA,'Middag en avond',TYP],'/hele-dag':[B,'','Al onze bedrijfsuitjes',TYP],'/met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
 '/bedrijfsuitje-met-overnachting':[B,OV,'Bedrijfsuitjes met overnachting',TYP],
