@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120402);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120403);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2218,7 +2218,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     var NEE = /heische\s*hoeve|wh?[iy]s+h?k|whisy|bier|wijn|proe[fv]|borrel|drank|drinken|gedronken|cocktail|\bgin\b|tappen|shot|alcohol|tasting|brouwerij|dorstvlegel/i;
     var MIN = /min-?\s*punt|minpunt|verbeterpunt|vlekken|hygi|koud|klein|jammer|helaas|teleur|minder|slecht|klacht|matig|enigszins|kraak|vies|vuil|lawaai|te duur|gedateerd|kanttekening|niet (goed|schoon|lekker|warm)|\bmaar\b|echter|wel erg|alleen (was|de|het)|duurde|grote kant|ondanks|\bbut\b/i;
     // Zakelijke Google-reviews niet op de B&B- en restaurantpagina; reviews uit de lockdowntijd nergens.
-    var ZAK = /bedrijf|collega|\bteam|afdeling|hackathon|personeel(s)?uit|vergader/i, OUD = /lockdown|corona|covid/i;
+    var ZAK = /bedrijf|collega|\bteam|afdeling|hackathon|personeel(s)?uit|vergader|wedding|bruiloft|trouw/i, OUD = /lockdown|corona|covid/i;
     var POS = ['border-gray-800 lg:pr-20 lg:border-r-2', 'border-gray-800 lg:px-20 lg:border-r-2', 'border-gray-800 lg:pl-20'];
     var BRON = 'https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/main/reviews/';
     var T = {
