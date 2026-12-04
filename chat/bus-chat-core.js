@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120401);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120402);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2217,6 +2217,8 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     var UIT = /hav[eé]\s*-?\s*digitap|eindhoven\s*airport|lexcom/i;
     var NEE = /heische\s*hoeve|wh?[iy]s+h?k|whisy|bier|wijn|proe[fv]|borrel|drank|drinken|gedronken|cocktail|\bgin\b|tappen|shot|alcohol|tasting|brouwerij|dorstvlegel/i;
     var MIN = /min-?\s*punt|minpunt|verbeterpunt|vlekken|hygi|koud|klein|jammer|helaas|teleur|minder|slecht|klacht|matig|enigszins|kraak|vies|vuil|lawaai|te duur|gedateerd|kanttekening|niet (goed|schoon|lekker|warm)|\bmaar\b|echter|wel erg|alleen (was|de|het)|duurde|grote kant|ondanks|\bbut\b/i;
+    // Zakelijke Google-reviews niet op de B&B- en restaurantpagina; reviews uit de lockdowntijd nergens.
+    var ZAK = /bedrijf|collega|\bteam|afdeling|hackathon|personeel(s)?uit|vergader/i, OUD = /lockdown|corona|covid/i;
     var POS = ['border-gray-800 lg:pr-20 lg:border-r-2', 'border-gray-800 lg:px-20 lg:border-r-2', 'border-gray-800 lg:pl-20'];
     var BRON = 'https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/main/reviews/';
     var T = {
@@ -2244,7 +2246,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     }
     function schoon(t) { return String(t || '').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim(); }
     function schud(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
-    function goedTekst(t, n) { return t.length >= 50 && t.length <= 450 && !UIT.test(t) && !UIT.test(n) && !NEE.test(t) && !NEE.test(n) && !MIN.test(t); }
+    function goedTekst(t, n) { return !OUD.test(t) && t.length >= 50 && t.length <= 450 && !UIT.test(t) && !UIT.test(n) && !NEE.test(t) && !NEE.test(n) && !MIN.test(t); }
     function haalJson(f) {
       return fetch(BRON + f + '?h=' + Math.floor(Date.now() / 3600000), { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
     }
@@ -2264,7 +2266,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         var t = schoon(r.tekst), n = schoon(r.naam);
         if (!n || !goedTekst(t, n)) return;
         var it = { naam: n, tekst: t }, hit = false;
-        Object.keys(T).forEach(function (k) { if (T[k].test(t) && !(k === 'bb' && T.camper.test(t))) { zetIn(k, it); hit = true; } });
+        Object.keys(T).forEach(function (k) { if (T[k].test(t) && !(k === 'bb' && T.camper.test(t)) && !((k === 'bb' || k === 'restaurant') && ZAK.test(t))) { zetIn(k, it); hit = true; } });
         if (!hit) zetIn('mix', it);
       });
       return L;
