@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-04T06:39:14.956Z",
+  "gegenereerd": "2026-12-04T11:39:18.340Z",
   "bron": "vers",
   "arrangement": {
     "id": "17796744",
@@ -15,8 +15,8 @@
   "datums": [
     {
       "datum": "2026-12-04",
-      "beschikbaar": true,
-      "status": "beschikbaar"
+      "beschikbaar": false,
+      "status": "niet-beschikbaar"
     },
     {
       "datum": "2026-12-05",
@@ -36,7 +36,8 @@
     {
       "datum": "2026-12-08",
       "beschikbaar": true,
-      "status": "beschikbaar"
+      "status": "beperkt",
+      "plekkenVrij": 27
     },
     {
       "datum": "2026-12-09",
