@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120403);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120404);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2102,7 +2102,9 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         '#bw-prog .bw-prog-dicht{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px;outline:none;box-shadow:none;border-radius:0;-webkit-appearance:none;appearance:none}#bw-prog .bw-prog-dicht:focus,#bw-prog .bw-prog-dicht:focus-visible{outline:none;box-shadow:none}#bw-prog .bw-prog-dicht:hover{opacity:.7}' +
         '#bw-prog .bw-prog-body{flex:1;overflow-y:auto;padding:0;overflow:hidden}' +
         '#bw-prog iframe{display:block;width:100%;border:0;height:100%;background:transparent}' +
-        'html.bw-prog-open{overflow:hidden}';
+        'html.bw-prog-open{overflow:hidden}' +
+        // 4 dec 2026 (Dennis: Offerte-klik reageert traag): direct een laadscherm tot de widget er staat.
+        '#bw-prog .bw-prog-body{position:relative}#bw-prog .bw-prog-laad{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff;color:#1a1a1a;font-size:16px;transition:opacity .25s ease;z-index:2}#bw-prog .bw-prog-laad.weg{opacity:0;pointer-events:none}#bw-prog .bw-prog-laad i{width:38px;height:38px;border:3px solid #eadfcd;border-top-color:#c68828;border-radius:50%;animation:bwdraai .8s linear infinite}@keyframes bwdraai{to{transform:rotate(360deg)}}';
       (document.head || document.documentElement).appendChild(s);
     }
     function sluit() {
@@ -2127,9 +2129,13 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
       try { ov.querySelector('.bw-prog-dicht').focus({ preventScroll: true }); } catch (x) {}
       var u = ORI + '/reserveren/widget?category=' + (cat || 'vergaderingen') + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1' + (klik ? '&bwklik=' + klik : '');
+      var laad = document.createElement('div'); laad.className = 'bw-prog-laad'; laad.innerHTML = '<i></i><span>Je arrangement wordt geladen</span>'; doos.appendChild(laad);
+      var klaarLaad = function () { if (laad.classList.contains('weg')) return; laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
+      fr.addEventListener('load', function () { setTimeout(klaarLaad, 150); }); setTimeout(klaarLaad, 12000);
       fr.setAttribute('src', u); // echte widget: alleen die toont het volledige programma
 
     }
+    try { if (!document.querySelector('link[rel=preconnect][href="https://buswhisky.com"]')) { var pc = document.createElement('link'); pc.rel = 'preconnect'; pc.href = 'https://buswhisky.com'; (document.head || document.documentElement).appendChild(pc); } } catch (x) {}
     window.__bwVbProg = open; document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') sluit(); });
     window.addEventListener('message', function (e) {
       if (!fr || e.source !== fr.contentWindow) return; var m = e.data || {}; if (!m.bwInline) return;
@@ -2271,9 +2277,10 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       });
       return L;
     }
-    function kies(L) {
+    function kies(L, max) {
+      max = max || 3;
       var uit = [], s = {};
-      function neem(arr) { schud(arr.slice()).forEach(function (it) { var k = it.naam + '|' + it.tekst.slice(0, 40); if (uit.length < 3 && !s[k]) { s[k] = 1; uit.push(it); } }); }
+      function neem(arr) { schud(arr.slice()).forEach(function (it) { var k = it.naam + '|' + it.tekst.slice(0, 40); if (uit.length < max && !s[k]) { s[k] = 1; uit.push(it); } }); }
       if (ONDERWERP[0] === 'mix') {
         // Homepage: een zakelijke uitje-review, een vergaderreview en een B&B-review, daarna aanvullen.
         ['uitje', 'vergader', 'bb'].forEach(function (k) { var a = schud(L[k].slice()); for (var i = 0; i < a.length; i++) { var q = a[i].naam + '|' + a[i].tekst.slice(0, 40); if (!s[q]) { s[q] = 1; uit.push(a[i]); break; } } });
@@ -2321,18 +2328,31 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         }).catch(function () { zet(g, goed); });
       })();
     }
+    // 4 dec 2026 (Dennis: "filter"): het losse reviewblok (oker, kop "review", 1 review uit Drive-R) krijgt ook een review
+    // uit dezelfde selectie; lukt dat niet, dan filteren we de Drive-R-review en verbergen het blok als die niet door de beugel kan.
+    function singles(doc) {
+      return [].filter.call(doc.querySelectorAll('.container'), function (c) { var f = c.firstElementChild; return f && /^\s*review\s*$/i.test(f.textContent || '') && c.querySelector('h3'); });
+    }
+    function zetSingle(c, it) {
+      var h = c.querySelector('h3'), a = h && h.parentElement && h.parentElement.nextElementSibling;
+      if (it) { h.textContent = it.tekst; if (a) a.textContent = it.naam; }
+      else { var t = h ? h.textContent : '', n = a ? a.textContent : ''; if (!t.trim() || UIT.test(t) || UIT.test(n) || NEE.test(t.replace(/Bus Whisky/gi, '')) || MIN.test(t)) { var sec = c.closest('.bg-theme-primary') || c; sec.style.display = 'none'; } else if (a) a.textContent = n.split(' \u00b7 ')[0]; }
+      c.style.visibility = '';
+    }
     function run() {
-      var gs = grids(document); if (!gs.length) return;
+      var gs = grids(document), ss = singles(document); if (!gs.length && !ss.length) return;
+      ss.forEach(function (c) { c.style.visibility = 'hidden'; });
       gs.forEach(function (g) { g.style.visibility = 'hidden'; });
       var klaar = false;
-      var stop = setTimeout(function () { if (klaar) return; klaar = true; gs.forEach(terugval); }, 4000);
+      var stop = setTimeout(function () { if (klaar) return; klaar = true; gs.forEach(terugval); ss.forEach(function (c) { zetSingle(c, null); }); }, 4000);
       Promise.all([haalJson('google-positief.json').catch(function () { return null; }), haalJson('gastenboek.json').catch(function () { return null; })]).then(function (r) {
         if (klaar) return;
-        var L = lijsten(r[0], r[1]), keus = kies(L);
+        var L = lijsten(r[0], r[1]), keus = kies(L, 3 + ss.length);
         if (keus.length < 3) throw 0;
         klaar = true; clearTimeout(stop);
-        gs.forEach(function (g) { zet(g, keus.map(bouwItem)); g.setAttribute('data-bw-reviews', ONDERWERP.join(',')); });
-      }).catch(function () { if (klaar) return; klaar = true; clearTimeout(stop); gs.forEach(terugval); });
+        gs.forEach(function (g) { zet(g, keus.slice(0, 3).map(bouwItem)); g.setAttribute('data-bw-reviews', ONDERWERP.join(',')); });
+        ss.forEach(function (c, i) { zetSingle(c, keus[3 + i] || null); });
+      }).catch(function () { if (klaar) return; klaar = true; clearTimeout(stop); gs.forEach(terugval); ss.forEach(function (c) { zetSingle(c, null); }); });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true }); else run();
   } catch (e) { try { console.warn('[BUS] reviews visitbus', e); } catch (x) {} }
