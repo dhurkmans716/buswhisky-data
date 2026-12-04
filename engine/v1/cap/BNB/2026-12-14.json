@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"gp-SPlWd5UBkMA":{"qty":1,"status":"CONFIRMED","owner":"guestplan:SPlWd5UBkMA","source":"BASELINE","at":"2026-11-18T21:36:20.754Z"}}}
+{"capacity":28,"entries":{"gp-SPlWd5UBkMA":{"qty":1,"status":"CONFIRMED","owner":"guestplan:SPlWd5UBkMA","source":"BASELINE","at":"2026-11-18T21:36:20.754Z"},"co:CO-1796381739088-B3Z0YQ":{"qty":1,"status":"HOLD","expires_at":"2026-12-04T11:15:42.415Z","owner":"CO-1796381739088-B3Z0YQ","at":"2026-12-04T10:55:42.415Z"}}}
