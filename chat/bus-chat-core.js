@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120309);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120401);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2205,17 +2205,34 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 })();
 // ===== einde VISITBUS_TEGELS_GELIJK_20261203 =====
 // ===== VISITBUS_REVIEWS_POSITIEF_20261203 (3 dec 2026, Dennis: "alleen positieve reviews"; Havé-Digitap, Eindhoven Airport en LEXCOM weg) =====
-// Het Google-reviewblok op visitbus.nl toont 3 willekeurige reviews uit Drive-R (daar hebben we geen rechten). Hier tonen we alleen
-// positieve reviews zonder drank of de oude naam; reviews van de uitgesloten afzenders en met een minpunt vallen weg. Blijven er
-// minder dan 3 over, dan halen we (max 3x, zonder n8n) dezelfde pagina opnieuw op voor andere reviews en vullen we aan.
+// 4 dec 2026 (Dennis: "op pagina B&B review over B&B, bedrijfsuitjes over bedrijfsuitjes etcetera"): het reviewgrid op visitbus.nl
+// toont nu 3 willekeurige reviews per onderwerp van de pagina, uit reviews/google-positief.json (5 sterren, vb=true) en
+// reviews/gastenboek.json (cijfer 10, KMT-gastenboek per arrangement). Vergaderen en bedrijfsuitjes uit het gastenboek
+// (op arrangementnaam), B&B, restaurant en camper uit Google (op tekst). Te weinig voor een onderwerp: aanvullen met de mix.
+// Lukt laden niet, dan het oude gedrag: de Drive-R-reviews filteren (geen n8n, alleen raw GitHub, 1 uur browsercache).
 (function () {
   try {
     if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || window.__bwVbReviews) return;
     window.__bwVbReviews = true;
     var UIT = /hav[eé]\s*-?\s*digitap|eindhoven\s*airport|lexcom/i;
-    var NEE = /heische\s*hoeve|whisky|wisky|bier|wijn|proe[fv]|borrel|drank|cocktail|\bgin\b|tappen|shot|alcohol|dorstvlegel/i;
-    var MIN = /min-?\s*punt|minpunt|vlekken|hygi|koud|jammer|helaas|teleur|minder|slecht|klacht|matig|enigszins|kraak|vies|vuil|lawaai|te duur|niet (goed|schoon|lekker|warm)|maar\b|echter|wel erg/i;
+    var NEE = /heische\s*hoeve|wh?[iy]s+h?k|whisy|bier|wijn|proe[fv]|borrel|drank|drinken|gedronken|cocktail|\bgin\b|tappen|shot|alcohol|tasting|brouwerij|dorstvlegel/i;
+    var MIN = /min-?\s*punt|minpunt|verbeterpunt|vlekken|hygi|koud|klein|jammer|helaas|teleur|minder|slecht|klacht|matig|enigszins|kraak|vies|vuil|lawaai|te duur|gedateerd|kanttekening|niet (goed|schoon|lekker|warm)|\bmaar\b|echter|wel erg|alleen (was|de|het)|duurde|grote kant|ondanks|\bbut\b/i;
     var POS = ['border-gray-800 lg:pr-20 lg:border-r-2', 'border-gray-800 lg:px-20 lg:border-r-2', 'border-gray-800 lg:pl-20'];
+    var BRON = 'https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/main/reviews/';
+    var T = {
+      bb: /overnacht|ontbijt|kamer|weekend|nachtje|verblijf|\bbed\b|b&b|geslapen|slapen|hotel/i,
+      restaurant: /restaurant|diner|gerecht|gangen|menu|chef|gegeten|eten|lunch/i,
+      camper: /camper|camping/i,
+      rondleiding: /rondleiding|\btour\b|stokerij|distilleerderij|\bgids\b/i
+    };
+    var pad = (location.pathname.replace(/\/+$/, '') || '/').toLowerCase();
+    var ONDERWERP = /vergader|heisessie|strategie/.test(pad) ? ['vergader'] :
+      /overnachting/.test(pad) ? ['uitje_nacht', 'uitje'] :
+      /bedrijfsuit|uitje|hele-dag|halve-dag|busvervoer|ochtend/.test(pad) ? ['uitje'] :
+      /bed-breakfast|weekend|b-b|overnacht/.test(pad) ? ['bb'] :
+      /restaurant|lunch|diner/.test(pad) ? ['restaurant'] :
+      /camper/.test(pad) ? ['camper'] :
+      /rondleiding|meer-bij-bus/.test(pad) ? ['rondleiding'] : ['mix'];
     function grids(doc) {
       var out = [];
       [].forEach.call(doc.querySelectorAll('h2,h3,h4'), function (h) {
@@ -2225,6 +2242,50 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       });
       return out;
     }
+    function schoon(t) { return String(t || '').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim(); }
+    function schud(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+    function goedTekst(t, n) { return t.length >= 50 && t.length <= 450 && !UIT.test(t) && !UIT.test(n) && !NEE.test(t) && !NEE.test(n) && !MIN.test(t); }
+    function haalJson(f) {
+      return fetch(BRON + f + '?h=' + Math.floor(Date.now() / 3600000), { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+    }
+    function lijsten(g, gb) {
+      var L = { vergader: [], uitje: [], uitje_nacht: [], bb: [], restaurant: [], camper: [], rondleiding: [], mix: [] }, gezien = {};
+      function zetIn(k, it) { var s = it.naam.toLowerCase() + '|' + it.tekst.slice(0, 40); if (L[k].indexOf(it) < 0) L[k].push(it); if (!gezien[s]) { gezien[s] = 1; L.mix.push(it); } }
+      ((gb && gb.reacties) || []).forEach(function (r) {
+        if (!r || Number(r.cijfer) !== 10) return;
+        var t = schoon(r.tekst), n = schoon(r.naam), a = String(r.arrangementNaam || '');
+        if (!n || !goedTekst(t, n) || /bruiloft/i.test(a)) return;
+        var it = { naam: n, tekst: t };
+        if (/vergader|\d+-uurs/i.test(a)) zetIn('vergader', it);
+        else { zetIn('uitje', it); if (/overnacht|weekend/i.test(a)) zetIn('uitje_nacht', it); }
+      });
+      ((g && g.reviews) || []).forEach(function (r) {
+        if (!r || !r.vb) return;
+        var t = schoon(r.tekst), n = schoon(r.naam);
+        if (!n || !goedTekst(t, n)) return;
+        var it = { naam: n, tekst: t }, hit = false;
+        Object.keys(T).forEach(function (k) { if (T[k].test(t) && !(k === 'bb' && T.camper.test(t))) { zetIn(k, it); hit = true; } });
+        if (!hit) zetIn('mix', it);
+      });
+      return L;
+    }
+    function kies(L) {
+      var uit = [], s = {};
+      function neem(arr) { schud(arr.slice()).forEach(function (it) { var k = it.naam + '|' + it.tekst.slice(0, 40); if (uit.length < 3 && !s[k]) { s[k] = 1; uit.push(it); } }); }
+      if (ONDERWERP[0] === 'mix') {
+        // Homepage: een zakelijke uitje-review, een vergaderreview en een B&B-review, daarna aanvullen.
+        ['uitje', 'vergader', 'bb'].forEach(function (k) { var a = schud(L[k].slice()); for (var i = 0; i < a.length; i++) { var q = a[i].naam + '|' + a[i].tekst.slice(0, 40); if (!s[q]) { s[q] = 1; uit.push(a[i]); break; } } });
+      } else ONDERWERP.forEach(function (k) { neem(L[k] || []); });
+      neem(L.mix);
+      return uit;
+    }
+    function bouwItem(it, i) {
+      var d = document.createElement('div'); d.className = POS[i] || POS[2];
+      var h = document.createElement('h5'); h.className = 'text-theme-primary !normal-case'; h.textContent = it.tekst;
+      var a = document.createElement('div'); a.className = 'text-white pt-4 font-light'; a.textContent = it.naam;
+      d.appendChild(h); d.appendChild(a); return d;
+    }
+    // Oude gedrag als terugval: Drive-R-reviews filteren en zo nodig de pagina opnieuw ophalen.
     function info(it) {
       var t = (it.querySelector('h5') || it).textContent || '';
       var a = ((it.querySelector('div') || {}).textContent || '').trim();
@@ -2235,30 +2296,41 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       items.slice(0, 3).forEach(function (it, i) { it.className = POS[i] || POS[2]; it.style.display = ''; g.appendChild(it); });
       var sec = g.closest('.bg-black') || g.closest('.container');
       if (sec) sec.style.display = items.length ? '' : 'none';
+      g.style.visibility = '';
+    }
+    function terugval(g) {
+      var goed = [], gezien = {};
+      [].slice.call(g.children).forEach(function (it) { var i = info(it); gezien[i.a] = 1; if (i.ok) goed.push(it); });
+      zet(g, goed);
+      if (goed.length >= 3) return;
+      var poging = 0;
+      (function haal() {
+        if (goed.length >= 3 || poging >= 3) { zet(g, goed); return; }
+        poging++;
+        fetch(location.pathname + '?bwr=' + Date.now() + poging, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (html) {
+          var d = new DOMParser().parseFromString(html, 'text/html');
+          grids(d).forEach(function (g2) {
+            [].slice.call(g2.children).forEach(function (it) {
+              var i = info(it); if (gezien[i.a]) return; gezien[i.a] = 1;
+              if (i.ok && goed.length < 3) goed.push(document.importNode(it, true));
+            });
+          });
+          zet(g, goed); haal();
+        }).catch(function () { zet(g, goed); });
+      })();
     }
     function run() {
       var gs = grids(document); if (!gs.length) return;
-      gs.forEach(function (g) {
-        var goed = [], gezien = {};
-        [].slice.call(g.children).forEach(function (it) { var i = info(it); gezien[i.a] = 1; if (i.ok) goed.push(it); });
-        zet(g, goed);
-        if (goed.length >= 3) return;
-        var poging = 0;
-        (function haal() {
-          if (goed.length >= 3 || poging >= 3) { zet(g, goed); return; }
-          poging++;
-          fetch(location.pathname + '?bwr=' + Date.now() + poging, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (html) {
-            var d = new DOMParser().parseFromString(html, 'text/html');
-            grids(d).forEach(function (g2) {
-              [].slice.call(g2.children).forEach(function (it) {
-                var i = info(it); if (gezien[i.a]) return; gezien[i.a] = 1;
-                if (i.ok && goed.length < 3) goed.push(document.importNode(it, true));
-              });
-            });
-            zet(g, goed); haal();
-          }).catch(function () { zet(g, goed); });
-        })();
-      });
+      gs.forEach(function (g) { g.style.visibility = 'hidden'; });
+      var klaar = false;
+      var stop = setTimeout(function () { if (klaar) return; klaar = true; gs.forEach(terugval); }, 4000);
+      Promise.all([haalJson('google-positief.json').catch(function () { return null; }), haalJson('gastenboek.json').catch(function () { return null; })]).then(function (r) {
+        if (klaar) return;
+        var L = lijsten(r[0], r[1]), keus = kies(L);
+        if (keus.length < 3) throw 0;
+        klaar = true; clearTimeout(stop);
+        gs.forEach(function (g) { zet(g, keus.map(bouwItem)); g.setAttribute('data-bw-reviews', ONDERWERP.join(',')); });
+      }).catch(function () { if (klaar) return; klaar = true; clearTimeout(stop); gs.forEach(terugval); });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true }); else run();
   } catch (e) { try { console.warn('[BUS] reviews visitbus', e); } catch (x) {} }
