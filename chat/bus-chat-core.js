@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120509);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120510);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -80,7 +80,7 @@ window.__bwVbZet=function(fr,url){setTimeout(function(){try{laad(fr,url)}catch(e
 window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)return;var l=document.querySelectorAll('iframe');
  for(var i=0;i<l.length;i++){var f=l[i];if(f.contentWindow!==e.source||!f.__bwLokaal)continue;var u=String(m.bwEcht);
   if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget\?/.test(u))return;
-  try{if(m.waarom==='reserveer'&&window.__bwVbProgMobiel&&window.__bwVbProg){var qr=new URL(u).searchParams,ar0=qr.get('arrangement');if(ar0){window.__bwVbProg(ar0,'',qr.get('category')||'','',u);return}}}catch(x){}
+  try{if((m.waarom==='reserveer'||m.waarom==='nav')&&window.__bwVbProgMobiel&&window.__bwVbProg){var qr=new URL(u).searchParams,ar0=qr.get('arrangement');if(ar0){window.__bwVbProg(ar0,'',qr.get('category')||'','',u);return}}}catch(x){}
   try{if(m.waarom==='offerte'&&window.__bwVbProg&&(window.__bwVbProgMobiel||window.matchMedia('(min-width:1024px)').matches)){var q=new URL(u).searchParams,ar=q.get('arrangement');if(ar){window.__bwVbProg(ar,'Programma',q.get('category')||'',q.get('bwklik')||'');return}}}catch(x){}
   zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
 })();
@@ -2639,8 +2639,20 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ')';
     }
     window.__bwInlineJs = '(' + ICO.toString() + ')(document)';
-    function kleur(fr) {
-      try { var d = fr.contentDocument; if (!d || !d.documentElement || d.getElementById('bw-donker')) return; var s = d.createElement('style'); s.id = 'bw-donker'; s.textContent = DK; (d.body || d.documentElement).appendChild(s); ICO(d); if (c[0] === 'tours' && Object.keys(TMAP).length) TM(d, TMAP); } catch (x) {}
+    function kleur(f) {
+      try { var d = f.contentDocument; if (!d || !d.documentElement || d.getElementById('bw-donker')) return; var s = d.createElement('style'); s.id = 'bw-donker'; s.textContent = DK; (d.body || d.documentElement).appendChild(s); ICO(d); if (c[0] === 'tours' && Object.keys(TMAP).length) TM(d, TMAP);
+        // 5 dec 2026 (Dennis: "als ik de pop-up sluit krijg ik een rare pagina"): na een datumkeuze staat de echte widget in het
+        // overzicht; Reserveer daar opent ook de pop-up in plaats van een witte detailpagina in het overzicht.
+        if (fr && f === fr) d.addEventListener('click', function (e) {
+          var t = e.target, b = t && t.closest ? t.closest('.bw-reserveer,button,a') : null; if (!b) return;
+          var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-reserveer') && !/^reserveer/.test(tx)) return;
+          var k = b.closest('#cards>.card'), id = k && (k.getAttribute('data-code') || k.getAttribute('data-id')); if (!id) return;
+          e.preventDefault(); e.stopImmediatePropagation();
+          var dv = (d.getElementById('date') || {}).value || '', pv = (d.getElementById('pax') || {}).value || '';
+          var u = new URL(f.contentWindow.location.href); u.searchParams.set('arrangement', id); if (dv) u.searchParams.set('date', dv); if (pv) u.searchParams.set('pax', pv);
+          open(id, '', c[0], '', u.href);
+        }, true);
+      } catch (x) {}
     }
     function meet(naam, p) { try { if (typeof window.gtag === 'function') window.gtag('event', naam, p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', naam, p)); } catch (x) {} }
 
@@ -2814,3 +2826,35 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] buswhisky inline aanbod', e); } catch (x) {} }
 })();
 // ===== einde BUSWHISKY_INLINE_AANBOD_20261205 =====
+
+// ===== BUSWHISKY_RECAPTCHA_20261205 (5 dec 2026, Dennis: blauwe reCAPTCHA-badge schuift achter de knoppen) =====
+// Zoals op visitbus.nl: badge onzichtbaar, met de door Google verplichte regel onder elk formulier dat reCAPTCHA gebruikt.
+// Tekst in de taal van de pagina, kleur van het invoerveld; MutationObserver voor formulieren die later verschijnen.
+(function () {
+  try {
+    if (!/(^|\.)buswhisky\.com$/i.test(location.hostname) || window.top !== window || window.__bwRecap) return;
+    window.__bwRecap = 1;
+    var st = document.createElement('style'); st.id = 'bw-recaptcha-css';
+    st.textContent = '.grecaptcha-badge{visibility:hidden!important}.bw-recap-regel{font-size:12px;line-height:1.4;margin:8px 0 0;opacity:.8}.bw-recap-regel a{color:inherit;text-decoration:underline}';
+    (document.head || document.documentElement).appendChild(st);
+    var T = {
+      nl: ['Deze site is beveiligd met reCAPTCHA; het ', 'privacybeleid', ' en de ', 'servicevoorwaarden', ' van Google zijn van toepassing.'],
+      en: ['This site is protected by reCAPTCHA and the Google ', 'Privacy Policy', ' and ', 'Terms of Service', ' apply.'],
+      de: ['Diese Website ist durch reCAPTCHA geschützt; es gelten die ', 'Datenschutzerklärung', ' und die ', 'Nutzungsbedingungen', ' von Google.']
+    };
+    function regel(f) {
+      if (!f || f.querySelector('.bw-recap-regel')) return;
+      var t = T[(document.documentElement.lang || 'nl').slice(0, 2).toLowerCase()] || T.en;
+      var p = document.createElement('p'); p.className = 'bw-recap-regel';
+      var a1 = document.createElement('a'); a1.href = 'https://policies.google.com/privacy'; a1.target = '_blank'; a1.rel = 'noopener'; a1.textContent = t[1];
+      var a2 = document.createElement('a'); a2.href = 'https://policies.google.com/terms'; a2.target = '_blank'; a2.rel = 'noopener'; a2.textContent = t[3];
+      p.appendChild(document.createTextNode(t[0])); p.appendChild(a1); p.appendChild(document.createTextNode(t[2])); p.appendChild(a2); p.appendChild(document.createTextNode(t[4]));
+      try { var inp = f.querySelector('input[type=email],input[type=text],textarea'); if (inp) p.style.color = getComputedStyle(inp).color; } catch (e) {}
+      f.appendChild(p);
+    }
+    function zoek() { [].forEach.call(document.querySelectorAll('textarea[name="g-recaptcha-response"],.g-recaptcha,[data-sitekey]'), function (x) { regel(x.closest('form')); }); }
+    var tik = 0; zoek();
+    new MutationObserver(function () { clearTimeout(tik); tik = setTimeout(zoek, 300); }).observe(document.documentElement, { childList: true, subtree: true });
+  } catch (e) {}
+})();
+// ===== einde BUSWHISKY_RECAPTCHA_20261205 =====
