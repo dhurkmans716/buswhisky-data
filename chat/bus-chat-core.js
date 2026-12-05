@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120510);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120511);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2636,13 +2636,27 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         var m = Number(e.duration_min || s.duration || 0), duur = !m ? '' : m < 120 ? m + ' min' : String(Math.round(m / 30) / 2).replace('.', ',') + ' uur';
         var weg = !!(s.local_end_date && s.local_end_date < new Date(Date.now() + 36e5).toISOString().slice(0, 10)); // datum voorbij: tegel niet tonen
         TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg }; });
-      if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ')';
+      if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ');' + LEESJS;
     }
-    window.__bwInlineJs = '(' + ICO.toString() + ')(document)';
+    // 5 dec 2026 (Dennis: "als ik de pop-up sluit krijg ik een rare pagina"): Lees meer bij rondleidingen en B&B klapte de tegel
+    // in het overzicht zelf open tot een witte detailpagina, naast de pop-up. Nu opent Lees meer alleen de pop-up.
+    function LEES(d, cb) {
+      d.addEventListener('click', function (e) {
+        var t = e.target, b = t && t.closest ? t.closest('button,a,[role=button]') : null; if (!b) return;
+        var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-me-more') && !/^lees meer/.test(tx)) return;
+        var k = b.closest('#cards>.card'); if (!k || k.classList.contains('bw-breed-hoofd')) return;
+        var id = k.getAttribute('data-code') || k.getAttribute('data-id'); if (!id) return;
+        e.preventDefault(); e.stopImmediatePropagation();
+        var h = k.querySelector('h2'); cb(id, h ? h.textContent.trim() : '');
+      }, true);
+    }
+    var LEESJS = '(' + LEES.toString() + ')(document,function(id,t){try{parent.postMessage({bwInline:1,lees:id,titel:t},"*")}catch(e){}})';
+    window.__bwInlineJs = '(' + ICO.toString() + ')(document);' + LEESJS;
     function kleur(f) {
       try { var d = f.contentDocument; if (!d || !d.documentElement || d.getElementById('bw-donker')) return; var s = d.createElement('style'); s.id = 'bw-donker'; s.textContent = DK; (d.body || d.documentElement).appendChild(s); ICO(d); if (c[0] === 'tours' && Object.keys(TMAP).length) TM(d, TMAP);
         // 5 dec 2026 (Dennis: "als ik de pop-up sluit krijg ik een rare pagina"): na een datumkeuze staat de echte widget in het
         // overzicht; Reserveer daar opent ook de pop-up in plaats van een witte detailpagina in het overzicht.
+        if (fr && f === fr) LEES(d, function (id, t) { open(id, t, c[0], ''); });
         if (fr && f === fr) d.addEventListener('click', function (e) {
           var t = e.target, b = t && t.closest ? t.closest('.bw-reserveer,button,a') : null; if (!b) return;
           var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-reserveer') && !/^reserveer/.test(tx)) return;
