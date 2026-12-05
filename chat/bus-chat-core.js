@@ -2415,6 +2415,44 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     document.addEventListener('livewire:navigated', function () { pad = location.pathname.replace(/\/+$/, '') || '/'; bouw(); });
   } catch (e) { try { console.warn('[BUS] seo visitbus', e); } catch (x) {} }
 })();
+// ===== WIDGET_TOURLABELS_20261205 (Dennis 5 dec 2026): rondleidingen kort op 1 regel, dagen en tijden in de foto =====
+(function () {
+  try {
+    if (window.__bwTourLabels) return; window.__bwTourLabels = 1;
+    var L = {
+      '42SA1mn': { t: 'Rondleiding Whiskystokerij 16:00', b: 'Dagelijks · 16:00' },
+      '79BAxWL': { t: 'Rondleiding Whiskystokerij 14:30', b: 'Za & zo · 14:30' },
+      'R9QCpTf': { t: 'Rondleiding Whiskystokerij 17:30', b: 'Vr · 17:30' },
+      '8qDW2f7': { b: 'Laatste zaterdag v.d. maand · 13:00' },
+      'VQqxkyQ': { b: '1e donderdag v.d. maand · 13:00' },
+      'PW7hBwF': { b: '1e maandag v.d. maand · 17:00' }
+    };
+    var CSS = '.card .media{position:relative}.bw-dagtijd{position:absolute;left:10px;top:10px;z-index:3;background:rgba(0,0,0,.8);color:#fff;font:600 13px/1.25 Outfit,Arial,sans-serif;padding:6px 10px;border-radius:6px;letter-spacing:.01em;pointer-events:none;max-width:calc(100% - 20px)}.card h2.bw-tl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:380px){.card h2.bw-tl{font-size:17px}}';
+    function pas(d) {
+      try {
+        var kaarten = d.querySelectorAll('article.card[data-code]');
+        if (!kaarten.length) return;
+        if (!d.getElementById('bw-tl-css')) { var s = d.createElement('style'); s.id = 'bw-tl-css'; s.textContent = CSS; (d.head || d.documentElement).appendChild(s); }
+        for (var i = 0; i < kaarten.length; i++) {
+          var k = kaarten[i], l = L[k.getAttribute('data-code')]; if (!l) continue;
+          if (l.t) { var h = k.querySelector('.body h2'); if (h && h.textContent !== l.t) { h.textContent = l.t; h.className = 'bw-tl'; } }
+          if (l.b) { var m = k.querySelector('.media'); if (m && !m.querySelector('.bw-dagtijd')) { var sp = d.createElement('span'); sp.className = 'bw-dagtijd'; sp.textContent = l.b; m.insertBefore(sp, m.firstChild); } }
+        }
+      } catch (e) {}
+    }
+    function koppel(d) {
+      if (!d || d.__bwTl) return; d.__bwTl = 1; pas(d);
+      try { var wacht = 0; new MutationObserver(function () { if (wacht) return; wacht = 1; setTimeout(function () { wacht = 0; pas(d); }, 60); }).observe(d.documentElement, { childList: true, subtree: true }); } catch (e) {}
+    }
+    function scan() {
+      try { if (document.querySelector('article.card[data-code]')) koppel(document); } catch (e) {}
+      var fs = document.getElementsByTagName('iframe');
+      for (var i = 0; i < fs.length; i++) { try { var d = fs[i].contentDocument; if (d && d.documentElement) { if (d.querySelector('article.card[data-code]')) koppel(d); } } catch (e) {} }
+    }
+    scan(); setInterval(scan, 800);
+  } catch (e) {}
+})();
+
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
