@@ -61,13 +61,13 @@ function BOOT(A){try{
   if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}
 }catch(err){}}
 var PRE={},PREP={};function voorhaal(c){if(!PREP[c])PREP[c]=fetch(RAW+'me-'+c+'-'+SUF+'.json',{credentials:'omit'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.data&&j.data.products&&j.data.products.length&&Date.now()-Number(j.ts)<604800000)PRE[c]=j;return j}).catch(function(){return null});return PREP[c]}
-function laad(fr,url){
+function laad(fr,url){try{(window.__bwT=window.__bwT||{}).laad=Math.round(performance.now())}catch(x){}
  var q={};try{new URL(url).searchParams.forEach(function(v,k){q[k]=v})}catch(e){return zetSrc(fr,url)}
  if(typeof window.__bwRenderLokaal!=='function')return zetSrc(fr,url);
  var klaar=false,to=setTimeout(function(){if(!klaar){klaar=true;zetSrc(fr,url)}},6000);
  var vc=String(q.category||'').toLowerCase(),vp=/^(bedrijfsuitjes|vergaderingen)$/.test(vc)&&(q.lang||'nl')==='nl'?voorhaal(vc):null;
  window.__bwRenderLokaal(q).then(function(h){return vp?Promise.race([vp,new Promise(function(r){setTimeout(r,1500)})]).then(function(){return h}):h}).then(function(h){if(klaar)return;klaar=true;clearTimeout(to);
-  if(!h||h.length<1000)return zetSrc(fr,url);
+  try{(window.__bwT=window.__bwT||{}).html=Math.round(performance.now())}catch(x){}if(!h||h.length<1000)return zetSrc(fr,url);
   var b='<script>('+BOOT.toString()+')('+JSON.stringify({echt:url,me:meBron(),raw:RAW,pre:PRE[vc]?PRE[vc].data:null,preCat:vc,suf:SUF}).replace(/</g,'\\x3c')+')<\/script>';
   var m=h.match(/<head[^>]*>/i);h=m?h.replace(m[0],m[0]+b):b+h;
   if(window.__bwInlineCss)h+='<style id="bw-donker">'+window.__bwInlineCss+'</style>';
@@ -2823,7 +2823,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var f = fr; f.addEventListener('load', function () { kleur(f); });
       w.firstChild.appendChild(fr); root.insertBefore(w, hero.nextSibling);
       var zet = function () { window.__bwVbZet(fr, ORI + '/reserveren/widget?category=' + c[0] + '&lang=nl&launcher=0&modal=1&inline=1&site=bw' + c[1]); };
-      if (typeof window.__bwRenderLaad === 'function') { var gz = false, go = function () { if (!gz) { gz = true; zet(); } }; setTimeout(go, 2500); window.__bwRenderLaad().then(function (s) { try { meta(s && s.snap); } catch (x) {} go(); }, go); } else zet();
+      if (typeof window.__bwRenderLaad === 'function') { var gz = false, go = function () { if (!gz) { gz = true; try { (window.__bwT = window.__bwT || {}).go = Math.round(performance.now()); } catch (x) {} zet(); } }; setTimeout(go, 2500); try { (window.__bwT = window.__bwT || {}).bouw = Math.round(performance.now()); } catch (x) {} window.__bwRenderLaad().then(function (s) { try { window.__bwT.data = Math.round(performance.now()); } catch (x) {} try { meta(s && s.snap); } catch (x) {} go(); }, go); } else zet();
       return true;
     }
     var gemeld = {};
