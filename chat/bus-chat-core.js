@@ -2887,6 +2887,26 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 })();
 // ===== einde BUSWHISKY_INLINE_AANBOD_20261205 =====
 
+// ===== VISITBUS_TEGELKLIK_20261205 (Dennis 5 dec 2026: "op visitbus ga ik ook niet terug naar het overzicht, beide sites gelijk") =====
+// Zoals op buswhisky.com: een klik op een tegel (foto, titel, tekst) of op Lees meer in het lokale overzicht opent alleen de
+// pop-up (desktop) of de arrangementpagina (mobiel); de tegel klapt niet meer open tot een witte detailpagina in het overzicht.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || window.__bwInlineJs) return;
+    function LEES(d, cb) {
+      d.addEventListener('click', function (e) {
+        var t = e.target; if (!t || !t.closest) return; var b = t.closest('button,a,[role=button],input,select,textarea,label,form');
+        var k = t.closest('#cards>.card'); if (!k || k.classList.contains('bw-breed-hoofd') || k.classList.contains('detail-open')) return;
+        if (b) { if (/^(INPUT|SELECT|TEXTAREA|LABEL|FORM)$/.test(b.tagName)) return; var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-me-more') && !/^lees meer/.test(tx)) return; }
+        var id = k.getAttribute('data-code') || k.getAttribute('data-id'); if (!id) return;
+        e.preventDefault(); e.stopImmediatePropagation();
+        var h = k.querySelector('h2'); cb(id, h ? h.textContent.trim() : '');
+      }, true);
+    }
+    window.__bwInlineJs = '(' + LEES.toString() + ')(document,function(id,t){try{parent.postMessage({bwInline:1,lees:id,titel:t},"*")}catch(e){}})';
+  } catch (e) {}
+})();
+
 // ===== BUSWHISKY_RECAPTCHA_20261205 (5 dec 2026, Dennis: blauwe reCAPTCHA-badge schuift achter de knoppen) =====
 // Zoals op visitbus.nl: badge onzichtbaar, met de door Google verplichte regel onder elk formulier dat reCAPTCHA gebruikt.
 // Tekst in de taal van de pagina, kleur van het invoerveld; MutationObserver voor formulieren die later verschijnen.
