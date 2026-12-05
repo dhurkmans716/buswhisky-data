@@ -169,7 +169,7 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       var weg = function () { laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
       var f = pfr, kopT = ov.querySelector('.bw-prog-kop span');
       f.addEventListener('load', function () { kleur(f); setTimeout(weg, 150);
-        try { if (kopT.textContent === 'Arrangement') { var h = f.contentDocument.querySelector('#cards>.card h2,#cards>.card h3,h2'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {} });
+        try { if (kopT.textContent === 'Arrangement') { var dd = f.contentDocument, h = dd.querySelector('#cards>.card h2') || dd.querySelector('#cards>.card h3'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {} });
       setTimeout(weg, 12000);
       ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
