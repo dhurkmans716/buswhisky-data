@@ -2363,6 +2363,57 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] reviews visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_REVIEWS_POSITIEF_20261203 =====
+// ===== VISITBUS_SEO_20261205 (5 dec 2026, Dennis: visitbus.nl strak voor SEO en GEO) =====
+// Gestructureerde data (JSON-LD) op visitbus.nl: Organization/LocalBusiness op elke pagina, LodgingBusiness op /bed-breakfast,
+// Restaurant op /restaurant, Campground op /camperplaatsen, Product met Offer (prijs excl. btw uit KMT) op de arrangementpagina's,
+// FAQPage uit de FAQ-accordeon in de pagina en BreadcrumbList. Feiten alleen uit KMT, WordPress, canon.md en Google (beoordeling).
+// Plus: lege alt-teksten van vaste sjabloonbeelden vullen met de paginakop.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window || window.__bwVbSeo) return;
+    window.__bwVbSeo = true;
+    var BASIS = 'https://visitbus.nl';
+    var ADRES = { '@type': 'PostalAddress', streetAddress: 'Heideweg 1A', postalCode: '5472 LC', addressLocality: 'Loosbroek', addressRegion: 'Noord-Brabant', addressCountry: 'NL' };
+    var GEO = { '@type': 'GeoCoordinates', latitude: 51.6633478, longitude: 5.5145905 };
+    var ORG = { '@type': ['Organization', 'LocalBusiness'], '@id': BASIS + '/#organisatie', name: 'Bus', url: BASIS + '/', telephone: '+31 413 229 153', email: 'info@buswhisky.com', address: ADRES, geo: GEO,
+      sameAs: ['https://www.buswhisky.com/', 'https://maps.google.com/?cid=16051191501577863599'],
+      aggregateRating: { '@type': 'AggregateRating', ratingValue: 4.5, reviewCount: 467, bestRating: 5, worstRating: 1 } };
+    var ARR = {"/bedrijfsuitjes/lunch-4x4-ecotrail-tour": ["Lunch, 4x4 Ecotrail en tour", 72.5, 4, 80], "/bedrijfsuitjes/4x4-ecotrail-lunch-laser-kleiduifschieten-tour": ["4x4 Ecotrail, lunch, laser kleiduifschieten en tour", 92.5, 4, 80], "/bedrijfsuitjes/laser-kleiduifschieten-middag": ["Laser kleiduifschieten, middag", 119.5, 4, 250], "/bedrijfsuitjes/suppen-kanovaren-fluisterboot": ["Suppen, kanovaren en fluisterboot", 119.5, 15, 150], "/bedrijfsuitjes/weilandgames": ["Weilandgames", 119.5, 20, 450], "/bedrijfsuitjes/4x4-ecotrail-avond": ["4x4 Ecotrail, avond", 129.5, 4, 250], "/bedrijfsuitjes/4x4-ecotrail-middag": ["4x4 Ecotrail, middag", 129.5, 4, 250], "/bedrijfsuitjes/4x4-ecotrail-tour-pubquiz-avond": ["4x4 Ecotrail, tour en pubquiz, avond", 149.5, 15, 120], "/bedrijfsuitjes/4x4-ecotrail-tour-pubquiz-middag": ["4x4 Ecotrail, tour en pubquiz, middag", 149.5, 15, 120], "/bedrijfsuitjes/ontdekkingstocht-door-brabant": ["Ontdekkingstocht door Brabant", 159.5, 15, 120], "/bedrijfsuitjes/summer-event": ["Summer event", 159.5, 70, 200], "/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-tour-middag": ["4x4 Ecotrail, laser kleiduifschieten en tour, middag", 169.5, 8, 120], "/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-pubquiz-avond": ["4x4 Ecotrail, laser kleiduifschieten en pubquiz, avond", 179.5, 15, 120], "/bedrijfsuitjes/4x4-ecotrail-kleiduifschieten-weilandgames": ["4x4 Ecotrail, kleiduifschieten en weilandgames", 209.5, 15, 450], "/bedrijfsuitjes/4x4-ecotrail-kleiduifschieten-suppen-kanovaren": ["4x4 Ecotrail, kleiduifschieten, suppen en kanovaren", 209.5, 15, 150], "/bedrijfsuitjes/winterse-dropping-pubquiz-overnachting": ["Winterse dropping, pubquiz en overnachting", 259.5, 20, 500], "/bedrijfsuitjes/4x4-ecotrail-overnachting": ["4x4 Ecotrail en overnachting", 269.5, 10, 100], "/bedrijfsuitjes/suppen-kanovaren-fluisterboot-overnachting": ["Suppen, kanovaren, fluisterboot en overnachting", 289.5, 15, 100], "/bedrijfsuitjes/4x4-ecotrail-laser-kleiduifschieten-tour-stokerij-pubquiz-overnachting": ["4x4 Ecotrail, laser kleiduifschieten, tour, pubquiz en overnachting", 309.5, 10, 100], "/bedrijfsuitjes/weekend-actief-in-brabant": ["Weekend actief in Brabant", 509.5, 15, 100], "/bedrijfsuitjes/4x4-tour-weekend": ["4x4 en tour weekend", 509.5, 15, 100], "/vergaderen/12-uurs-vergaderarrangement": ["12-uurs vergaderarrangement", 150, 5, 200], "/vergaderen/24-uurs-vergaderarrangement": ["24-uurs vergaderarrangement", 350, 5, 28], "/vergaderen/32-uurs-vergaderarrangement": ["32-uurs vergaderarrangement", 425, 5, 28], "/vergaderen/48-uurs-vergaderarrangement": ["48-uurs vergaderarrangement", 650, 5, 28], "/vergaderen/56-uurs-vergaderarrangement": ["56-uurs vergaderarrangement", 725, 5, 28]};
+    var pad = location.pathname.replace(/\/+$/, '') || '/';
+    function tekst(el) { return String((el && el.textContent) || '').replace(/\s+/g, ' ').trim(); }
+    function zet(id, obj) { var s = document.getElementById(id); if (!s) { s = document.createElement('script'); s.type = 'application/ld+json'; s.id = id; document.head.appendChild(s); } s.textContent = JSON.stringify(obj); }
+    function metaDesc() { var m = document.querySelector('meta[name="description"]'); return m ? m.getAttribute('content') : ''; }
+    function bouw() {
+      var g = [ORG];
+      var url = BASIS + (pad === '/' ? '/' : pad);
+      if (pad === '/bed-breakfast') g.push({ '@type': 'LodgingBusiness', '@id': BASIS + '/bed-breakfast#bb', name: 'B&B van Bus', url: url, parentOrganization: { '@id': ORG['@id'] }, address: ADRES, geo: GEO, telephone: ORG.telephone, numberOfRooms: 28, description: metaDesc() });
+      if (pad === '/restaurant') g.push({ '@type': 'Restaurant', '@id': BASIS + '/restaurant#restaurant', name: 'Boerderijrestaurant van Bus', url: url, parentOrganization: { '@id': ORG['@id'] }, address: ADRES, geo: GEO, telephone: ORG.telephone, servesCuisine: ['Biologisch', 'Streekproducten'], acceptsReservations: true, priceRange: '€ 24,50 - € 69,50', description: metaDesc() });
+      if (pad === '/camperplaatsen') g.push({ '@type': 'Campground', '@id': BASIS + '/camperplaatsen#camper', name: 'Camperplaats van Bus', url: url, parentOrganization: { '@id': ORG['@id'] }, address: ADRES, geo: GEO, telephone: ORG.telephone, priceRange: '€ 18,50 per nacht bij 2 personen', description: metaDesc() });
+      var a = ARR[pad];
+      if (a) g.push({ '@type': 'Product', '@id': url + '#arrangement', name: a[0], description: metaDesc(), brand: { '@id': ORG['@id'] }, url: url,
+        offers: { '@type': 'Offer', url: url, price: a[1].toFixed(2), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', eligibleQuantity: { '@type': 'QuantitativeValue', minValue: a[2], maxValue: a[3], unitText: 'personen' },
+          priceSpecification: { '@type': 'UnitPriceSpecification', price: a[1].toFixed(2), priceCurrency: 'EUR', valueAddedTaxIncluded: false, referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'persoon' } }, seller: { '@id': ORG['@id'] } } });
+      // FAQPage uit de accordeon
+      var vragen = [];
+      document.querySelectorAll('button[data-accordion-target]').forEach(function (b) { var q = tekst(b.querySelector('span') || b); var t = document.querySelector(b.getAttribute('data-accordion-target')); var ant = tekst(t); if (q && ant) vragen.push({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ant } }); });
+      if (vragen.length) g.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: vragen });
+      // Breadcrumbs
+      if (pad !== '/') {
+        var delen = pad.split('/').filter(Boolean); var items = [{ '@type': 'ListItem', position: 1, name: 'Home', item: BASIS + '/' }];
+        var NAMEN = { bedrijfsuitjes: 'Bedrijfsuitjes', vergaderen: 'Vergaderen' };
+        var h1 = tekst(document.querySelector('h1'));
+        delen.forEach(function (d, i) { var laatste = i === delen.length - 1; items.push({ '@type': 'ListItem', position: i + 2, name: laatste ? (a ? a[0] : (h1 || d)) : (NAMEN[d] || d), item: BASIS + '/' + delen.slice(0, i + 1).join('/') }); });
+        g.push({ '@type': 'BreadcrumbList', '@id': url + '#kruimelpad', itemListElement: items });
+      }
+      zet('bw-vb-ld', { '@context': 'https://schema.org', '@graph': g });
+      // Lege alt-teksten van sjabloonbeelden
+      var kop = tekst(document.querySelector('h1'));
+      document.querySelectorAll('img:not([alt]),img[alt=""]').forEach(function (im) { var s = im.getAttribute('src') || ''; if (/logo/i.test(s)) im.setAttribute('alt', 'Bus'); else if (/\.svg(\?|$)/i.test(s)) { im.setAttribute('alt', ''); im.setAttribute('role', 'presentation'); } else if (kop) im.setAttribute('alt', kop + ' bij Bus in Loosbroek'); });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bouw, { once: true }); else bouw();
+    document.addEventListener('livewire:navigated', function () { pad = location.pathname.replace(/\/+$/, '') || '/'; bouw(); });
+  } catch (e) { try { console.warn('[BUS] seo visitbus', e); } catch (x) {} }
+})();
 // ===== VISITBUS_WIDGET_OFFERTE_20261201 (1 dec 2026, Dennis: akkoord publiceren widget visitbus) =====
 // Offerte en beschikbaarheid op visitbus.nl via onze eigen widget in plaats van de rood/groen-kalender van Rosegaar:
 // /activiteiten/<slug>/offerte toont de widget van dat arrangement met het formulier open (inline=1, bwklik=offerte of optie);
