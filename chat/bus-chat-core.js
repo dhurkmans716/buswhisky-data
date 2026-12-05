@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120504);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120505);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2485,7 +2485,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 // ===== einde FOOTER_FANZONE_20261201 =====
 
 // ===== BUSWHISKY_INLINE_AANBOD_20261205 (5 dec 2026, Dennis: "akkoord publiceren", geen verlies van SEO/GEO, zwart blijft zwart) =====
-// buswhisky.com/bedrijfsuitjes-events en /vergaderen (alleen NL): direct onder de header het arrangementenoverzicht zoals op
+// buswhisky.com/bedrijfsuitjes-events, /vergaderen, /bed-breakfast-brabant-whiskystokerij en /tours-tastings-workshops (alleen NL): direct onder de header het arrangementenoverzicht zoals op
 // visitbus.nl (inline=1, lokaal gebouwd zonder n8n-run, filters en sortering op prijs), maar in de zwarte huisstijl van
 // buswhisky.com met goud (#C7A225), zodat het duidelijk afwijkt van het witte visitbus.nl.
 // SEO/GEO: er verdwijnt NIETS uit de pagina. Alle teksten, koppen, FAQ, JSON-LD en links blijven staan. Het overzicht komt er
@@ -2504,7 +2504,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       MA = '19617961,19310420,960185,18712057,20275497,18212800,20275419,18985953,19617909,19893479',
       OV = '19893954,18795159,18361936,19638837,18385479,18494490,961017', TYP = 'o:' + OLM + ';m:' + MA + ';h:' + HD + ';n:' + OV;
     var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt';
-    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + encodeURIComponent(BB)] };
+    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + encodeURIComponent(BB)], '/tours-tastings-workshops': ['tours', ''] };
     var c = P[pad]; if (!c) return;
     if ((document.documentElement.lang || 'nl').toLowerCase().slice(0, 2) !== 'nl') return;
     if (typeof window.__bwVbZet !== 'function') return;
@@ -2696,7 +2696,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var get = function (u) { return fetch(u + 'me-' + c[0] + '-nl.json', { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
       get(b).catch(function () { return b !== RAW ? get(RAW) : null; }).then(function (j) { if (j && j.data && j.data.products && Date.now() - Number(j.ts) < 604800000) sync(j.data.products); }).catch(function () {});
     }
-    function start() { if (c[0] !== 'bb') haalLijst(); if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
+    function start() { if (c[0] === B || c[0] === V) haalLijst(); if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true }); else start();
   } catch (e) { try { console.warn('[BUS] buswhisky inline aanbod', e); } catch (x) {} }
 })();
