@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120508);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120509);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2555,9 +2555,40 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       function zet() { [].forEach.call(d.querySelectorAll('li'), function (li) { if (li.getAttribute('data-bw-wijn')) return; var s = null, v = null; [].forEach.call(li.children, function (k) { if (k.tagName === 'SPAN' && !s) s = k; if (k.tagName.toLowerCase() === 'svg' && !v) v = k; }); if (!s || !v || !R.test(s.textContent || '')) return; li.setAttribute('data-bw-wijn', '1'); v.outerHTML = W; }); }
       zet(); try { new MutationObserver(function () { clearTimeout(tik); tik = setTimeout(zet, 40); }).observe(d.documentElement, { childList: true, subtree: true }); } catch (e) {}
     }
+    // 5 dec 2026 (Dennis: "maak de tegels uniform qua opbouw: tijden, lengte tour, beschikbaar"): rondleidingen, proeverij,
+    // workshops en events krijgen dezelfde regel met dagen (of datum), starttijd en duur uit de snapshot; tijd en dagen
+    // verdwijnen uit de titel en de losse "Beschikbaar vanaf"-label op de foto vervalt.
+    var TMAP = {};
+    function TM(d, M) {
+      var IC = { kal: '<rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path>', klok: '<circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path>', duur: '<path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"></path>' };
+      var css = d.createElement('style'); css.textContent = '.bw-tm-rij{display:flex;flex-wrap:wrap;gap:4px 14px;margin:2px 0 6px;font-size:14px;font-weight:600;color:#C7A225}.bw-tm-rij span{display:inline-flex;align-items:center;gap:5px}.bw-tm-rij svg{width:15px;height:15px;stroke:#C7A225;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#cards>.card[data-bw-tm] .bw-bb-min{display:none!important}#cards>.card[data-bw-tm] .availability-tag{display:none!important}'; (d.head || d.documentElement).appendChild(css);
+      var tik = 0;
+      function zet() { [].forEach.call(d.querySelectorAll('#cards>.card,.card.bw-breed-hoofd'), function (c) { var code = c.getAttribute('data-code') || c.getAttribute('data-id') || '', m = M[code]; if (!m || c.getAttribute('data-bw-tm')) return;
+        if (m.weg && !c.classList.contains('bw-breed-hoofd')) { c.style.setProperty('display', 'none', 'important'); c.setAttribute('data-bw-tm', '1'); return; }
+        var bd = c.querySelector(':scope>.body') || c, h = bd.querySelector('h2'); if (!h) return; c.setAttribute('data-bw-tm', '1');
+        h.textContent = String(h.textContent || '').replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+\d{1,2}[:.]\d{2}\s*$/, '').trim();
+        var r = d.createElement('div'); r.className = 'bw-tm-rij';
+        [['kal', m.dg], ['klok', m.tijd], ['duur', m.duur]].forEach(function (x) { if (!x[1]) return; var s = d.createElement('span'); s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + IC[x[0]] + '</svg>'; var e = d.createElement('em'); e.style.fontStyle = 'normal'; e.textContent = x[1]; s.appendChild(e); r.appendChild(s); });
+        h.after(r); }); }
+      zet(); try { new MutationObserver(function () { clearTimeout(tik); tik = setTimeout(zet, 40); }).observe(d.documentElement, { childList: true, subtree: true }); } catch (e) {}
+    }
+    function meta(snap) {
+      var DG = ['', 'ma', 'di', 'wo', 'do', 'vr', 'za', 'zo'], MD = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+      (snap && snap.experiences || []).forEach(function (s) { var e = s.engine || {}, code = String(s.service_code || ''); if (!code) return;
+        var wd = (s.week_days || []).slice().sort(), dg = '';
+        if (s.local_start_date && s.local_start_date === s.local_end_date) { var p = s.local_start_date.split('-'); dg = (+p[2]) + ' ' + MD[+p[1] - 1] + ' ' + p[0]; }
+        else if (wd.length === 7) dg = 'dagelijks';
+        else if (wd.length >= 3 && wd[wd.length - 1] - wd[0] === wd.length - 1) dg = DG[wd[0]] + ' t/m ' + DG[wd[wd.length - 1]];
+        else dg = wd.map(function (x) { return DG[x]; }).join(' & ');
+        var t = String(e.start_time || ''), tijd = /^\d{1,2}:\d{2}$/.test(t) ? t.replace(':', '.') + ' uur' : '';
+        var m = Number(e.duration_min || s.duration || 0), duur = !m ? '' : m < 120 ? m + ' min' : String(Math.round(m / 30) / 2).replace('.', ',') + ' uur';
+        var weg = !!(s.local_end_date && s.local_end_date < new Date(Date.now() + 36e5).toISOString().slice(0, 10)); // datum voorbij: tegel niet tonen
+        TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg }; });
+      if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ')';
+    }
     window.__bwInlineJs = '(' + ICO.toString() + ')(document)';
     function kleur(fr) {
-      try { var d = fr.contentDocument; if (!d || !d.documentElement || d.getElementById('bw-donker')) return; var s = d.createElement('style'); s.id = 'bw-donker'; s.textContent = DK; (d.body || d.documentElement).appendChild(s); ICO(d); } catch (x) {}
+      try { var d = fr.contentDocument; if (!d || !d.documentElement || d.getElementById('bw-donker')) return; var s = d.createElement('style'); s.id = 'bw-donker'; s.textContent = DK; (d.body || d.documentElement).appendChild(s); ICO(d); if (c[0] === 'tours' && Object.keys(TMAP).length) TM(d, TMAP); } catch (x) {}
     }
     function meet(naam, p) { try { if (typeof window.gtag === 'function') window.gtag('event', naam, p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', naam, p)); } catch (x) {} }
 
@@ -2627,6 +2658,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         d.write(h + '<style id="bw-donker">' + DK + '</style>');
         d.close();
         try { ICO(d); } catch (e) {}
+        try { if (q.category === 'tours' && Object.keys(TMAP).length) TM(d, TMAP); } catch (e) {}
         if (klaarCb) setTimeout(klaarCb, 30);
       }, function () { clearTimeout(to); echt(); });
     }
@@ -2639,7 +2671,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var kopT = ov.querySelector('.bw-prog-kop span');
       kopT.textContent = (titel && titel !== 'Programma') ? titel : (namen[id] || 'Arrangement');
       var body = ov.querySelector('.bw-prog-body');
-      var u = url ? String(url) : ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + encodeURIComponent(id) + '&ids=' + encodeURIComponent(id) + '&detail=1' + (desktop() ? '&breed=1' : '') + (klik ? '&bwklik=' + klik : '');
+      var u = url ? String(url) : ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&site=bw&arrangement=' + encodeURIComponent(id) + '&ids=' + encodeURIComponent(id) + '&detail=1' + (desktop() ? '&breed=1' : '') + (klik ? '&bwklik=' + klik : '');
       pfr = document.createElement('iframe'); pfr.title = kopT.textContent; pfr.setAttribute('allow', 'payment');
       var laad = document.createElement('div'); laad.className = 'bw-prog-laad'; laad.innerHTML = '<i></i><span>Je arrangement wordt geladen</span>';
       body.appendChild(pfr); body.appendChild(laad);
@@ -2670,7 +2702,8 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       fr = document.createElement('iframe'); fr.title = c[0] === V ? 'Vergaderarrangementen' : 'Bedrijfsuitjes'; fr.setAttribute('scrolling', 'no'); fr.setAttribute('allow', 'payment');
       var f = fr; f.addEventListener('load', function () { kleur(f); });
       w.firstChild.appendChild(fr); root.insertBefore(w, hero.nextSibling);
-      window.__bwVbZet(fr, ORI + '/reserveren/widget?category=' + c[0] + '&lang=nl&launcher=0&modal=1&inline=1' + c[1]);
+      var zet = function () { window.__bwVbZet(fr, ORI + '/reserveren/widget?category=' + c[0] + '&lang=nl&launcher=0&modal=1&inline=1&site=bw' + c[1]); };
+      if (typeof window.__bwRenderLaad === 'function') { var gz = false, go = function () { if (!gz) { gz = true; zet(); } }; setTimeout(go, 2500); window.__bwRenderLaad().then(function (s) { try { meta(s && s.snap); } catch (x) {} go(); }, go); } else zet();
       return true;
     }
     var gemeld = {};
