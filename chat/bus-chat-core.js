@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120501);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120502);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2534,6 +2534,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       'html.bw-inline body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline.bus-modal body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline:not(#bwx):not(#bwy):not(#bwz){background:transparent!important}',
       'html.bw-inline #cards>.card p,html.bw-inline #cards>.card .desc{color:#cfc8bc!important}',
       'html.bw-breed body:not(#bwx):not(#bwy):not(#bwz){background:#101010!important}',
+      'html.bw-inline .bw-tev-tot b,html.bw-inline .bw-tev-rij b{color:#fff!important}html.bw-inline .bw-me-cancel{color:#b9b2a6!important}',
       'html.bw-inline .bw-mec-trigger,html.bw-inline .bw-mec-trigger:hover{background:#1c1c1c!important;border-color:#3a3a3a!important;color:#f3efe7!important}',
       'html.bw-inline .bw-breed-aside{background:#161616!important;border-color:#2b2b2b!important;color:#f3efe7!important}',
       'html.bw-inline .bw-breed-aside *{border-color:#2b2b2b}html.bw-inline .bw-tev-balk{background:#2b2b2b!important}html.bw-inline .bw-tev-balk i{background:' + G + '!important}',
@@ -2625,8 +2626,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var a = e.target && e.target.closest ? e.target.closest('.content a[href*="arrangement="]') : null; if (!a || a.closest('#bw-bw-aanbod')) return;
       var mm = (a.getAttribute('href') || '').match(/[?&]arrangement=(\d+)/); if (!mm) return;
       e.preventDefault(); e.stopImmediatePropagation();
-      var sec = a.closest('section'), h = sec ? sec.querySelector('h2,h3') : null;
-      open(mm[1], h ? h.textContent.trim() : '', c[0], '');
+      open(mm[1], '', c[0], ''); // titel komt uit de widget (de blokken hebben de prijs als eerste kop)
     }, true);
 
     // ---- prijzen en tevredenheid in de bestaande blokken gelijk aan de live productlijst ----
