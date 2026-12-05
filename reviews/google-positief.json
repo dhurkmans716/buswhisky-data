@@ -1,7 +1,7 @@
 {
-  "gegenereerd": "2026-12-05T09:16:11.537Z",
-  "aantal": 523,
-  "aantalVisitbus": 179,
+  "gegenereerd": "2026-12-05T09:28:48.228Z",
+  "aantal": 516,
+  "aantalVisitbus": 178,
   "reviews": [
     {
       "naam": "Bert Kuijpers",
@@ -82,14 +82,6 @@
       "sterren": 5,
       "nl": true,
       "vb": true
-    },
-    {
-      "naam": "jolwn",
-      "tekst": "Wat een beleving! De rondleiding, de proeverij, het eten, in een woord: geweldig. De B en B kamer was eenvoudig, knus en schoon.",
-      "datum": "2026-10-20",
-      "sterren": 5,
-      "nl": true,
-      "vb": false
     },
     {
       "naam": "Maickel Lelieveld",
@@ -204,14 +196,6 @@
       "vb": true
     },
     {
-      "naam": "Gita Brink",
-      "tekst": "Mooie rondleiding gehad door de brouwerij. Prachtige omgeving, heerlijk gegeten met gezellige mensen in de bediening. Lekker geslapen in een eenvoudige kamer! Een aanrader!!",
-      "datum": "2026-07-27",
-      "sterren": 5,
-      "nl": true,
-      "vb": false
-    },
-    {
       "naam": "Erwin De Koning",
       "tekst": "Super leuk, lekker eten ook en net even anders. Echt een aanrader",
       "datum": "2026-07-23",
@@ -289,14 +273,6 @@
       "datum": "2026-06-09",
       "sterren": 5,
       "nl": false,
-      "vb": false
-    },
-    {
-      "naam": "Tom Wagener",
-      "tekst": "De kamers zijn erg knus en voegen veel toe aan de totale beleving. Het personeel is altijd vriendelijke en staat je goed en vriendelijk te woord. Zeker wanneer het over Whisky gaat. En de complete beleving in combinatie met de lokatie is dit een verblijf die lang bij zal blijven. Ik kom zeker terug! Extra tip: neem tijdens het heerlijke diner de proeverij van 6 Whisky's.",
-      "datum": "2026-06-05",
-      "sterren": 5,
-      "nl": true,
       "vb": false
     },
     {
@@ -1020,14 +996,6 @@
       "vb": false
     },
     {
-      "naam": "Remmetje Rem",
-      "tekst": "Top: eten was heerlijk en met veel zorg bereid. Opgediend door vriendelijk personeel. Tip: hoe mooi zou het zijn als je productieproces echt zou kunnen bijvoorbeeld door een opengewerkte distelleerketel. Ook is de kamer behoorlijk basic.",
-      "datum": "2024-04-07",
-      "sterren": 4,
-      "nl": true,
-      "vb": true
-    },
-    {
       "naam": "Antoine Giezen",
       "tekst": "Sfeervol, vriendelijk personeel, goed eten, lekkere whisky. Rondleiding en lunch is een prima combi bij Nederlands eigen whiskymaker Aanrader",
       "datum": "2024-03-30",
@@ -1281,14 +1249,6 @@
       "datum": "2023-07-15",
       "sterren": 5,
       "nl": false,
-      "vb": false
-    },
-    {
-      "naam": "Nadia Sarphatie",
-      "tekst": "Leuk om een all-inn arrangement te nemen en je lekker te laten verwennen. De rondleiding was vermakelijk, de proeverij heerlijk, het diner zat goed in elkaar en de mogelijkheid tot overnachting maakt het af. De kamers zijn eenvoudig, de bedden hadden iets beter gekund.",
-      "datum": "2023-07-11",
-      "sterren": 5,
-      "nl": true,
       "vb": false
     },
     {
@@ -2948,14 +2908,6 @@
       "vb": false
     },
     {
-      "naam": "Rob Z",
-      "tekst": "Beautiful and relaxing location for a weekend of good food and drinks. Local products combined with some excellent cooking ensures a perfect diner and breakfast. Good choice of wines, beers and obviously the delicious whisky from BUS distillery. Rooms are basic and clean, staff is very friendly. We would absolutely recommend this location !!",
-      "datum": "2020-12-14",
-      "sterren": 5,
-      "nl": false,
-      "vb": false
-    },
-    {
       "naam": "Mark van Zomeren",
       "tekst": "Geweldige ervaring, fantastisch eten, leuke rondleiding en lekkere whisky! Ben benieuwd naar de geur en smaak als er een 12 yo uit komt! De medewerkers leggen ziel en zaligheid in hun werk, super leuk om te zien!",
       "datum": "2020-12-07",
@@ -3944,14 +3896,6 @@
       "tekst": "+*+*+* aanrader+*+*+* Lekker weekend weg met onze camper komen we terecht in Loosbroek en tot onze verbazing vinden we n uitstekende plek . super mooi en gezellig. genoten van het lekkere eten ,drinken. Heel gastvrij personeel. goede voorzieningen om te camperen. Tot de volgende keer. 👍 Gr, underway",
       "datum": "2020-11-22",
       "sterren": 5,
-      "nl": true,
-      "vb": false
-    },
-    {
-      "naam": "Fred Van Der Vegt",
-      "tekst": "In de midlle of nowhere Bus whisky.leuke rondleiding, top gegeten, veel te veel voor ons.kamers erg basic en gehorig.buurman hield ons wakker met z,n gesnurk.leuk uitje.",
-      "datum": "2020-11-07",
-      "sterren": 4,
       "nl": true,
       "vb": false
     },
