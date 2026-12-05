@@ -2676,7 +2676,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         var m = Number(e.duration_min || s.duration || 0), duur = !m ? '' : m < 120 ? m + ' min' : String(Math.round(m / 30) / 2).replace('.', ',') + ' uur';
         var weg = !!(s.local_end_date && s.local_end_date < new Date(Date.now() + 36e5).toISOString().slice(0, 10)); // datum voorbij: tegel niet tonen
         TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg };
-        var OV = { '42SA1mn': { titel: 'Rondleiding Whiskystokerij 16.00' }, '79BAxWL': { titel: 'Rondleiding Whiskystokerij 14.30' }, 'R9QCpTf': { titel: 'Rondleiding Whiskystokerij 17.30' }, '8qDW2f7': { dg: 'laatste zaterdag v.d. maand' }, 'VQqxkyQ': { dg: '1e donderdag v.d. maand' }, 'PW7hBwF': { dg: '1e maandag v.d. maand' } }[code];
+        var OV = { '42SA1mn': { titel: 'Rondleiding Whiskystokerij 16.00' }, '79BAxWL': { titel: 'Rondleiding Whiskystokerij 14.30' }, 'R9QCpTf': { titel: 'Rondleiding Whiskystokerij 17.30' }, '8qDW2f7': { dg: 'laatste zaterdag v.d. maand' }, 'VQqxkyQ': { dg: '1e donderdag v.d. maand' }, 'PW7hBwF': { dg: '1e maandag v.d. maand' }, 'Fc7ZW1': { dg: 'laatste woensdag v.d. maand' } }[code];
         if (OV) Object.keys(OV).forEach(function (k) { TMAP[code][k] = OV[k]; }); });
       if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ');' + LEESJS;
     }
