@@ -125,6 +125,7 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       'html.bw-inline body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline.bus-modal body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline:not(#bwx):not(#bwy):not(#bwz){background:transparent!important}',
       'html.bw-inline #cards>.card p,html.bw-inline #cards>.card .desc{color:#cfc8bc!important}',
       'html.bw-breed body:not(#bwx):not(#bwy):not(#bwz){background:#101010!important}',
+      'html.bw-inline .bw-mec-trigger,html.bw-inline .bw-mec-trigger:hover{background:#1c1c1c!important;border-color:#3a3a3a!important;color:#f3efe7!important}',
       'html.bw-inline .bw-breed-aside{background:#161616!important;border-color:#2b2b2b!important;color:#f3efe7!important}',
       'html.bw-inline .bw-breed-aside *{border-color:#2b2b2b}html.bw-inline .bw-tev-balk{background:#2b2b2b!important}html.bw-inline .bw-tev-balk i{background:' + G + '!important}',
       'html.bw-inline #cards>.card .bw-me-more,html.bw-inline #cards>.card .bw-me-more:hover,html.bw-inline #cards>.card .bw-rv-meer{color:' + G + '!important}'
