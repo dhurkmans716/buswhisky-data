@@ -83,7 +83,8 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
 // alleen bij. De vaste prijs- en tevredenheidsregels in de bestaande arrangementblokken worden gelijkgetrokken met de live
 // productlijst (zelfde bron als de widget), zodat pagina en widget nooit meer verschillende prijzen tonen.
 // Desktop: Lees meer, Offerte, Optie en "Bekijk compleet programma" openen een brede zwarte pop-up met programma en formulier.
-// Mobiel: Offerte/Optie openen het formulier in het overzicht zelf; de gewone reserveerwidget (pop-up) verandert niet.
+// Mobiel: Lees meer opent dezelfde pop-up schermvullend; Offerte/Optie openen het formulier in het overzicht zelf;
+// de gewone reserveerwidget (pop-up) verandert niet.
 // Meting: geslaagde aanvraag (bwConversie) wordt GA4 vraag_offerte_aan + dataLayer bus_me_<soort> + Meta Lead.
 (function () {
   try {
@@ -148,7 +149,8 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       '#bw-prog .bw-prog-dicht{background:none;border:0;color:#fff;font-size:30px;line-height:1;cursor:pointer;padding:0 4px}#bw-prog .bw-prog-dicht:hover{color:' + G + '}' +
       '#bw-prog .bw-prog-body{flex:1;position:relative;overflow:hidden}#bw-prog iframe{display:block;width:100%;height:100%;border:0;background:#101010}' +
       '#bw-prog .bw-prog-laad{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#101010;color:#f3efe7;font-size:16px;transition:opacity .25s ease;z-index:2}#bw-prog .bw-prog-laad.weg{opacity:0;pointer-events:none}' +
-      '#bw-prog .bw-prog-laad i{width:38px;height:38px;border:3px solid #333;border-top-color:' + G + ';border-radius:50%;animation:bwbwdraai .8s linear infinite}@keyframes bwbwdraai{to{transform:rotate(360deg)}}html.bw-prog-open{overflow:hidden}';
+      '#bw-prog .bw-prog-laad i{width:38px;height:38px;border:3px solid #333;border-top-color:' + G + ';border-radius:50%;animation:bwbwdraai .8s linear infinite}@keyframes bwbwdraai{to{transform:rotate(360deg)}}html.bw-prog-open{overflow:hidden}' +
+      '@media(max-width:1023px){#bw-prog{padding:0}#bw-prog .bw-prog-doos{width:100vw;height:100vh;height:100dvh;border:0}}';
     (document.head || document.documentElement).appendChild(st);
     function sluit() {
       if (!ov) return; ov.classList.remove('open'); document.documentElement.classList.remove('bw-prog-open');
@@ -173,8 +175,8 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
-      f.setAttribute('src', ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1&breed=1' + (klik ? '&bwklik=' + klik : ''));
-      meet('bw_programma_open', { content_id: String(id), content_type: cat || c[0], apparaat: 'desktop', site: 'buswhisky' });
+      f.setAttribute('src', ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + id + '&ids=' + id + '&detail=1' + (desktop() ? '&breed=1' : '') + (klik ? '&bwklik=' + klik : ''));
+      meet('bw_programma_open', { content_id: String(id), content_type: cat || c[0], apparaat: desktop() ? 'desktop' : 'mobiel', site: 'buswhisky' });
     }
     window.__bwVbProg = open; // ook de lokale widget (VISITBUS_LOKAAL) opent Offerte/Optie op desktop hiermee
     document.addEventListener('keydown', function (e) { if (ov && e.key === 'Escape') sluit(); });
@@ -206,7 +208,7 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       }
       if (!fr || e.source !== fr.contentWindow || !m.bwInline) return;
       if (m.h > 200) fr.style.height = Math.ceil(m.h) + 'px';
-      if (m.lees && desktop()) { open(String(m.lees), m.titel || '', c[0], ''); return; }
+      if (m.lees) { open(String(m.lees), m.titel || '', c[0], ''); return; } // mobiel: schermvullend
       if (typeof m.top === 'number') { var y = fr.getBoundingClientRect().top + window.scrollY + m.top - 110; window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
     });
     // "Bekijk compleet programma" in de bestaande blokken: desktop dezelfde brede pop-up; mobiel ongewijzigd (gewone widget).
