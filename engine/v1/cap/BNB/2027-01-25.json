@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"gp-ujyPImHR6vM":{"qty":12,"status":"CONFIRMED","owner":"guestplan:ujyPImHR6vM","source":"BASELINE","at":"2026-11-18T21:37:19.968Z"}}}
+{"capacity":28,"entries":{"gp-ujyPImHR6vM":{"qty":12,"status":"CONFIRMED","owner":"guestplan:ujyPImHR6vM","source":"BASELINE","at":"2026-11-18T21:37:19.968Z"},"co:CO-1796464255085-2EDLAK":{"qty":1,"status":"HOLD","expires_at":"2026-12-05T10:10:58.395Z","owner":"CO-1796464255085-2EDLAK","at":"2026-12-05T09:50:58.395Z"}}}
