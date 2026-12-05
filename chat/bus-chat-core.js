@@ -2627,7 +2627,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       'html.bw-inline #cards>.card .body h2,html.bw-inline #cards>.card .body h3,html.bw-inline #cards>.card h2,html.bw-inline .bw-me-card h2{color:#fff!important}',
       'html.bw-inline .bw-bb-fil button{background:transparent!important;color:#f3efe7!important;border-color:#5a5a5a!important}html.bw-inline .bw-bb-fil button.aan,html.bw-inline .bw-bb-fil button:hover{background:' + G + '!important;border-color:' + G + '!important;color:#000!important}',
       'html.bw-inline .bw-reserveer,html.bw-inline button.bw-reserveer{background:' + G + '!important;border-color:' + G + '!important;color:#000!important}',
-      'html.bw-inline .arrangement-description,html.bw-inline .arrangement-description strong,html.bw-inline .arrangement-description p{color:#d8d2c6!important}html.bw-inline .discount-toggle,html.bw-inline .bw-nix18-note{color:#b9b2a6!important}',
+      'html.bw-inline .arrangement-description,html.bw-inline .arrangement-description strong,html.bw-inline .arrangement-description p{color:#d8d2c6!important}html.bw-inline .arrangement-description strong.bw-tijd,html.bw-inline .arrangement-description .bw-tijd{color:#c68828!important;font-weight:700!important}html.bw-inline .discount-toggle,html.bw-inline .bw-nix18-note{color:#b9b2a6!important}',
       'html.bw-inline .tm,html.bw-inline .bw-prog .tm,html.bw-inline .bw-prog b{color:' + G + '!important}',
       'html.bw-inline body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline.bus-modal body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline:not(#bwx):not(#bwy):not(#bwz){background:transparent!important}',
       'html.bw-inline #cards>.card p,html.bw-inline #cards>.card .desc{color:#cfc8bc!important}',
