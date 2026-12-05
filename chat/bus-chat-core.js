@@ -2663,7 +2663,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         [['kal', m.dg], ['klok', m.tijd], ['duur', m.duur]].forEach(function (x) { if (!x[1]) return; var s = d.createElement('span'); s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + IC[x[0]] + '</svg>'; var e = d.createElement('em'); e.style.fontStyle = 'normal'; e.textContent = x[1]; s.appendChild(e); r.appendChild(s); });
         h.after(r); });
         // 5 dec 2026 (Dennis): vaste volgorde, workshops direct onder de rondleidingen (het overzicht sorteert anders op prijs)
-        try { var O = null, bx = d.getElementById('cards'); if (O && bx) { var ks = [].slice.call(bx.children).filter(function (x) { return x.classList && x.classList.contains('card'); }); var pos = function (x) { var i = O.indexOf(x.getAttribute('data-code') || x.getAttribute('data-id') || ''); return i < 0 ? 999 : i; }; var srt = ks.slice().sort(function (a, b) { return pos(a) - pos(b); }); if (srt.some(function (x, i) { return x !== ks[i]; })) srt.forEach(function (x) { bx.appendChild(x); }); } } catch (x) {} }
+        try { var O = M.__orde, bx = d.getElementById('cards'); if (O && bx) [].forEach.call(bx.children, function (x) { if (!x.classList || !x.classList.contains('card')) return; var i = O.indexOf(x.getAttribute('data-code') || x.getAttribute('data-id') || ''), v = String(i < 0 ? 99 : i); if (x.style.order !== v) x.style.order = v; }); } catch (x) {} }
       zet(); try { new MutationObserver(function () { clearTimeout(tik); tik = setTimeout(zet, 40); }).observe(d.documentElement, { childList: true, subtree: true }); } catch (e) {}
     }
     function meta(snap) {
