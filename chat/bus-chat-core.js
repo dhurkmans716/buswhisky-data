@@ -2383,6 +2383,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     function tekst(el) { return String((el && el.textContent) || '').replace(/\s+/g, ' ').trim(); }
     function zet(id, obj) { var s = document.getElementById(id); if (!s) { s = document.createElement('script'); s.type = 'application/ld+json'; s.id = id; document.head.appendChild(s); } s.textContent = JSON.stringify(obj); }
     function metaDesc() { var m = document.querySelector('meta[name="description"]'); return m ? m.getAttribute('content') : ''; }
+    function beeld() { var m = document.querySelector('meta[property="og:image"]'); if (m && m.getAttribute('content')) return m.getAttribute('content'); var im = Array.prototype.filter.call(document.images, function (i) { return /\/(uploads|mediabank)\//.test(i.currentSrc || i.src) && !/\.svg/i.test(i.src); })[0]; return im ? (im.currentSrc || im.src) : BASIS + '/mediabank/images/logo_footer.svg'; }
     function bouw() {
       var g = [ORG];
       var url = BASIS + (pad === '/' ? '/' : pad);
@@ -2390,7 +2391,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       if (pad === '/restaurant') g.push({ '@type': 'Restaurant', '@id': BASIS + '/restaurant#restaurant', name: 'Boerderijrestaurant van Bus', url: url, parentOrganization: { '@id': ORG['@id'] }, address: ADRES, geo: GEO, telephone: ORG.telephone, servesCuisine: ['Biologisch', 'Streekproducten'], acceptsReservations: true, priceRange: '€ 24,50 - € 69,50', description: metaDesc() });
       if (pad === '/camperplaatsen') g.push({ '@type': 'Campground', '@id': BASIS + '/camperplaatsen#camper', name: 'Camperplaats van Bus', url: url, parentOrganization: { '@id': ORG['@id'] }, address: ADRES, geo: GEO, telephone: ORG.telephone, priceRange: '€ 18,50 per nacht bij 2 personen', description: metaDesc() });
       var a = ARR[pad];
-      if (a) g.push({ '@type': 'Product', '@id': url + '#arrangement', name: a[0], description: metaDesc(), brand: { '@id': ORG['@id'] }, url: url,
+      if (a) g.push({ '@type': 'Product', '@id': url + '#arrangement', name: a[0], description: metaDesc(), brand: { '@type': 'Brand', name: 'Bus' }, image: beeld(), url: url,
         offers: { '@type': 'Offer', url: url, price: a[1].toFixed(2), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', eligibleQuantity: { '@type': 'QuantitativeValue', minValue: a[2], maxValue: a[3], unitText: 'personen' },
           priceSpecification: { '@type': 'UnitPriceSpecification', price: a[1].toFixed(2), priceCurrency: 'EUR', valueAddedTaxIncluded: false, referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'persoon' } }, seller: { '@id': ORG['@id'] } } });
       // FAQPage uit de accordeon
