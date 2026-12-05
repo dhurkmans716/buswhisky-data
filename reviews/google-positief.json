@@ -1,7 +1,7 @@
 {
-  "gegenereerd": "2026-12-05T09:28:48.228Z",
-  "aantal": 516,
-  "aantalVisitbus": 178,
+  "gegenereerd": "2026-12-05T09:31:39.585Z",
+  "aantal": 510,
+  "aantalVisitbus": 172,
   "reviews": [
     {
       "naam": "Bert Kuijpers",
@@ -508,14 +508,6 @@
       "vb": false
     },
     {
-      "naam": "Libra Schoon",
-      "tekst": "Een leuke ervaring, vriendelijk, goed eten, goed bed. 1 punt van kritiek: douchecabine veel zwarte schimmel in de voegen en kitranden, dat mag wel een update krijgen.",
-      "datum": "2026-01-20",
-      "sterren": 4,
-      "nl": true,
-      "vb": true
-    },
-    {
       "naam": "Bob Teunissen",
       "tekst": "Fijne medewerkers. Leuke grappige + interessante rondleiding . Eten was ook super",
       "datum": "2026-01-18",
@@ -810,14 +802,6 @@
       "sterren": 4,
       "nl": true,
       "vb": false
-    },
-    {
-      "naam": "peter van den Hoek",
-      "tekst": "Het personeel is erg vriendelijk en de sfeer is gemoedelijk en ontspannen. Het voorgerecht bij het eten was niet bijzonder, het hoofdgerecht was lekker en zag er ook mooi uit nagerecht was eveneens verzorgd en smaakte goed",
-      "datum": "2024-11-13",
-      "sterren": 4,
-      "nl": true,
-      "vb": true
     },
     {
       "naam": "Anita Braat",
@@ -1860,14 +1844,6 @@
       "vb": true
     },
     {
-      "naam": "Ingrid Kuijpers",
-      "tekst": "Unieke plaats met een uitstekende kok. Heerlijk gegeten.. prijs kwaliteit super. rondleiding interessant, prijs hiervoor zonder social deal voucher aan de hoge kant.",
-      "datum": "2022-10-11",
-      "sterren": 4,
-      "nl": true,
-      "vb": true
-    },
-    {
       "naam": "Marcel Hovens",
       "tekst": "Erg leuke locatie, rondleiding en voortreffelijk diner.",
       "datum": "2022-10-10",
@@ -1880,14 +1856,6 @@
       "tekst": "Hebben diner arrangement geboekt met de rondleiding. Heel lekker gegeten en de rondleiding was leuk en informatief. De bediening is zeer gastvrij en zorgen voor een goede sfeer. Echte aanrader en we gaan hier zeker nog naar terug.",
       "datum": "2022-10-04",
       "sterren": 5,
-      "nl": true,
-      "vb": true
-    },
-    {
-      "naam": "Joop Matser",
-      "tekst": "Verrassende ontdekking in the middle of nowhere,! Fijne sfeer, heerlijk eten en vlotte, vriendelijke bediening. Spontaan water op tafel was extra pluspunt. De 7,5 op de testpagina van BD had best een volle 8 mogen zijn.",
-      "datum": "2022-09-28",
-      "sterren": 4,
       "nl": true,
       "vb": true
     },
@@ -2508,14 +2476,6 @@
       "vb": false
     },
     {
-      "naam": "Frank Konings",
-      "tekst": "Het was een leuke rondleiding. Nog leuker zou zijn als we in de bottelarij ook mochten kijken, daar hebben we niets van gezien. Het eten was heerlijk en heel fijn dat het streekproducten zijn en van goede kwaliteit. Aanrader.",
-      "datum": "2021-11-14",
-      "sterren": 4,
-      "nl": true,
-      "vb": true
-    },
-    {
       "naam": "Chantal Pennings",
       "tekst": "Hier geweest voor een rondleiding. Wat een bijzonder verhaal achter deze onderneming, vertelt door de eigenaar zelf. Afgesloten onder het genot van een glaasje van het eigen product",
       "datum": "2021-11-14",
@@ -3112,14 +3072,6 @@
       "tekst": "Een top locatie, zeker voor Kerstuitjes. Alles klopt en is goed verzorgd, de mooie locatie zelf, het gastvrouw/ gastheerschap, de off road Jeep tours, heerlijk diners met verse streekgerechten, open haard binnen en buiten, echt een heerlijk sfeervolle plek waar wij zeker steeds weer terug komen!",
       "datum": "2025-12-24",
       "sterren": 5,
-      "nl": true,
-      "vb": true
-    },
-    {
-      "naam": "Enrique Figee",
-      "tekst": "Een schitterende locatie met een ziel en met bezielde mensen. Absolute aanrader om even weg van de bewoonde wereld te zijn (tenzij je houdt van volop luxe en overdaad)!",
-      "datum": "2025-09-19",
-      "sterren": 4,
       "nl": true,
       "vb": true
     },
