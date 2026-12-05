@@ -2687,9 +2687,10 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     // in het overzicht zelf open tot een witte detailpagina, naast de pop-up. Nu opent Lees meer alleen de pop-up.
     function LEES(d, cb) {
       d.addEventListener('click', function (e) {
-        var t = e.target, b = t && t.closest ? t.closest('button,a,[role=button]') : null; if (!b) return;
-        var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-me-more') && !/^lees meer/.test(tx)) return;
-        var k = b.closest('#cards>.card'); if (!k || k.classList.contains('bw-breed-hoofd')) return;
+        var t = e.target; if (!t || !t.closest) return; var b = t.closest('button,a,[role=button],input,select,textarea,label,form');
+        var k = t.closest('#cards>.card'); if (!k || k.classList.contains('bw-breed-hoofd')) return;
+        // 5 dec 2026 (Dennis: "na sluiten weer dat witte scherm"): ook een klik op de tegel zelf (foto, titel, tekst) opent alleen de pop-up
+        if (b) { if (/^(INPUT|SELECT|TEXTAREA|LABEL|FORM)$/.test(b.tagName)) return; var tx = (b.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase(); if (!b.classList.contains('bw-me-more') && !/^lees meer/.test(tx)) return; }
         var id = k.getAttribute('data-code') || k.getAttribute('data-id'); if (!id) return;
         e.preventDefault(); e.stopImmediatePropagation();
         var h = k.querySelector('h2'); cb(id, h ? h.textContent.trim() : '');
