@@ -2420,12 +2420,12 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   try {
     if (window.__bwTourLabels) return; window.__bwTourLabels = 1;
     var L = {
-      '42SA1mn': { t: 'Rondleiding Whiskystokerij 16:00', b: 'Dagelijks · 16:00' },
-      '79BAxWL': { t: 'Rondleiding Whiskystokerij 14:30', b: 'Za & zo · 14:30' },
-      'R9QCpTf': { t: 'Rondleiding Whiskystokerij 17:30', b: 'Vr · 17:30' },
-      '8qDW2f7': { b: 'Laatste zaterdag v.d. maand · 13:00' },
-      'VQqxkyQ': { b: '1e donderdag v.d. maand · 13:00' },
-      'PW7hBwF': { b: '1e maandag v.d. maand · 17:00' }
+      '42SA1mn': { t: 'Rondleiding Whiskystokerij 16.00', b: 'Dagelijks · 16.00 uur' },
+      '79BAxWL': { t: 'Rondleiding Whiskystokerij 14.30', b: 'Za & zo · 14.30 uur' },
+      'R9QCpTf': { t: 'Rondleiding Whiskystokerij 17.30', b: 'Vr · 17.30 uur' },
+      '8qDW2f7': { b: 'Laatste zaterdag v.d. maand · 13.00 uur' },
+      'VQqxkyQ': { b: '1e donderdag v.d. maand · 13.00 uur' },
+      'PW7hBwF': { b: '1e maandag v.d. maand · 17.00 uur' }
     };
     var CSS = '.card .media{position:relative}.bw-dagtijd{position:absolute;left:10px;top:10px;z-index:3;background:rgba(0,0,0,.8);color:#fff;font:600 13px/1.25 Outfit,Arial,sans-serif;padding:6px 10px;border-radius:6px;letter-spacing:.01em;pointer-events:none;max-width:calc(100% - 20px)}.card h2.bw-tl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:380px){.card h2.bw-tl{font-size:17px}}';
     function pas(d) {
@@ -2595,7 +2595,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       MA = '19617961,19310420,960185,18712057,20275497,18212800,20275419,18985953,19617909,19893479',
       OV = '19893954,18795159,18361936,19638837,18385479,18494490,961017', TYP = 'o:' + OLM + ';m:' + MA + ';h:' + HD + ';n:' + OV;
     var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt,DCvKFbD,5P5MjqZ,VJS1PKA,VJS1PKD';
-    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + BB], '/tours-tastings-workshops': ['tours', '&ids=42SA1mn,79BAxWL,R9QCpTf,Uc6FXYq,Fc7ZW1,VQqxkyQ,PW7hBwF,8qDW2f7'] };
+    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + BB], '/tours-tastings-workshops': ['tours', '&ids=42SA1mn,79BAxWL,R9QCpTf,8qDW2f7,VQqxkyQ,PW7hBwF,Uc6FXYq,Fc7ZW1'] };
     var c = P[pad]; if (!c) return;
     if ((document.documentElement.lang || 'nl').toLowerCase().slice(0, 2) !== 'nl') return;
     if (typeof window.__bwVbZet !== 'function') return;
@@ -2651,12 +2651,14 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     var TMAP = {};
     function TM(d, M) {
       var IC = { kal: '<rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path>', klok: '<circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path>', duur: '<path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"></path>' };
-      var css = d.createElement('style'); css.textContent = '.bw-tm-rij{display:flex;flex-wrap:wrap;gap:4px 14px;margin:2px 0 6px;font-size:14px;font-weight:600;color:#C7A225}.bw-tm-rij span{display:inline-flex;align-items:center;gap:5px}.bw-tm-rij svg{width:15px;height:15px;stroke:#C7A225;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#cards>.card[data-bw-tm] .bw-bb-min{display:none!important}#cards>.card[data-bw-tm] .availability-tag{display:none!important}'; (d.head || d.documentElement).appendChild(css);
+      var css = d.createElement('style'); css.textContent = '.bw-tm-rij{display:flex;flex-wrap:wrap;gap:4px 14px;margin:2px 0 6px;font-size:14px;font-weight:600;color:#C7A225}.bw-tm-rij span{display:inline-flex;align-items:center;gap:5px}.bw-tm-rij svg{width:15px;height:15px;stroke:#C7A225;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#cards>.card[data-bw-tm] .bw-bb-min{display:none!important}#cards>.card[data-bw-tm] .availability-tag{display:none!important}.card .media{position:relative}.bw-dagtijd{position:absolute;left:10px;top:10px;z-index:3;background:rgba(0,0,0,.82);color:#fff;font:600 13px/1.25 Outfit,Arial,sans-serif;padding:6px 10px;letter-spacing:.01em;pointer-events:none;max-width:calc(100% - 20px)}'; (d.head || d.documentElement).appendChild(css);
       var tik = 0;
       function zet() { [].forEach.call(d.querySelectorAll('#cards>.card,.card.bw-breed-hoofd'), function (c) { var code = c.getAttribute('data-code') || c.getAttribute('data-id') || '', m = M[code]; if (!m || c.getAttribute('data-bw-tm')) return;
         if (m.weg && !c.classList.contains('bw-breed-hoofd')) { c.style.setProperty('display', 'none', 'important'); c.setAttribute('data-bw-tm', '1'); return; }
         var bd = c.querySelector(':scope>.body') || c, h = bd.querySelector('h2'); if (!h) return; c.setAttribute('data-bw-tm', '1');
         h.textContent = String(h.textContent || '').replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+\d{1,2}[:.]\d{2}\s*$/, '').trim();
+        if (m.titel) h.textContent = m.titel; // 5 dec 2026 (Dennis): rondleidingen met tijd in de titel, zonder Bus, op 1 regel
+        try { var md = c.querySelector('.media'), bt = [m.dg ? m.dg.charAt(0).toUpperCase() + m.dg.slice(1) : '', m.tijd].filter(Boolean).join(' · '); if (md && bt && !md.querySelector('.bw-dagtijd')) { var bs = d.createElement('span'); bs.className = 'bw-dagtijd'; bs.textContent = bt; md.insertBefore(bs, md.firstChild); } } catch (x) {}
         var r = d.createElement('div'); r.className = 'bw-tm-rij';
         [['kal', m.dg], ['klok', m.tijd], ['duur', m.duur]].forEach(function (x) { if (!x[1]) return; var s = d.createElement('span'); s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + IC[x[0]] + '</svg>'; var e = d.createElement('em'); e.style.fontStyle = 'normal'; e.textContent = x[1]; s.appendChild(e); r.appendChild(s); });
         h.after(r); }); }
@@ -2673,7 +2675,9 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         var t = String(e.start_time || ''), tijd = /^\d{1,2}:\d{2}$/.test(t) ? t.replace(':', '.') + ' uur' : '';
         var m = Number(e.duration_min || s.duration || 0), duur = !m ? '' : m < 120 ? m + ' min' : String(Math.round(m / 30) / 2).replace('.', ',') + ' uur';
         var weg = !!(s.local_end_date && s.local_end_date < new Date(Date.now() + 36e5).toISOString().slice(0, 10)); // datum voorbij: tegel niet tonen
-        TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg }; });
+        TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg };
+        var OV = { '42SA1mn': { titel: 'Rondleiding Whiskystokerij 16.00' }, '79BAxWL': { titel: 'Rondleiding Whiskystokerij 14.30' }, 'R9QCpTf': { titel: 'Rondleiding Whiskystokerij 17.30' }, '8qDW2f7': { dg: 'laatste zaterdag v.d. maand' }, 'VQqxkyQ': { dg: '1e donderdag v.d. maand' }, 'PW7hBwF': { dg: '1e maandag v.d. maand' } }[code];
+        if (OV) Object.keys(OV).forEach(function (k) { TMAP[code][k] = OV[k]; }); });
       if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ');' + LEESJS;
     }
     // 5 dec 2026 (Dennis: "als ik de pop-up sluit krijg ik een rare pagina"): Lees meer bij rondleidingen en B&B klapte de tegel
