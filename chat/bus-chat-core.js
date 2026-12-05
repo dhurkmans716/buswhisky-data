@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120506);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120507);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2609,8 +2609,11 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var laad = document.createElement('div'); laad.className = 'bw-prog-laad'; laad.innerHTML = '<i></i><span>Je arrangement wordt geladen</span>';
       body.appendChild(pfr); body.appendChild(laad);
       var weg = function () { laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
-      var f = pfr; f.addEventListener('load', function () { kleur(f); setTimeout(weg, 100); });
+      var f = pfr; f.addEventListener('load', function () { kleur(f); setTimeout(weg, 100);
+        try { if (kopT.textContent === 'Arrangement') { var dd = f.contentDocument, h = dd && (dd.querySelector('.bw-me-card h2') || dd.querySelector('.card h2') || dd.querySelector('h2')); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {} });
       setTimeout(function () { laad.classList.add('weg'); }, 12000);
+      var isME = (cat || c[0]) === B || (cat || c[0]) === V;
+      if (isME) {
       // echte widget onzichtbaar voorladen
       pre = document.createElement('iframe'); pre.title = kopT.textContent; pre.setAttribute('allow', 'payment');
       pre.style.cssText = 'position:absolute;inset:0;visibility:hidden;pointer-events:none';
@@ -2620,11 +2623,13 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         if (pre === p && wacht) wissel(wacht);
       });
       body.appendChild(pre); p.setAttribute('src', u);
+      }
       ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
-      window.__bwVbZet(f, u); // lokaal bouwen (valt zelf terug op de echte widget)
+      // M&E: lokaal bouwen (direct). B&B en tours: de echte widget (de lokale detailweergave mist daar foto en opmaak).
+      if (isME) window.__bwVbZet(f, u); else f.setAttribute('src', u);
       meet('bw_programma_open', { content_id: id, content_type: cat || c[0], apparaat: desktop() ? 'desktop' : 'mobiel', site: 'buswhisky' });
     }
     window.__bwVbProgMobiel = true; // ook op mobiel Offerte/Optie in de (schermvullende) pop-up
