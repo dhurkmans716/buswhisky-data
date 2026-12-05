@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120502);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120503);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2578,7 +2578,8 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var weg = function () { laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
       var f = pfr, kopT = ov.querySelector('.bw-prog-kop span');
       f.addEventListener('load', function () { kleur(f); setTimeout(weg, 150);
-        try { if (kopT.textContent === 'Arrangement') { var dd = f.contentDocument, h = dd.querySelector('#cards>.card h2') || dd.querySelector('#cards>.card h3'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {} });
+        var titel = function () { try { if (kopT.textContent !== 'Arrangement') return; var dd = f.contentDocument, h = dd.querySelector('.bw-me-card h2') || dd.querySelector('.card h2') || dd.querySelector('.card h3'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } catch (x) {} };
+        titel(); setTimeout(titel, 800); setTimeout(titel, 2500); });
       setTimeout(weg, 12000);
       ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
