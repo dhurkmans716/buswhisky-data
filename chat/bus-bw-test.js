@@ -121,7 +121,13 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       'html.bw-inline .bus-cal,html.bw-inline #busCal,html.bw-inline .bw-mec{background:#161616!important;color:#f3efe7!important;border-color:#2b2b2b!important}',
       'html.bw-inline .cal-day{color:#f3efe7}html.bw-inline .cal-day.selected{background:' + G + '!important;color:#000!important}',
       'html.bw-inline .bw-recent,html.bw-inline .bw-rev,html.bw-inline .bw-prog,html.bw-inline .bw-warn{background:#1a1a1a!important;color:#e9e3d8!important;border-color:#2b2b2b!important}',
-      'html.bw-inline .bw-powered{display:none!important}'
+      'html.bw-inline .bw-powered{display:none!important}',
+      'html.bw-inline body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline.bus-modal body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline:not(#bwx):not(#bwy):not(#bwz){background:transparent!important}',
+      'html.bw-inline #cards>.card p,html.bw-inline #cards>.card .desc{color:#cfc8bc!important}',
+      'html.bw-breed body:not(#bwx):not(#bwy):not(#bwz){background:#101010!important}',
+      'html.bw-inline .bw-breed-aside{background:#161616!important;border-color:#2b2b2b!important;color:#f3efe7!important}',
+      'html.bw-inline .bw-breed-aside *{border-color:#2b2b2b}html.bw-inline .bw-tev-balk{background:#2b2b2b!important}html.bw-inline .bw-tev-balk i{background:' + G + '!important}',
+      'html.bw-inline #cards>.card .bw-me-more,html.bw-inline #cards>.card .bw-me-more:hover,html.bw-inline #cards>.card .bw-rv-meer{color:' + G + '!important}'
     ].join('');
     window.__bwInlineCss = DK;
     function kleur(fr) {
@@ -158,7 +164,10 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       var laad = document.createElement('div'); laad.className = 'bw-prog-laad'; laad.innerHTML = '<i></i><span>Je arrangement wordt geladen</span>';
       body.appendChild(pfr); body.appendChild(laad);
       var weg = function () { laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
-      var f = pfr; f.addEventListener('load', function () { kleur(f); setTimeout(weg, 150); }); setTimeout(weg, 12000);
+      var f = pfr, kopT = ov.querySelector('.bw-prog-kop span');
+      f.addEventListener('load', function () { kleur(f); setTimeout(weg, 150);
+        try { if (kopT.textContent === 'Arrangement') { var h = f.contentDocument.querySelector('#cards>.card h2,#cards>.card h3,h2'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {} });
+      setTimeout(weg, 12000);
       ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
