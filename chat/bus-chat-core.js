@@ -2661,7 +2661,9 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         try { var md = c.querySelector('.media'), bt = [m.dg ? m.dg.charAt(0).toUpperCase() + m.dg.slice(1) : '', m.tijd].filter(Boolean).join(' · '); if (md && bt && !md.querySelector('.bw-dagtijd')) { var bs = d.createElement('span'); bs.className = 'bw-dagtijd'; bs.textContent = bt; md.insertBefore(bs, md.firstChild); } } catch (x) {}
         var r = d.createElement('div'); r.className = 'bw-tm-rij';
         [['kal', m.dg], ['klok', m.tijd], ['duur', m.duur]].forEach(function (x) { if (!x[1]) return; var s = d.createElement('span'); s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + IC[x[0]] + '</svg>'; var e = d.createElement('em'); e.style.fontStyle = 'normal'; e.textContent = x[1]; s.appendChild(e); r.appendChild(s); });
-        h.after(r); }); }
+        h.after(r); });
+        // 5 dec 2026 (Dennis): vaste volgorde, workshops direct onder de rondleidingen (het overzicht sorteert anders op prijs)
+        try { var O = M.__orde, bx = d.getElementById('cards'); if (O && bx) { var ks = [].slice.call(bx.children).filter(function (x) { return x.classList && x.classList.contains('card'); }); var pos = function (x) { var i = O.indexOf(x.getAttribute('data-code') || x.getAttribute('data-id') || ''); return i < 0 ? 999 : i; }; var srt = ks.slice().sort(function (a, b) { return pos(a) - pos(b); }); if (srt.some(function (x, i) { return x !== ks[i]; })) srt.forEach(function (x) { bx.appendChild(x); }); } } catch (x) {} }
       zet(); try { new MutationObserver(function () { clearTimeout(tik); tik = setTimeout(zet, 40); }).observe(d.documentElement, { childList: true, subtree: true }); } catch (e) {}
     }
     function meta(snap) {
@@ -2678,6 +2680,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
         TMAP[code] = { dg: dg, tijd: tijd, duur: duur, weg: weg };
         var OV = { '42SA1mn': { titel: 'Rondleiding Whiskystokerij 16.00' }, '79BAxWL': { titel: 'Rondleiding Whiskystokerij 14.30' }, 'R9QCpTf': { titel: 'Rondleiding Whiskystokerij 17.30' }, '8qDW2f7': { dg: 'laatste zaterdag v.d. maand' }, 'VQqxkyQ': { dg: '1e donderdag v.d. maand' }, 'PW7hBwF': { dg: '1e maandag v.d. maand' }, 'Fc7ZW1': { dg: 'laatste woensdag v.d. maand' } }[code];
         if (OV) Object.keys(OV).forEach(function (k) { TMAP[code][k] = OV[k]; }); });
+      TMAP.__orde = ['42SA1mn', '79BAxWL', 'R9QCpTf', '8qDW2f7', 'VQqxkyQ', 'PW7hBwF', 'Fc7ZW1', 'Uc6FXYq'];
       if (c[0] === 'tours') window.__bwInlineJs = '(' + ICO.toString() + ')(document);(' + TM.toString() + ')(document,' + JSON.stringify(TMAP).replace(/</g, '\\x3c') + ');' + LEESJS;
     }
     // 5 dec 2026 (Dennis: "als ik de pop-up sluit krijg ik een rare pagina"): Lees meer bij rondleidingen en B&B klapte de tegel
