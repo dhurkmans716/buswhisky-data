@@ -73,11 +73,12 @@ window.__bwVbZet=function(fr,url){setTimeout(function(){try{laad(fr,url)}catch(e
 window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)return;var l=document.querySelectorAll('iframe');
  for(var i=0;i<l.length;i++){var f=l[i];if(f.contentWindow!==e.source||!f.__bwLokaal)continue;var u=String(m.bwEcht);
   if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget\?/.test(u))return;
+  try{if(m.waarom==='reserveer'&&window.__bwVbProgMobiel&&window.__bwVbProg){var qr=new URL(u).searchParams,ar0=qr.get('arrangement');if(ar0){window.__bwVbProg(ar0,'',qr.get('category')||'','',u);return}}}catch(x){}
   try{if(m.waarom==='offerte'&&window.__bwVbProg&&(window.__bwVbProgMobiel||window.matchMedia('(min-width:1024px)').matches)){var q=new URL(u).searchParams,ar=q.get('arrangement');if(ar){window.__bwVbProg(ar,'Programma',q.get('category')||'',q.get('bwklik')||'');return}}}catch(x){}
   zetSrc(f,u);try{var r=f.getBoundingClientRect();if(r.top<0||r.top>window.innerHeight*0.6)window.scrollTo({top:Math.max(0,r.top+window.scrollY-110),behavior:'smooth'})}catch(x){}return}});
 })();
 // ===== BUSWHISKY_INLINE_AANBOD_20261205 (5 dec 2026, Dennis: "akkoord publiceren", geen verlies van SEO/GEO, zwart blijft zwart) =====
-// buswhisky.com/bedrijfsuitjes-events en /vergaderen (alleen NL): direct onder de header het arrangementenoverzicht zoals op
+// buswhisky.com/bedrijfsuitjes-events, /vergaderen, /bed-breakfast-brabant-whiskystokerij en /tours-tastings-workshops (alleen NL): direct onder de header het arrangementenoverzicht zoals op
 // visitbus.nl (inline=1, lokaal gebouwd zonder n8n-run, filters en sortering op prijs), maar in de zwarte huisstijl van
 // buswhisky.com met goud (#C7A225), zodat het duidelijk afwijkt van het witte visitbus.nl.
 // SEO/GEO: er verdwijnt NIETS uit de pagina. Alle teksten, koppen, FAQ, JSON-LD en links blijven staan. Het overzicht komt er
@@ -95,8 +96,8 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
     var OLM = '18522570,20327328,19972945', HD = '67674,19972803,18522570,20327328,19972945',
       MA = '19617961,19310420,960185,18712057,20275497,18212800,20275419,18985953,19617909,19893479',
       OV = '19893954,18795159,18361936,19638837,18385479,18494490,961017', TYP = 'o:' + OLM + ';m:' + MA + ';h:' + HD + ';n:' + OV;
-    var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt';
-    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + encodeURIComponent(BB)] };
+    var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt,DCvKFbD,5P5MjqZ,VJS1PKA,VJS1PKD';
+    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + BB], '/tours-tastings-workshops': ['tours', '&ids=42SA1mn,79BAxWL,R9QCpTf,Uc6FXYq,Fc7ZW1,VQqxkyQ,PW7hBwF,8qDW2f7'] };
     var c = P[pad]; if (!c) return;
     if ((document.documentElement.lang || 'nl').toLowerCase().slice(0, 2) !== 'nl') return;
     if (typeof window.__bwVbZet !== 'function') return;
@@ -125,6 +126,10 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       'html.bw-inline .cal-day{color:#f3efe7}html.bw-inline .cal-day.selected{background:' + G + '!important;color:#000!important}',
       'html.bw-inline .bw-recent,html.bw-inline .bw-rev,html.bw-inline .bw-prog,html.bw-inline .bw-warn{background:#1a1a1a!important;color:#e9e3d8!important;border-color:#2b2b2b!important}',
       'html.bw-inline .bw-powered{display:none!important}',
+      'html.bw-inline #cards>.card .body h2,html.bw-inline #cards>.card .body h3,html.bw-inline #cards>.card h2,html.bw-inline .bw-me-card h2{color:#fff!important}',
+      'html.bw-inline .bw-bb-fil button{background:transparent!important;color:#f3efe7!important;border-color:#5a5a5a!important}html.bw-inline .bw-bb-fil button.aan,html.bw-inline .bw-bb-fil button:hover{background:' + G + '!important;border-color:' + G + '!important;color:#000!important}',
+      'html.bw-inline .bw-reserveer,html.bw-inline button.bw-reserveer{background:' + G + '!important;border-color:' + G + '!important;color:#000!important}',
+      'html.bw-inline .arrangement-description,html.bw-inline .arrangement-description strong,html.bw-inline .arrangement-description p{color:#d8d2c6!important}html.bw-inline .discount-toggle,html.bw-inline .bw-nix18-note{color:#b9b2a6!important}',
       'html.bw-inline .tm,html.bw-inline .bw-prog .tm,html.bw-inline .bw-prog b{color:' + G + '!important}',
       'html.bw-inline body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline.bus-modal body:not(#bwx):not(#bwy):not(#bwz),html.bw-inline:not(#bwx):not(#bwy):not(#bwz){background:transparent!important}',
       'html.bw-inline #cards>.card p,html.bw-inline #cards>.card .desc{color:#cfc8bc!important}',
@@ -165,56 +170,81 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
     (document.head || document.documentElement).appendChild(st);
     function sluit() {
       if (!ov) return; ov.classList.remove('open'); document.documentElement.classList.remove('bw-prog-open');
-      var o = ov; ov = null; pfr = null; pre = null; curId = ''; wacht = ''; setTimeout(function () { try { o.remove(); } catch (x) {} }, 200);
+      var o = ov; ov = null; pfr = null; curId = ''; setTimeout(function () { try { o.remove(); } catch (x) {} }, 200);
       try { if (vorige && vorige.focus) vorige.focus(); } catch (x) {}
     }
-    // 5 dec 2026 (Dennis: "laden van de pop-up duurt lang"): de pop-up toont het arrangement meteen lokaal gebouwd (zelfde
-    // renderer als het overzicht, geen n8n-run, ~0,1 s). Tegelijk laadt de echte widget onzichtbaar op de achtergrond; kiest de
-    // gast Offerte of Optie, dan wisselt de pop-up naar die echte widget en opent het formulier direct.
-    var curId = '', pre = null, wacht = '', namen = {};
+    // 5 dec 2026 (Dennis: "laden van de pop-up duurt lang"): de pop-up bouwt het arrangement in de browser (zelfde renderer
+    // als de reserveerwidget, ~0,1 s, geen n8n-run) en schrijft het in een iframe op ons eigen domein. Daardoor werken offerte,
+    // optie en reserveren gewoon in die pop-up; n8n draait pas bij versturen of afrekenen. Lukt lokaal bouwen niet binnen 6 s,
+    // dan laadt de echte widget (n8n) zoals voorheen.
+    var curId = '', namen = {}, RAW = 'https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/widget-static/widget/r/';
     function knop(k) {
       try { var d = pfr.contentDocument; if (!d) return; var re = new RegExp('^\\s*(vraag\\s+)?' + k + '(\\s+aanvragen)?\\s*$', 'i');
         var l = [].slice.call(d.querySelectorAll('.bw-breed-aside button, .bw-me-actions button, button')).filter(function (x) { return re.test(x.textContent || '') && x.offsetParent !== null; });
         if (l[0]) l[0].click(); } catch (x) {}
     }
-    function wissel(k) {
-      if (!ov || !pre) return;
-      if (!pre.__klaar) { wacht = k; var body = ov.querySelector('.bw-prog-body'); if (!body.querySelector('.bw-prog-laad')) { var l = document.createElement('div'); l.className = 'bw-prog-laad'; l.innerHTML = '<i></i><span>Even geduld</span>'; body.appendChild(l); } return; }
-      wacht = ''; var oud = pfr; pre.style.cssText = ''; pfr = pre; pre = null; try { oud.remove(); } catch (x) {}
-      var lz = ov.querySelector('.bw-prog-laad'); if (lz) lz.remove();
-      if (k) setTimeout(function () { knop(k); }, 60);
+    function meJson(cat) {
+      var b = RAW; try { var mi = JSON.parse(localStorage.getItem('bw-r-index') || 'null'); if (mi && /^[0-9a-f]{40}$/.test(mi.commit)) b = 'https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@' + mi.commit + '/widget/r/'; } catch (x) {}
+      var get = function (u) { return fetch(u + 'me-' + cat + '-nl.json', { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { if (!j || !j.data || !j.data.products || !j.data.products.length || Date.now() - Number(j.ts) > 604800000) throw 0; return j.data; }); };
+      return get(b).catch(function () { return b !== RAW ? get(RAW) : Promise.reject(0); });
     }
-    function open(id, titel, cat, klik) {
+    function schrijf(f, u, klaarCb) {
+      var q = {}; try { new URL(u).searchParams.forEach(function (v, k) { q[k] = v; }); } catch (e) {}
+      var klaar = false, echt = function () { if (klaar) return; klaar = true; f.setAttribute('src', u); };
+      if (typeof window.__bwRenderLokaal !== 'function') return echt();
+      var to = setTimeout(echt, 6000);
+      window.__bwRenderLokaal(q).then(function (h) {
+        if (klaar) return; if (!h || h.length < 1000) { clearTimeout(to); return echt(); }
+        klaar = true; clearTimeout(to);
+        var w = f.contentWindow, d = w && w.document; if (!d) { klaar = false; return echt(); }
+        d.open();
+        try { w.history.replaceState(null, '', u.replace(ORI, '')); } catch (e) {}
+        try {
+          var of = w.fetch;
+          w.fetch = function (x, o) {
+            try {
+              var s = String((x && x.url) || x), mth = String((o && o.method) || (x && x.method) || 'GET').toUpperCase(), uu = new URL(s, w.location.href);
+              if (mth === 'GET' && uu.origin === location.origin && /\/reserveren\/widget\/?$/.test(uu.pathname) && !uu.searchParams.has('diag')) {
+                var qq = {}; uu.searchParams.forEach(function (v, k) { qq[k] = v; }); var self = this, args = arguments;
+                return window.__bwRenderLokaal(qq).then(function (hh) { return hh ? new w.Response(hh, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8' } }) : of.apply(self, args); });
+              }
+              var mm = s.match(/\/webhook\/bus-me-widget\/products\?(.*)$/);
+              if (mm && mth === 'GET') { var qp = new URLSearchParams(mm[1]), cat = qp.get('category') || '';
+                if (/^(bedrijfsuitjes|vergaderingen)$/.test(cat) && (qp.get('lang') || 'nl') === 'nl') { var self2 = this, args2 = arguments;
+                  return meJson(cat).then(function (dt) { return new w.Response(JSON.stringify(dt), { status: 200, headers: { 'Content-Type': 'application/json' } }); }, function () { return of.apply(self2, args2); }); } }
+            } catch (e) {}
+            return of.apply(this, arguments);
+          };
+        } catch (e) {}
+        d.write(h + '<style id="bw-donker">' + DK + '</style>');
+        d.close();
+        try { ICO(d); } catch (e) {}
+        if (klaarCb) setTimeout(klaarCb, 30);
+      }, function () { clearTimeout(to); echt(); });
+    }
+    function open(id, titel, cat, klik, url) {
       id = String(id);
-      if (ov && curId === id && klik) { wissel(klik); return; } // Offerte/Optie in de al open pop-up
-      if (ov) sluit(); vorige = document.activeElement; curId = id; wacht = klik || '';
+      if (ov && curId === id && klik && !url) { knop(klik); return; } // Offerte/Optie in de al open pop-up
+      if (ov) sluit(); vorige = document.activeElement; curId = id;
       ov = document.createElement('div'); ov.id = 'bw-prog'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
       ov.innerHTML = '<div class="bw-prog-doos"><div class="bw-prog-kop"><span></span><button type="button" class="bw-prog-dicht" aria-label="Sluiten">&times;</button></div><div class="bw-prog-body"></div></div>';
       var kopT = ov.querySelector('.bw-prog-kop span');
       kopT.textContent = (titel && titel !== 'Programma') ? titel : (namen[id] || 'Arrangement');
       var body = ov.querySelector('.bw-prog-body');
-      var u = ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + encodeURIComponent(id) + '&ids=' + encodeURIComponent(id) + '&detail=1' + (desktop() ? '&breed=1' : '');
+      var u = url ? String(url) : ORI + '/reserveren/widget?category=' + (cat || c[0]) + '&lang=nl&launcher=0&modal=1&inline=1&arrangement=' + encodeURIComponent(id) + '&ids=' + encodeURIComponent(id) + '&detail=1' + (desktop() ? '&breed=1' : '') + (klik ? '&bwklik=' + klik : '');
       pfr = document.createElement('iframe'); pfr.title = kopT.textContent; pfr.setAttribute('allow', 'payment');
       var laad = document.createElement('div'); laad.className = 'bw-prog-laad'; laad.innerHTML = '<i></i><span>Je arrangement wordt geladen</span>';
       body.appendChild(pfr); body.appendChild(laad);
-      var weg = function () { if (wacht && !(pre && pre.__klaar)) return; laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
-      var f = pfr; f.addEventListener('load', function () { kleur(f); setTimeout(weg, 100); });
-      setTimeout(function () { laad.classList.add('weg'); }, 12000);
-      // echte widget onzichtbaar voorladen
-      pre = document.createElement('iframe'); pre.title = kopT.textContent; pre.setAttribute('allow', 'payment');
-      pre.style.cssText = 'position:absolute;inset:0;visibility:hidden;pointer-events:none';
-      var p = pre; p.addEventListener('load', function () {
-        kleur(p); p.__klaar = true;
-        try { if (kopT.textContent === 'Arrangement') { var dd = p.contentDocument, h = dd.querySelector('.bw-me-card h2') || dd.querySelector('.card h2'); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } } catch (x) {}
-        if (pre === p && wacht) wissel(wacht);
-      });
-      body.appendChild(pre); p.setAttribute('src', u);
+      var weg = function () { laad.classList.add('weg'); setTimeout(function () { try { laad.remove(); } catch (x) {} }, 300); };
+      var f = pfr, kop = function () { try { if (kopT.textContent !== 'Arrangement') return; var dd = f.contentDocument, h = dd && (dd.querySelector('.bw-me-card h2') || dd.querySelector('.card h2') || dd.querySelector('h2')); if (h && h.textContent.trim()) kopT.textContent = h.textContent.trim(); } catch (x) {} };
+      // echte pagina (terugval of navigatie in de pop-up, bijv. na versturen): huisstijl en titel opnieuw
+      f.addEventListener('load', function () { try { if (f.contentDocument && f.contentDocument.location.href === 'about:blank') return; } catch (x) {} kleur(f); kop(); setTimeout(weg, 100); });
+      setTimeout(weg, 12000);
       ov.addEventListener('click', function (e) { if (e.target === ov) sluit(); });
       ov.querySelector('.bw-prog-dicht').addEventListener('click', sluit);
       document.body.appendChild(ov); document.documentElement.classList.add('bw-prog-open');
       requestAnimationFrame(function () { if (ov) ov.classList.add('open'); });
-      if (klik) { body.appendChild(laad); } // formulier gevraagd: laadscherm tot de echte widget er is
-      window.__bwVbZet(f, u); // lokaal bouwen (valt zelf terug op de echte widget)
+      schrijf(f, u, function () { kop(); weg(); setTimeout(kop, 600); });
       meet('bw_programma_open', { content_id: id, content_type: cat || c[0], apparaat: desktop() ? 'desktop' : 'mobiel', site: 'buswhisky' });
     }
     window.__bwVbProgMobiel = true; // ook op mobiel Offerte/Optie in de (schermvullende) pop-up
@@ -286,7 +316,7 @@ window.addEventListener('message',function(e){var m=e.data||{};if(!m.bwEcht)retu
       var get = function (u) { return fetch(u + 'me-' + c[0] + '-nl.json', { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); };
       get(b).catch(function () { return b !== RAW ? get(RAW) : null; }).then(function (j) { if (j && j.data && j.data.products && Date.now() - Number(j.ts) < 604800000) sync(j.data.products); }).catch(function () {});
     }
-    function start() { if (c[0] !== 'bb') haalLijst(); if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
+    function start() { if (c[0] === B || c[0] === V) haalLijst(); if (bouw()) return; var n = 0, iv = setInterval(function () { if (bouw() || ++n > 40) clearInterval(iv); }, 250); }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true }); else start();
   } catch (e) { try { console.warn('[BUS] buswhisky inline aanbod', e); } catch (x) {} }
 })();
