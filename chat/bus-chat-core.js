@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120505);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026120506);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2503,8 +2503,8 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     var OLM = '18522570,20327328,19972945', HD = '67674,19972803,18522570,20327328,19972945',
       MA = '19617961,19310420,960185,18712057,20275497,18212800,20275419,18985953,19617909,19893479',
       OV = '19893954,18795159,18361936,19638837,18385479,18494490,961017', TYP = 'o:' + OLM + ';m:' + MA + ';h:' + HD + ';n:' + OV;
-    var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt';
-    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + encodeURIComponent(BB)], '/tours-tastings-workshops': ['tours', ''] };
+    var BB = '8k2E2xk,BUS-WINTERWEEKEND-ZA-2026,RJxp2qM,BUS-WINTERWEEKEND-ZO-2026,8xaX6xY,5qXESKN,9v16vHU,Ltnx4j2,G4353Cd,RYD4wmp,CfXFwbt,DCvKFbD,5P5MjqZ,VJS1PKA,VJS1PKD';
+    var P = { '/bedrijfsuitjes-events': [B, '&filter=1&sort=prijs&typen=' + encodeURIComponent(TYP)], '/vergaderen': [V, ''], '/bed-breakfast-brabant-whiskystokerij': ['bb', '&ids=' + BB], '/tours-tastings-workshops': ['tours', '&ids=42SA1mn,79BAxWL,R9QCpTf,Uc6FXYq,Fc7ZW1,VQqxkyQ,PW7hBwF,8qDW2f7'] };
     var c = P[pad]; if (!c) return;
     if ((document.documentElement.lang || 'nl').toLowerCase().slice(0, 2) !== 'nl') return;
     if (typeof window.__bwVbZet !== 'function') return;
