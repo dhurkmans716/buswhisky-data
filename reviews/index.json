@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-05T05:01:28.016Z",
+  "gegenereerd": "2026-12-05T09:15:25.963Z",
   "schaal": 10,
   "arrangementen": [
     {
@@ -9,6 +9,54 @@
       "aantalBeoordelingen": 277,
       "aantalGastenboek": 20,
       "reviewsUrl": "reviews/67674.json"
+    },
+    {
+      "id": "960185",
+      "naam": "Whisky & Weilandgames",
+      "score": 9,
+      "aantalBeoordelingen": 221,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/960185.json"
+    },
+    {
+      "id": "17793235",
+      "naam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
+      "score": 8,
+      "aantalBeoordelingen": 140,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/17793235.json"
+    },
+    {
+      "id": "17793261",
+      "naam": "32-uurs arrangement (1 pers. kamer) alles inclusief",
+      "score": 8,
+      "aantalBeoordelingen": 632,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/17793261.json"
+    },
+    {
+      "id": "17793283",
+      "naam": "12-uurs vergaderarrangement alles inclusief",
+      "score": 9,
+      "aantalBeoordelingen": 114,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/17793283.json"
+    },
+    {
+      "id": "17796664",
+      "naam": "48-uurs arrangement (1 pers. kamer) alles inclusief",
+      "score": 9,
+      "aantalBeoordelingen": 15,
+      "aantalGastenboek": 2,
+      "reviewsUrl": "reviews/17796664.json"
+    },
+    {
+      "id": "17796744",
+      "naam": "56-uurs arrangement (1 pers. kamer) alles inclusief",
+      "score": 8,
+      "aantalBeoordelingen": 73,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/17796744.json"
     },
     {
       "id": "17982849",
@@ -33,6 +81,14 @@
       "aantalBeoordelingen": 18,
       "aantalGastenboek": 9,
       "reviewsUrl": "reviews/18252230.json"
+    },
+    {
+      "id": "18252288",
+      "naam": "Doe-het-zelf Weekendbruiloft LIGHT laagseizoen (vr t/m zo)",
+      "score": 9,
+      "aantalBeoordelingen": 19,
+      "aantalGastenboek": 9,
+      "reviewsUrl": "reviews/18252288.json"
     },
     {
       "id": "18361936",
@@ -91,6 +147,14 @@
       "reviewsUrl": "reviews/19310420.json"
     },
     {
+      "id": "19617909",
+      "naam": "4x4 Ecotrail, Laser kleiduifschieten & Whisky | middag",
+      "score": 9,
+      "aantalBeoordelingen": 79,
+      "aantalGastenboek": 20,
+      "reviewsUrl": "reviews/19617909.json"
+    },
+    {
       "id": "19617961",
       "naam": "Laser Kleiduifschieten | middag",
       "score": 8,
@@ -107,6 +171,14 @@
       "reviewsUrl": "reviews/19638837.json"
     },
     {
+      "id": "19893479",
+      "naam": "4x4 Ecotrail, Laser kleiduifschieten & Pubquiz | avond",
+      "score": 7,
+      "aantalBeoordelingen": 7,
+      "aantalGastenboek": 3,
+      "reviewsUrl": "reviews/19893479.json"
+    },
+    {
       "id": "19893954",
       "naam": "Winterse dropping, Pubquiz & overnachting",
       "score": 7,
@@ -115,12 +187,28 @@
       "reviewsUrl": "reviews/19893954.json"
     },
     {
+      "id": "19972945",
+      "naam": "4x4 ecotrail, kleiduifschieten & whiskygames",
+      "score": 9,
+      "aantalBeoordelingen": 3,
+      "aantalGastenboek": 1,
+      "reviewsUrl": "reviews/19972945.json"
+    },
+    {
       "id": "20275419",
       "naam": "4x4 Ecotrail, Whiskytour & Pubquiz | middag",
       "score": 10,
       "aantalBeoordelingen": 1,
       "aantalGastenboek": 0,
       "reviewsUrl": "reviews/20275419.json"
+    },
+    {
+      "id": "20275497",
+      "naam": "4x4 Ecotrail | middag",
+      "score": 9,
+      "aantalBeoordelingen": 30,
+      "aantalGastenboek": 15,
+      "reviewsUrl": "reviews/20275497.json"
     },
     {
       "id": "20327328",
