@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<beschikbaarheid gegenereerd="2026-12-06T11:39:18.104Z">
+<beschikbaarheid gegenereerd="2026-12-06T17:39:18.629Z">
   <activiteit id="67674" naam="Ontdekkingstocht door Brabant" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="159.5" duurMinuten="720" startUur="9" meerdaags="false">
     <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="false" status="niet-beschikbaar"/>
@@ -1630,7 +1630,7 @@
     <datum waarde="2027-06-02" beschikbaar="false" status="niet-beschikbaar"/>
   </activiteit>
   <activiteit id="18212800" naam="4x4 Ecotrail, Whiskytour &amp; Pubquiz | avond" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="149.5" duurMinuten="360" startUur="17" meerdaags="false">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="true" status="beschikbaar"/>
@@ -2897,7 +2897,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="18712057" naam="4x4 Ecotrail | avond" type="Bedrijfs uitje" minAantal="4" maxAantal="250" prijs="129.5" duurMinuten="300" startUur="17" meerdaags="false">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="true" status="beschikbaar"/>
@@ -3078,7 +3078,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="18795159" naam="4x4 Ecotrail &amp; overnachting" type="Bedrijfs uitje" minAantal="10" maxAantal="100" prijs="269.5" duurMinuten="1080" startUur="16" meerdaags="true">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="false" status="niet-beschikbaar"/>
@@ -3983,7 +3983,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="19638837" naam="4x4 Ecotrail, laserkleiduifschieten, tour whiskystokerij, pubquiz &amp; overnachting" type="Bedrijfs uitje" minAantal="10" maxAantal="100" prijs="309.5" duurMinuten="1200" startUur="14" meerdaags="true">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="false" status="niet-beschikbaar"/>
@@ -4526,7 +4526,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="19893954" naam="Winterse dropping, Pubquiz &amp; overnachting" type="Bedrijfs uitje" minAantal="20" maxAantal="500" prijs="259.5" duurMinuten="1180" startUur="16" meerdaags="true">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="false" status="niet-beschikbaar"/>
@@ -5069,7 +5069,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="20275419" naam="4x4 Ecotrail, Whiskytour &amp; Pubquiz | middag" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="149.5" duurMinuten="360" startUur="14" meerdaags="false">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="true" status="beschikbaar"/>
@@ -5250,7 +5250,7 @@
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="20275497" naam="4x4 Ecotrail | middag" type="Bedrijfs uitje" minAantal="4" maxAantal="250" prijs="129.5" duurMinuten="360" startUur="14" meerdaags="false">
-    <datum waarde="2026-12-06" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-08" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-09" beschikbaar="true" status="beschikbaar"/>
