@@ -1,1 +1,1 @@
-{"capacity":200,"entries":{"co:CO-1795993225894-EJLGWE":{"qty":2,"status":"HOLD","expires_at":"2026-11-29T23:20:32.026Z","owner":"CO-1795993225894-EJLGWE","at":"2026-11-29T23:00:32.026Z"}}}
+{"capacity":24,"entries":{"npl-fc0a9a61aa27223c":{"qty":2,"status":"CONFIRMED","owner":"nappkin-handmatig","source":"BASELINE","at":"2026-12-06T06:01:26.550Z"}}}
