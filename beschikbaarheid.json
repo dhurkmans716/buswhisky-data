@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-07T06:39:15.157Z",
+  "gegenereerd": "2026-12-07T11:39:18.470Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -2744,8 +2744,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
@@ -3664,8 +3664,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
@@ -4584,13 +4584,13 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-09",
@@ -6411,8 +6411,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
@@ -13719,8 +13719,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
@@ -24638,8 +24638,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
@@ -27365,8 +27365,8 @@
       "datums": [
         {
           "datum": "2026-12-07",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-08",
