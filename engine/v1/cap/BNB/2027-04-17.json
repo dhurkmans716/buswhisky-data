@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"co:CO-1796232963836-QJ61BQ":{"qty":1,"status":"CONFIRMED","owner":"CO-1796232963836-QJ61BQ","at":"2026-12-02T17:36:09.243Z"}}}
+{"capacity":28,"entries":{"co:CO-1796232963836-QJ61BQ":{"qty":1,"status":"CONFIRMED","owner":"CO-1796232963836-QJ61BQ","at":"2026-12-02T17:36:09.243Z"},"co:STAFF-AF51A219821942":{"qty":1,"status":"HOLD","expires_at":"2026-12-08T07:42:01.134Z","owner":"STAFF-AF51A219821942","at":"2026-12-08T07:22:01.134Z"}}}
