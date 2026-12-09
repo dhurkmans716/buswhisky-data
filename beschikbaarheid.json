@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-08T17:39:17.760Z",
+  "gegenereerd": "2026-12-09T06:39:16.867Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -14,11 +14,6 @@
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -906,6 +901,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -924,11 +924,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -1815,6 +1810,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -1833,11 +1833,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -2725,6 +2720,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -2743,11 +2743,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -3646,6 +3641,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -3664,11 +3664,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -4567,6 +4562,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -4585,11 +4585,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -5478,6 +5473,11 @@
           "datum": "2027-06-04",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -5493,11 +5493,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -6395,6 +6390,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -6413,11 +6413,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beperkt",
@@ -7325,6 +7320,11 @@
           "beschikbaar": true,
           "status": "beperkt",
           "plekkenVrij": 0.5
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -7340,11 +7340,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -8232,6 +8227,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -8250,11 +8250,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -9141,6 +9136,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -9159,11 +9159,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -10052,6 +10047,11 @@
           "datum": "2027-06-04",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -10067,11 +10067,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -10962,6 +10957,11 @@
           "datum": "2027-06-04",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -10977,11 +10977,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -11871,6 +11866,11 @@
           "datum": "2027-06-04",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -11886,11 +11886,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -12787,6 +12782,11 @@
           "beschikbaar": true,
           "status": "beperkt",
           "plekkenVrij": 0.5
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -12802,11 +12802,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -13709,6 +13704,11 @@
           "beschikbaar": true,
           "status": "beperkt",
           "plekkenVrij": 0.5
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -13724,11 +13724,6 @@
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": true,
@@ -14616,6 +14611,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -14634,11 +14634,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -15527,6 +15522,11 @@
           "datum": "2027-06-04",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -15542,11 +15542,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -16442,6 +16437,11 @@
           "beschikbaar": true,
           "status": "beperkt",
           "plekkenVrij": 0.5
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -16457,11 +16457,6 @@
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -17349,6 +17344,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -17367,11 +17367,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
@@ -18258,6 +18253,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -18276,11 +18276,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -19167,6 +19162,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -19185,11 +19185,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -20078,6 +20073,11 @@
           "datum": "2027-06-04",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -20093,11 +20093,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -20993,6 +20988,11 @@
           "beschikbaar": true,
           "status": "beperkt",
           "plekkenVrij": 0.5
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -21008,11 +21008,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -21900,6 +21895,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
         }
@@ -21918,11 +21918,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -22811,6 +22806,11 @@
           "datum": "2027-06-04",
           "beschikbaar": true,
           "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": true,
+          "status": "beschikbaar"
         }
       ]
     },
@@ -22826,11 +22826,6 @@
       "meerdaags": true,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -23721,6 +23716,11 @@
           "datum": "2027-06-04",
           "beschikbaar": false,
           "status": "niet-beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         }
       ]
     },
@@ -23736,11 +23736,6 @@
       "meerdaags": false,
       "bron": "vers",
       "datums": [
-        {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
         {
           "datum": "2026-12-09",
           "beschikbaar": false,
@@ -24628,6 +24623,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -24646,11 +24646,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -25537,6 +25532,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -25555,11 +25555,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -26446,6 +26441,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -26464,11 +26464,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -27355,6 +27350,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
@@ -27373,11 +27373,6 @@
       "bron": "vers",
       "datums": [
         {
-          "datum": "2026-12-08",
-          "beschikbaar": false,
-          "status": "niet-beschikbaar"
-        },
-        {
           "datum": "2026-12-09",
           "beschikbaar": true,
           "status": "beschikbaar"
@@ -28264,6 +28259,11 @@
         },
         {
           "datum": "2027-06-04",
+          "beschikbaar": true,
+          "status": "beschikbaar"
+        },
+        {
+          "datum": "2027-06-05",
           "beschikbaar": true,
           "status": "beschikbaar"
         }
