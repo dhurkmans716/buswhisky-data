@@ -1,5 +1,38 @@
 {
   "versie": 1,
-  "aantal": 0,
-  "arrangementen": {}
+  "aantal": 1,
+  "arrangementen": {
+    "44578": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-07",
+        "sterren": 4,
+        "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "69109": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-07",
+        "sterren": 4,
+        "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "RJxp2qM": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-07",
+        "sterren": 4,
+        "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "NHdjvdp": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-07",
+        "sterren": 4,
+        "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ]
+  }
 }
