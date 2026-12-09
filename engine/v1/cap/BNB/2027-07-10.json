@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"kmtk-2027-07-10":{"qty":21,"status":"CONFIRMED","owner":"kamers-aanvulling","source":"BASELINE","at":"2026-12-07T06:03:10.244Z"}}}
+{"capacity":28,"entries":{"kmtk-2027-07-10":{"qty":21,"status":"CONFIRMED","owner":"kamers-aanvulling","source":"BASELINE","at":"2026-12-07T06:03:10.244Z"},"rest:d06eba4ec7eacd18":{"qty":1,"status":"CONFIRMED","owner":"rest:d06eba4ec7eacd18","source":"BASELINE","at":"2026-12-09T10:46:38.851Z"}}}
