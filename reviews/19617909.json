@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-08T05:01:24.680Z",
+  "gegenereerd": "2026-12-10T05:00:54.718Z",
   "arrangement": {
     "id": "19617909",
     "naam": "4x4 Ecotrail, Laser kleiduifschieten & Whisky | middag"
@@ -18,6 +18,14 @@
     "Aantal metingen": 75
   },
   "gastenboek": [
+    {
+      "datum": "9 december",
+      "naam": "Huis van Bakkers",
+      "aantalPersonen": 15,
+      "cijfer": 8,
+      "tekst": "Bus Cream is een aanrader!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Huis-van-Bakkers-20433165"
+    },
     {
       "datum": "7 november",
       "naam": "Sanders Machinefabriek BV",
@@ -169,14 +177,6 @@
       "cijfer": 8,
       "tekst": "Gezellige dag gehad. Hoogtepunt was de 4x4 eco-tour zeker een aanrader!! Zeer gepassioneerde rondleiding in de whiskey stokerij gehad. Mooi en inspirerend verhaal!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Beaphar-20035374"
-    },
-    {
-      "datum": "23 september",
-      "naam": "Moree",
-      "aantalPersonen": 43,
-      "cijfer": 10,
-      "tekst": "prachtige locatie in een prachtige omgeving. het totale concept klopt ! duurzaamheid staat erg hoog in het vaandel! erg vriendelijk en behulpzaam personeel. Bus Wisky uitleg is top gedaan door een erg gepassioneerd en betrokken kenner. Buitenactiviteiten werden op een leuke manier gedaan. We komen graag nog eens terug!",
-      "referentieUrl": "https://www.heischehoeve.com/referenties-Moree-19982565"
     }
   ],
   "bron": "https://www.heischehoeve.com/bedrijfsuitje-4x4_ecotrail,_laser_kleiduifschieten___whisky_%7C_middag"
