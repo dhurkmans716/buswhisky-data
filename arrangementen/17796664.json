@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-10T06:39:19.906Z",
+  "gegenereerd": "2026-12-10T11:39:20.557Z",
   "bron": "vers",
   "arrangement": {
     "id": "17796664",
@@ -35,8 +35,8 @@
     },
     {
       "datum": "2026-12-14",
-      "beschikbaar": false,
-      "status": "niet-beschikbaar"
+      "beschikbaar": true,
+      "status": "beschikbaar"
     },
     {
       "datum": "2026-12-15",
@@ -498,14 +498,13 @@
     },
     {
       "datum": "2027-03-15",
-      "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 20
+      "beschikbaar": false,
+      "status": "niet-beschikbaar"
     },
     {
       "datum": "2027-03-16",
-      "beschikbaar": true,
-      "status": "beschikbaar"
+      "beschikbaar": false,
+      "status": "niet-beschikbaar"
     },
     {
       "datum": "2027-03-17",
