@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026120511);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026121001);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -1441,6 +1441,15 @@ window.__busChatGeladen = true;
     var m = u.pathname.match(/^[/](?:[a-z]{2}[/])?[a-z0-9][a-z0-9-]*[/]([0-9]{1,6})[/]?$/i); if (!m) return '';
     return shopIds().indexOf(m[1]) >= 0 ? m[1] : '';
   }
+  // 10 dec 2026 (Bram, akkoord Dennis): staat het product al koopbaar op de pagina zelf (blok met aantalveld, zoals op
+  // /slijterij en de vertalingen), dan gaan Meer info, titel en foto gewoon naar de productpagina. Geen dubbele webshop.
+  function koopbaarOpPagina(a) {
+    var p = a.parentElement;
+    for (var i = 0; i < 6 && p && p !== document.body; i++, p = p.parentElement) {
+      if (p.querySelector('input[type="number"]')) return true;
+    }
+    return false;
+  }
   function geefProduct() {
     if (!wilProduct || !SF || !sfKlaar) return;
     var id = wilProduct, fn = null;
@@ -1468,6 +1477,7 @@ window.__busChatGeladen = true;
       var a = e.target && e.target.closest && e.target.closest('a[href]'); if (!a || a.closest('#booking-widget')) return;
       if (document.querySelector('[data-bus-shop="uit"],meta[name="bus-shop"][content="uit"]')) return;
       var id = productVan(a); if (!id) return;
+      if (koopbaarOpPagina(a)) return;
       if (!openProduct(id)) return;
       e.preventDefault(); e.stopPropagation(); if (e.stopImmediatePropagation) e.stopImmediatePropagation();
     }, true);
