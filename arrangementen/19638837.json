@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-11T06:39:17.666Z",
+  "gegenereerd": "2026-12-11T11:39:17.710Z",
   "bron": "vers",
   "arrangement": {
     "id": "19638837",
@@ -896,8 +896,7 @@
     {
       "datum": "2027-06-04",
       "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 0.5
+      "status": "beschikbaar"
     },
     {
       "datum": "2027-06-05",
