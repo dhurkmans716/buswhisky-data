@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-11T06:39:17.666Z",
+  "gegenereerd": "2026-12-11T11:39:17.710Z",
   "bron": "vers",
   "arrangement": {
     "id": "17796744",
@@ -465,8 +465,7 @@
     {
       "datum": "2027-03-09",
       "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 16
+      "status": "beschikbaar"
     },
     {
       "datum": "2027-03-10",
@@ -602,7 +601,8 @@
     {
       "datum": "2027-04-05",
       "beschikbaar": true,
-      "status": "beschikbaar"
+      "status": "beperkt",
+      "plekkenVrij": 16
     },
     {
       "datum": "2027-04-06",
@@ -612,13 +612,13 @@
     {
       "datum": "2027-04-07",
       "beschikbaar": true,
-      "status": "beschikbaar"
+      "status": "beperkt",
+      "plekkenVrij": 8
     },
     {
       "datum": "2027-04-08",
-      "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 13
+      "beschikbaar": false,
+      "status": "volgeboekt"
     },
     {
       "datum": "2027-04-09",
@@ -905,8 +905,7 @@
     {
       "datum": "2027-06-04",
       "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 0.5
+      "status": "beschikbaar"
     },
     {
       "datum": "2027-06-05",
