@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<beschikbaarheid gegenereerd="2026-12-11T06:39:17.666Z">
+<beschikbaarheid gegenereerd="2026-12-11T11:39:17.710Z">
   <activiteit id="67674" naam="Ontdekkingstocht door Brabant" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="159.5" duurMinuten="720" startUur="9" meerdaags="false">
     <datum waarde="2026-12-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-12" beschikbaar="false" status="niet-beschikbaar"/>
@@ -538,7 +538,7 @@
     <datum waarde="2027-06-01" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="false" status="niet-beschikbaar"/>
@@ -632,7 +632,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="true" status="beschikbaar"/>
@@ -659,11 +659,11 @@
     <datum waarde="2027-04-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-04" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
     <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
-    <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-07" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-12" beschikbaar="true" status="beschikbaar"/>
@@ -719,7 +719,7 @@
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
@@ -813,7 +813,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="true" status="beschikbaar"/>
@@ -840,11 +840,11 @@
     <datum waarde="2027-04-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-04" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
     <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
-    <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-07" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-12" beschikbaar="true" status="beschikbaar"/>
@@ -900,7 +900,7 @@
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
@@ -1024,8 +1024,8 @@
     <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-12" beschikbaar="true" status="beschikbaar"/>
@@ -1175,7 +1175,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-07" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="false" status="niet-beschikbaar"/>
@@ -1202,10 +1202,10 @@
     <datum waarde="2027-04-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-04" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-04-06" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-07" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-11" beschikbaar="false" status="niet-beschikbaar"/>
@@ -1261,7 +1261,7 @@
     <datum waarde="2027-05-31" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-03" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-04" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="false" status="niet-beschikbaar"/>
@@ -1356,7 +1356,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-03-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="true" status="beschikbaar"/>
@@ -1383,10 +1383,10 @@
     <datum waarde="2027-04-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="true" status="beperkt" plekkenVrij="20.5"/>
     <datum waarde="2027-04-04" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
     <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
+    <datum waarde="2027-04-07" beschikbaar="true" status="beperkt" plekkenVrij="8"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-04-11" beschikbaar="true" status="beschikbaar"/>
@@ -1443,7 +1443,7 @@
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="true" status="beperkt" plekkenVrij="0.5"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
@@ -2442,7 +2442,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="true" status="beschikbaar"/>
@@ -2469,10 +2469,10 @@
     <datum waarde="2027-04-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="true" status="beperkt" plekkenVrij="20.5"/>
     <datum waarde="2027-04-04" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
     <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
+    <datum waarde="2027-04-07" beschikbaar="true" status="beperkt" plekkenVrij="8"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-04-11" beschikbaar="true" status="beschikbaar"/>
@@ -2529,7 +2529,7 @@
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="true" status="beperkt" plekkenVrij="0.5"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
@@ -2623,7 +2623,7 @@
     <datum waarde="2027-03-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-03-07" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-08" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-03-09" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-03-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-11" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-03-12" beschikbaar="true" status="beschikbaar"/>
@@ -2650,10 +2650,10 @@
     <datum waarde="2027-04-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-03" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-04" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-05" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-06" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-04-08" beschikbaar="true" status="beperkt" plekkenVrij="13"/>
+    <datum waarde="2027-04-05" beschikbaar="true" status="beperkt" plekkenVrij="16"/>
+    <datum waarde="2027-04-06" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-07" beschikbaar="false" status="niet-beschikbaar"/>
+    <datum waarde="2027-04-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-04-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-04-10" beschikbaar="false" status="volgeboekt"/>
     <datum waarde="2027-04-11" beschikbaar="true" status="beschikbaar"/>
@@ -2710,13 +2710,13 @@
     <datum waarde="2027-06-01" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="true" status="beperkt" plekkenVrij="0.5"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="18522570" naam="Lunch | 4x4 ecotrail | Whiskytour" type="Bedrijfs uitje" minAantal="4" maxAantal="80" prijs="72.5" duurMinuten="240" startUur="12" meerdaags="false">
-    <datum waarde="2026-12-11" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-12" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-13" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2026-12-14" beschikbaar="true" status="beschikbaar"/>
@@ -3253,7 +3253,7 @@
     <datum waarde="2027-06-01" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="true" status="beperkt" plekkenVrij="0.5"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="false" status="niet-beschikbaar"/>
@@ -4158,7 +4158,7 @@
     <datum waarde="2027-06-01" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-02" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-06-03" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-06-04" beschikbaar="true" status="beperkt" plekkenVrij="0.5"/>
+    <datum waarde="2027-06-04" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-06-07" beschikbaar="false" status="niet-beschikbaar"/>
@@ -4888,7 +4888,7 @@
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="19972945" naam="4x4 ecotrail, kleiduifschieten &amp; whiskygames" type="Bedrijfs uitje" minAantal="15" maxAantal="450" prijs="209.5" duurMinuten="600" startUur="10" meerdaags="false">
-    <datum waarde="2026-12-11" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-12" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-13" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-14" beschikbaar="true" status="beschikbaar"/>
@@ -5431,7 +5431,7 @@
     <datum waarde="2027-06-07" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="20327328" naam="4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour" type="Bedrijfs uitje" minAantal="4" maxAantal="80" prijs="92.5" duurMinuten="330" startUur="10" meerdaags="false">
-    <datum waarde="2026-12-11" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-11" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-12" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-13" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-14" beschikbaar="true" status="beschikbaar"/>
