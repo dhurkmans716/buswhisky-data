@@ -1,1 +1,1 @@
-{"capacity":24,"entries":{"npl-dc0854ea461a7440":{"qty":10,"status":"CONFIRMED","owner":"nappkin-handmatig","source":"BASELINE","at":"2026-12-05T06:01:03.534Z"}}}
+{"capacity":24,"entries":{"npl-dc0854ea461a7440":{"qty":10,"status":"CONFIRMED","owner":"nappkin-handmatig","source":"BASELINE","at":"2026-12-05T06:01:03.534Z"},"rest:acf960c69560b321":{"qty":7,"status":"CONFIRMED","owner":"rest:acf960c69560b321","source":"BASELINE","at":"2026-12-12T19:00:48.636Z"}}}
