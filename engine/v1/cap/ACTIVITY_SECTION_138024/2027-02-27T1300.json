@@ -1,1 +1,1 @@
-{"capacity":10,"entries":{"scr:0b9b9bdc8a76":{"qty":3,"status":"CONFIRMED","owner":"planscherm:guestplan:fsrXC4VT2S4","at":"2026-12-12T12:26:40.258Z"}}}
+{"capacity":10,"entries":{"scr:0b9b9bdc8a76":{"qty":3,"status":"CONFIRMED","owner":"planscherm:guestplan:fsrXC4VT2S4","at":"2026-12-12T12:26:40.258Z"},"scr:a0992d79f459":{"qty":2,"status":"HOLD","expires_at":"2026-12-12T15:06:10.605Z","owner":"planscherm:guestplan:wQCiIe5rRa1","at":"2026-12-12T15:01:10.605Z"}}}
