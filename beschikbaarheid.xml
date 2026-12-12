@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<beschikbaarheid gegenereerd="2026-12-12T06:39:15.205Z">
+<beschikbaarheid gegenereerd="2026-12-12T11:39:18.668Z">
   <activiteit id="67674" naam="Ontdekkingstocht door Brabant" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="159.5" duurMinuten="720" startUur="9" meerdaags="false">
     <datum waarde="2026-12-12" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-13" beschikbaar="false" status="niet-beschikbaar"/>
