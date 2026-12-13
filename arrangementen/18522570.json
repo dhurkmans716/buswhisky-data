@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-12T17:39:19.024Z",
+  "gegenereerd": "2026-12-13T06:39:17.392Z",
   "bron": "vers",
   "arrangement": {
     "id": "18522570",
@@ -13,11 +13,6 @@
     "meerdaags": false
   },
   "datums": [
-    {
-      "datum": "2026-12-12",
-      "beschikbaar": false,
-      "status": "niet-beschikbaar"
-    },
     {
       "datum": "2026-12-13",
       "beschikbaar": true,
@@ -905,6 +900,11 @@
     },
     {
       "datum": "2027-06-08",
+      "beschikbaar": true,
+      "status": "beschikbaar"
+    },
+    {
+      "datum": "2027-06-09",
       "beschikbaar": true,
       "status": "beschikbaar"
     }
