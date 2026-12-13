@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-13T11:39:18.582Z",
+  "gegenereerd": "2026-12-13T17:39:16.517Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -8237,8 +8237,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -14614,8 +14614,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -15523,9 +15523,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 20
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -20073,9 +20072,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 20
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -22805,9 +22803,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 20
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -25533,8 +25530,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
@@ -26442,8 +26439,8 @@
       "datums": [
         {
           "datum": "2026-12-13",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-14",
