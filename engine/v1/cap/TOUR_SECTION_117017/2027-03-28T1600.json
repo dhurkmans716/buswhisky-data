@@ -1,1 +1,1 @@
-{"capacity":200,"entries":{"co:CO-1796031731739-50PZN6":{"qty":2,"status":"HOLD","expires_at":"2026-11-30T10:02:19.871Z","owner":"CO-1796031731739-50PZN6","at":"2026-11-30T09:42:19.871Z"}}}
+{"capacity":24,"entries":{"partner-SBZGFWX-tour-e4e6be27":{"qty":2,"status":"CONFIRMED","owner":"partner:SBZGFWX-tour","source":"BASELINE","at":"2026-12-13T09:55:12.644Z"}}}
