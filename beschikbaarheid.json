@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-14T06:39:17.742Z",
+  "gegenereerd": "2026-12-14T11:39:19.981Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -2744,8 +2744,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -2995,14 +2995,13 @@
         },
         {
           "datum": "2027-02-01",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 18
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2027-02-02",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-02-03",
@@ -3662,8 +3661,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -3913,14 +3912,13 @@
         },
         {
           "datum": "2027-02-01",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 18
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2027-02-02",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-02-03",
@@ -4580,8 +4578,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -4830,8 +4828,8 @@
         },
         {
           "datum": "2027-02-02",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-02-03",
@@ -5489,8 +5487,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -5738,14 +5736,13 @@
         },
         {
           "datum": "2027-02-01",
-          "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 18
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2027-02-02",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-02-03",
@@ -6405,8 +6402,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -13705,8 +13702,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -24621,8 +24618,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
@@ -27348,8 +27345,8 @@
       "datums": [
         {
           "datum": "2026-12-14",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-15",
