@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"kmtk-2027-04-09":{"qty":16,"status":"CONFIRMED","owner":"kamers-aanvulling","source":"BASELINE","at":"2026-12-13T06:01:57.016Z"}}}
+{"capacity":28,"entries":{"kmtk-2027-04-09":{"qty":16,"status":"CONFIRMED","owner":"kamers-aanvulling","source":"BASELINE","at":"2026-12-13T06:01:57.016Z"},"co:CO-1797279304277-13J3NF":{"qty":2,"status":"HOLD","expires_at":"2026-12-14T20:35:07.477Z","owner":"CO-1797279304277-13J3NF","at":"2026-12-14T20:15:07.477Z"}}}
