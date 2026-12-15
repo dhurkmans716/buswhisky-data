@@ -1,7 +1,7 @@
 {
-  "gegenereerd": "2026-12-14T05:00:55.390Z",
+  "gegenereerd": "2026-12-15T05:00:55.568Z",
   "schaal": 10,
-  "aantal": 305,
+  "aantal": 308,
   "reacties": [
     {
       "arrangementId": "67674",
@@ -406,6 +406,16 @@
     {
       "arrangementId": "17793235",
       "arrangementNaam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
+      "datum": "14 december",
+      "naam": "M&Atilde;&iexcl;xima MC vakgroep chirurgie",
+      "aantalPersonen": 17,
+      "cijfer": 10,
+      "tekst": "Van vrijdagmiddag tot zaterdagochtend waren we hier voor een heidag met overnachting. Alles was zeer goed verzorgd.\nEen fijne omgeving om met elkaar te vergaderen, maar ook om in een ontspannen sfeer samen te zijn. Lekkere lunch, smaakvolle BBQ en een uitgebreid ontbijtbuffet.\nLeuke rondleiding door de whiskystokerij. Dankjewel voor de goede zorgen!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-M%C3%83%C2%A1xima-MC-vakgroep-chirurgie-20281663"
+    },
+    {
+      "arrangementId": "17793235",
+      "arrangementNaam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
       "datum": "19 februari",
       "naam": "PinkRoccade Local Government",
       "aantalPersonen": 5,
@@ -592,16 +602,6 @@
       "cijfer": 8,
       "tekst": "Wat een leuke heisessie hebben we mogen ervaren in deze geweldige omgeving. Aan alles is gedacht en tot in de puntjes verzorgd. Je hebt nergens omkijken naar. Mooie inspirerende omgeving!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Aesyliften-B.V.-19648898"
-    },
-    {
-      "arrangementId": "17793235",
-      "arrangementNaam": "24-uurs arrangement (1 pers. kamer) alles inclusief",
-      "datum": "26 september",
-      "naam": "Business Connected B.V.",
-      "aantalPersonen": 36,
-      "cijfer": 8,
-      "tekst": "Mooie landelijke en ruime locatie met veel buitenruimte die ontzettend geschikt is voor een teamdag. Je hebt de vleugel voor jezelf dus erg prettig i.v.m. privacy. Sfeervolle uitstraling en eten is goed verzorgd.",
-      "referentieUrl": "https://www.heischehoeve.com/referenties-Business-Connected-B.V.-19007387"
     },
     {
       "arrangementId": "17793261",
@@ -2902,6 +2902,36 @@
       "cijfer": 10,
       "tekst": "De Heische Hoeve is een prachtige locatie waar je alles kunt doen wat je op een personeelsdag zou willen doen. Zeer vriendelijk en kundig personeel en de Whisky stokerij &Atilde;&copy;n proeverij geeft het nog een extra mooi en lekker tintje!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Lighthouse-Woldwide-Solutions-Benelux-BV-20156785"
+    },
+    {
+      "arrangementId": "20275497",
+      "arrangementNaam": "4x4 Ecotrail | middag",
+      "datum": "14 december",
+      "naam": "Kaak DT afdeling KBM",
+      "aantalPersonen": 15,
+      "cijfer": 8,
+      "tekst": "-",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Kaak-DT-afdeling-KBM-20389653"
+    },
+    {
+      "arrangementId": "20275497",
+      "arrangementNaam": "4x4 Ecotrail | middag",
+      "datum": "14 december",
+      "naam": "Tank cleaning sint-oedenrode BV",
+      "aantalPersonen": 10,
+      "cijfer": 4,
+      "tekst": "niks, want dat is niet positief voor het restaurant",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Tank-cleaning-sint-oedenrode-BV-20389695"
+    },
+    {
+      "arrangementId": "20275497",
+      "arrangementNaam": "4x4 Ecotrail | middag",
+      "datum": "14 december",
+      "naam": "Kaak DT afdeling KBM",
+      "aantalPersonen": 15,
+      "cijfer": 10,
+      "tekst": "Leuke gezellige middag gehad in een sfeervolle zaal/ruimte.\n4x4 ecotrail was ook erg leuk, zeker in de wat nattere omstandigheden!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Kaak-DT-afdeling-KBM-20389653"
     },
     {
       "arrangementId": "20275497",
