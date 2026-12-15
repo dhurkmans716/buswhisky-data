@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-14T05:00:55.390Z",
+  "gegenereerd": "2026-12-15T05:00:55.568Z",
   "arrangement": {
     "id": "17793235",
     "naam": "24-uurs arrangement (1 pers. kamer) alles inclusief"
@@ -21,6 +21,14 @@
     "Aantal metingen": 133
   },
   "gastenboek": [
+    {
+      "datum": "14 december",
+      "naam": "M&Atilde;&iexcl;xima MC vakgroep chirurgie",
+      "aantalPersonen": 17,
+      "cijfer": 10,
+      "tekst": "Van vrijdagmiddag tot zaterdagochtend waren we hier voor een heidag met overnachting. Alles was zeer goed verzorgd.\nEen fijne omgeving om met elkaar te vergaderen, maar ook om in een ontspannen sfeer samen te zijn. Lekkere lunch, smaakvolle BBQ en een uitgebreid ontbijtbuffet.\nLeuke rondleiding door de whiskystokerij. Dankjewel voor de goede zorgen!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-M%C3%83%C2%A1xima-MC-vakgroep-chirurgie-20281663"
+    },
     {
       "datum": "19 februari",
       "naam": "PinkRoccade Local Government",
@@ -172,14 +180,6 @@
       "cijfer": 8,
       "tekst": "Wat een leuke heisessie hebben we mogen ervaren in deze geweldige omgeving. Aan alles is gedacht en tot in de puntjes verzorgd. Je hebt nergens omkijken naar. Mooie inspirerende omgeving!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Aesyliften-B.V.-19648898"
-    },
-    {
-      "datum": "26 september",
-      "naam": "Business Connected B.V.",
-      "aantalPersonen": 36,
-      "cijfer": 8,
-      "tekst": "Mooie landelijke en ruime locatie met veel buitenruimte die ontzettend geschikt is voor een teamdag. Je hebt de vleugel voor jezelf dus erg prettig i.v.m. privacy. Sfeervolle uitstraling en eten is goed verzorgd.",
-      "referentieUrl": "https://www.heischehoeve.com/referenties-Business-Connected-B.V.-19007387"
     }
   ],
   "bron": "https://www.heischehoeve.com/vergaderlocatie-24_uurs_arrangement_(1_pers._kamer)_alles_inclusief"
