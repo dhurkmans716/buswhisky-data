@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-14T05:00:55.390Z",
+  "gegenereerd": "2026-12-15T05:00:55.568Z",
   "arrangement": {
     "id": "20275497",
     "naam": "4x4 Ecotrail | middag"
@@ -18,6 +18,30 @@
     "Aantal metingen": 30
   },
   "gastenboek": [
+    {
+      "datum": "14 december",
+      "naam": "Kaak DT afdeling KBM",
+      "aantalPersonen": 15,
+      "cijfer": 8,
+      "tekst": "-",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Kaak-DT-afdeling-KBM-20389653"
+    },
+    {
+      "datum": "14 december",
+      "naam": "Tank cleaning sint-oedenrode BV",
+      "aantalPersonen": 10,
+      "cijfer": 4,
+      "tekst": "niks, want dat is niet positief voor het restaurant",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Tank-cleaning-sint-oedenrode-BV-20389695"
+    },
+    {
+      "datum": "14 december",
+      "naam": "Kaak DT afdeling KBM",
+      "aantalPersonen": 15,
+      "cijfer": 10,
+      "tekst": "Leuke gezellige middag gehad in een sfeervolle zaal/ruimte.\n4x4 ecotrail was ook erg leuk, zeker in de wat nattere omstandigheden!",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Kaak-DT-afdeling-KBM-20389653"
+    },
     {
       "datum": "29 november",
       "naam": "Xander Harbers",
