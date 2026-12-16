@@ -1,7 +1,15 @@
 {
   "versie": 1,
-  "aantal": 1,
+  "aantal": 2,
   "arrangementen": {
+    "44564": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-14",
+        "sterren": 4,
+        "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
+      }
+    ],
     "44578": [
       {
         "naam": "Gast",
@@ -18,6 +26,14 @@
         "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
       }
     ],
+    "69113": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-14",
+        "sterren": 4,
+        "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
+      }
+    ],
     "RJxp2qM": [
       {
         "naam": "Gast",
@@ -32,6 +48,22 @@
         "datum": "2026-12-07",
         "sterren": 4,
         "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "Ltnx4j2": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-14",
+        "sterren": 4,
+        "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
+      }
+    ],
+    "9rqXaAa": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-14",
+        "sterren": 4,
+        "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
       }
     ]
   }
