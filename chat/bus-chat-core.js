@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026121001);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026121601);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -823,7 +823,7 @@ window.__busChatGeladen = true;
                     function bwOpenChat() {
                         if (bwUserOpened || chatIsOpen() || document.documentElement.classList.contains('booking-widget-open') || document.documentElement.classList.contains('bw-prog-open') || document.getElementById('bw-prog')) return; // 3 dec 2026: niet over de brede arrangement-pop-up (visitbus) heen
                         // 1 dec 2026: niet vanzelf openen als de gast in een widget of formulier bezig is of op een offertepagina staat.
-                        if ((document.activeElement && /^(IFRAME|INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) || document.getElementById('bw-vb-offerte') || /\/offerte(\/|$)|offerte-aanvragen/.test(location.pathname)) return;
+                        if ((document.activeElement && /^(IFRAME|INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) || document.getElementById('bw-vb-offerte') || document.getElementById('bw-mijn') || /\/offerte(\/|$)|offerte-aanvragen/.test(location.pathname)) return;
                         if (bwLees() >= BW_MAX_WEGKLIKKEN) return; // al 2x weggeklikt: deze sessie niet meer
                         var toggle = document.querySelector('.chat-window-toggle');
                         if (toggle) { toggle.click(); }
@@ -2212,6 +2212,79 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) { try { console.warn('[BUS] homezoek visitbus', e); } catch (x) {} }
 })();
 // ===== einde VISITBUS_HOME_ZOEK_20261203 =====
+// ===== VISITBUS_MIJN_20261216 (16 dec 2026, Dennis: visitbus-variant van de Mijn Heische Hoeve-link) =====
+// visitbus.nl/mijn-bus?h=..&id=..&cid=.. (zelfde parameters als heischehoeve.com/mijn-offerte) toont de KMT-klantpagina
+// in een iframe (name="bwmijn") binnen de visitbus-huisstijl. De pagina zelf is een Rosegaar-404 (dus nooit geindexeerd);
+// dit blok vervangt de 404-inhoud. GTM-tag op heischehoeve.com (GTM-MT8TFMP) haalt binnen het iframe menu, logo, footer en
+// knoppen weg, zet "Mijn Heische Hoeve" om naar "Mijn Bus" en meldt de hoogte via postMessage {bwMijn:1,h}.
+(function () {
+  try {
+    if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window) return;
+    var p = location.pathname.replace(/\/+$/, '').replace(/^\/nl(?=\/)/, '');
+    if (p !== '/mijn-bus' && p !== '/mijn-offerte') return;
+    var q = new URLSearchParams(location.search);
+    var h = q.get('h'), id = (q.get('id') || '').replace(/[^0-9]/g, ''), cid = (q.get('cid') || '').replace(/[^0-9]/g, '');
+    if (!h || !id || document.getElementById('bw-mijn')) return;
+    var src = 'https://www.heischehoeve.com/mijn-offerte?h=' + encodeURIComponent(h) + '&id=' + id + (cid ? '&cid=' + cid : '');
+    try { document.title = 'Mijn Bus | Bus Meetings & Events'; } catch (e) {}
+    try { var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex,nofollow'; document.head.appendChild(m); } catch (e) {}
+    var css = document.createElement('style');
+    css.textContent =
+      'html body .content > *:not(#bw-mijn){display:none!important}' +
+      '#bw-mijn{background:#fff;padding:150px 16px 64px}' +
+      '#bw-mijn .bw-mijn-in{max-width:960px;margin:0 auto}' +
+      '#bw-mijn .bw-mijn-laad{display:flex;align-items:center;gap:12px;color:#555;font-size:15px;padding:40px 0}' +
+      '#bw-mijn .bw-mijn-laad i{width:22px;height:22px;border:3px solid #e6dcc8;border-top-color:#B8862E;border-radius:50%;animation:bwmijnd .8s linear infinite}' +
+      '@keyframes bwmijnd{to{transform:rotate(360deg)}}' +
+      '#bw-mijn iframe{display:block;width:100%;height:900px;border:0;opacity:0;transition:opacity .2s}' +
+      '#bw-mijn.klaar iframe{opacity:1}#bw-mijn.klaar .bw-mijn-laad{display:none}' +
+      '@media (max-width:767px){#bw-mijn{padding-left:8px;padding-right:8px}}';
+    (document.head || document.documentElement).appendChild(css);
+    function bouw() {
+      if (document.getElementById('bw-mijn')) return true;
+      var c = document.querySelector('.content');
+      if (!c) return false;
+      var sec = document.createElement('section'); sec.id = 'bw-mijn';
+      sec.innerHTML = '<div class="bw-mijn-in"><div class="bw-mijn-laad"><i></i><span>Je reservering wordt geladen…</span></div></div>';
+      var f = document.createElement('iframe');
+      f.name = 'bwmijn'; f.title = 'Mijn Bus'; f.src = src; f.setAttribute('loading', 'eager');
+      sec.firstChild.appendChild(f);
+      c.insertBefore(sec, c.firstChild);
+      // zwarte band achter de (transparante) visitbus-menubalk, hoogte = de header zelf
+      function kop() {
+        try {
+          var k = document.querySelector('header .absolute'), hk = k ? Math.round(k.getBoundingClientRect().height) : 0;
+          if (hk < 60 || hk > 400) hk = 120;
+          sec.style.background = 'linear-gradient(#000 0,#000 ' + hk + 'px,#fff ' + hk + 'px)';
+          sec.style.paddingTop = (hk + 40) + 'px';
+        } catch (e) {}
+      }
+      kop(); setTimeout(kop, 600); window.addEventListener('resize', kop);
+      var geladen = 0;
+      f.addEventListener('load', function () {
+        geladen++;
+        if (geladen > 1) { try { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }
+        setTimeout(function () { sec.className = 'klaar'; }, 5000);
+      });
+      window.addEventListener('message', function (e) {
+        try {
+          if (!/^https:\/\/(www\.)?heischehoeve\.com$/i.test(e.origin)) return;
+          var d = e.data || {};
+          if (!d.bwMijn) return;
+          var hh = Math.max(300, Math.min(20000, Number(d.h) || 0));
+          if (hh) f.style.height = hh + 'px';
+          sec.className = 'klaar';
+        } catch (x) {}
+      });
+      return true;
+    }
+    if (!bouw()) {
+      var t = 0, iv = setInterval(function () { if (bouw() || ++t > 60) clearInterval(iv); }, 100);
+      document.addEventListener('DOMContentLoaded', bouw);
+    }
+  } catch (e) { try { console.warn('[BUS] mijn visitbus', e); } catch (x) {} }
+})();
+// ===== einde VISITBUS_MIJN_20261216 =====
 // ===== VISITBUS_TEGELS_GELIJK_20261203 (3 dec 2026, Dennis: "zorg dat de tegels even groot zijn") =====
 // Tegelparen (WP-layout two_blocks: grid lg:grid-cols-2 gap-16 met foto + tekstvak p-10) op visitbus.nl even hoog;
 // het tekstvak vult de tegel en de knop staat in beide tegels onderaan.
