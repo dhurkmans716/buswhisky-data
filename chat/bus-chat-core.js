@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026121601);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026121602);
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
@@ -2213,20 +2213,20 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
 })();
 // ===== einde VISITBUS_HOME_ZOEK_20261203 =====
 // ===== VISITBUS_MIJN_20261216 (16 dec 2026, Dennis: visitbus-variant van de Mijn Heische Hoeve-link) =====
-// visitbus.nl/mijn-bus?h=..&id=..&cid=.. (zelfde parameters als heischehoeve.com/mijn-offerte) toont de KMT-klantpagina
+// visitbus.nl/mijn-reservering?h=..&id=..&cid=.. (ook /mijn-bus) (zelfde parameters als heischehoeve.com/mijn-offerte) toont de KMT-klantpagina
 // in een iframe (name="bwmijn") binnen de visitbus-huisstijl. De pagina zelf is een Rosegaar-404 (dus nooit geindexeerd);
 // dit blok vervangt de 404-inhoud. GTM-tag op heischehoeve.com (GTM-MT8TFMP) haalt binnen het iframe menu, logo, footer en
-// knoppen weg, zet "Mijn Heische Hoeve" om naar "Mijn Bus" en meldt de hoogte via postMessage {bwMijn:1,h}.
+// knoppen weg, zet "Mijn Heische Hoeve" om naar "Mijn Reservering" en meldt de hoogte via postMessage {bwMijn:1,h}.
 (function () {
   try {
     if (!/(^|\.)visitbus\.nl$/i.test(location.hostname) || window.top !== window) return;
     var p = location.pathname.replace(/\/+$/, '').replace(/^\/nl(?=\/)/, '');
-    if (p !== '/mijn-bus' && p !== '/mijn-offerte') return;
+    if (p !== '/mijn-reservering' && p !== '/mijn-bus' && p !== '/mijn-offerte') return;
     var q = new URLSearchParams(location.search);
     var h = q.get('h'), id = (q.get('id') || '').replace(/[^0-9]/g, ''), cid = (q.get('cid') || '').replace(/[^0-9]/g, '');
     if (!h || !id || document.getElementById('bw-mijn')) return;
     var src = 'https://www.heischehoeve.com/mijn-offerte?h=' + encodeURIComponent(h) + '&id=' + id + (cid ? '&cid=' + cid : '');
-    try { document.title = 'Mijn Bus | Bus Meetings & Events'; } catch (e) {}
+    try { document.title = 'Mijn Reservering | Bus Meetings & Events'; } catch (e) {}
     try { var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex,nofollow'; document.head.appendChild(m); } catch (e) {}
     var css = document.createElement('style');
     css.textContent =
@@ -2247,7 +2247,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       var sec = document.createElement('section'); sec.id = 'bw-mijn';
       sec.innerHTML = '<div class="bw-mijn-in"><div class="bw-mijn-laad"><i></i><span>Je reservering wordt geladen…</span></div></div>';
       var f = document.createElement('iframe');
-      f.name = 'bwmijn'; f.title = 'Mijn Bus'; f.src = src; f.setAttribute('loading', 'eager');
+      f.name = 'bwmijn'; f.title = 'Mijn Reservering'; f.src = src; f.setAttribute('loading', 'eager');
       sec.firstChild.appendChild(f);
       c.insertBefore(sec, c.firstChild);
       // zwarte band achter de (transparante) visitbus-menubalk, hoogte = de header zelf
