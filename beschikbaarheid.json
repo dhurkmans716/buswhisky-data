@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-19T11:39:15.075Z",
+  "gegenereerd": "2026-12-19T17:39:17.463Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -925,8 +925,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -8239,8 +8239,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -14620,8 +14620,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -15529,8 +15529,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -18260,8 +18260,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -19169,8 +19169,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -20078,8 +20078,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -21900,8 +21900,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -25536,8 +25536,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
@@ -26445,8 +26445,8 @@
       "datums": [
         {
           "datum": "2026-12-19",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "niet-beschikbaar"
         },
         {
           "datum": "2026-12-20",
