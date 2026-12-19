@@ -4,7 +4,30 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026121602);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026121901);
+/* VISITBUS_KLIKID_20261219 */
+// 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
+// daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
+// in het adres van de iframe. De widget (bw-herkomst-js), checkout en bedankpagina verwerken hem al. Alleen met marketingtoestemming,
+// alleen op visitbus.nl en alleen voor bezoekers met een klik-ID; voor alle anderen verandert er niets.
+(function(){try{if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window||window.__bwKlikId)return;window.__bwKlikId=1;
+var OK=/^[A-Za-z0-9_.~-]{10,500}$/;
+function ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));var d=m?decodeURIComponent(m[1]).split('.'):[];return d.length>2?d.slice(2).join('.'):''}
+function mag(){try{return!!(window.Cookiebot&&window.Cookiebot.consent&&window.Cookiebot.consent.marketing)}catch(e){return false}}
+function ids(){if(!mag())return{};var q=new URLSearchParams(location.search),r={},v={gclid:q.get('gclid')||ck('_gcl_aw'),gbraid:q.get('gbraid')||'',wbraid:q.get('wbraid')||ck('_gcl_gb')};
+ for(var k in v)if(v[k]&&OK.test(v[k]))r[k]=v[k];return r}
+function plus(u){try{var s=String(u);if(!/^https:\/\/(www\.)?buswhisky\.com\/reserveren\/widget(\?|$)/.test(s))return u;var r=ids(),x=null;
+ for(var k in r){if(!x)x=new URL(s);if(!x.searchParams.has(k))x.searchParams.set(k,r[k])}return x?x.href:u}catch(e){return u}}
+var P=HTMLIFrameElement.prototype,D=Object.getOwnPropertyDescriptor(P,'src'),SA=P.setAttribute;if(!D||!D.set||!D.configurable)return;
+Object.defineProperty(P,'src',{configurable:true,enumerable:D.enumerable,get:D.get,set:function(u){D.set.call(this,plus(u))}});
+P.setAttribute=function(n,u){return SA.call(this,n,String(n).toLowerCase()==='src'?plus(u):u)};
+}catch(e){}})();
+/* VISITBUS_BOEKKLIK_20261219 */
+// 19 dec 2026: boekknoppen in de paginatekst (a href="#reserveren?...") openden de pop-up, maar de rem tegen vanzelf openen
+// (__busGeenAutoOpen) sloot hem de eerste 15 s meteen weer. Een echte klik op zo'n link telt nu als gewild. Op window, want dat
+// loopt voor de klikafhandeling van de site op document.
+(function(){if(!/(^|\.)visitbus\.nl$/i.test(location.hostname)||window.top!==window||window.__bwBoekKlik)return;window.__bwBoekKlik=1;
+window.addEventListener('click',function(e){try{if(e.isTrusted&&e.target&&e.target.closest&&e.target.closest('a[href*="#reserveren"],a[href*="#gstpln"],a[href*="/reserveren"],[data-booking-widget-open]'))window.__busOpenKlik=Date.now()}catch(x){}},true)})();
 /* VISITBUS_LOKAAL_20261130 */
 // 30 nov 2026 (Dennis: "zorg dat er geen executies in n8n nodig zijn tot er daadwerkelijk een datum gekozen is om te gaan
 // boeken"). visitbus.nl: de ingebouwde widget (inline=1) wordt in de browser gebouwd met render.js (dezelfde code als n8n) in
