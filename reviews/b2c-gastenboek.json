@@ -1,7 +1,15 @@
 {
   "versie": 1,
-  "aantal": 2,
+  "aantal": 3,
   "arrangementen": {
+    "43945": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-17",
+        "sterren": 4,
+        "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
+      }
+    ],
     "44564": [
       {
         "naam": "Gast",
@@ -16,6 +24,14 @@
         "datum": "2026-12-07",
         "sterren": 4,
         "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "69106": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-17",
+        "sterren": 4,
+        "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
       }
     ],
     "69109": [
@@ -64,6 +80,22 @@
         "datum": "2026-12-14",
         "sterren": 4,
         "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
+      }
+    ],
+    "42SA1mn": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-17",
+        "sterren": 4,
+        "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
+      }
+    ],
+    "EoBHnfp": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-17",
+        "sterren": 4,
+        "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
       }
     ]
   }
