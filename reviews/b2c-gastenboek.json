@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "aantal": 3,
+  "aantal": 4,
   "arrangementen": {
     "43945": [
       {
@@ -26,12 +26,28 @@
         "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
       }
     ],
+    "68798": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-19",
+        "sterren": 5,
+        "tekst": "Superleuke winter culinaire avond gehad bij Bus Whisky. De rondleiding en de vier gangen diner was helemaal top. Het team deed ongelofelijk hun best en de sfeer was erg gezellig. Voor herhaling vatbaar!"
+      }
+    ],
     "69106": [
       {
         "naam": "Gast",
         "datum": "2026-12-17",
         "sterren": 4,
         "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
+      }
+    ],
+    "69107": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-19",
+        "sterren": 5,
+        "tekst": "Superleuke winter culinaire avond gehad bij Bus Whisky. De rondleiding en de vier gangen diner was helemaal top. Het team deed ongelofelijk hun best en de sfeer was erg gezellig. Voor herhaling vatbaar!"
       }
     ],
     "69109": [
@@ -96,6 +112,22 @@
         "datum": "2026-12-17",
         "sterren": 4,
         "tekst": "Geweldig genoten van de rondleiding, wat een enthousiasme en kennis. Dankjewel Bram!"
+      }
+    ],
+    "79BAxWL": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-19",
+        "sterren": 5,
+        "tekst": "Superleuke winter culinaire avond gehad bij Bus Whisky. De rondleiding en de vier gangen diner was helemaal top. Het team deed ongelofelijk hun best en de sfeer was erg gezellig. Voor herhaling vatbaar!"
+      }
+    ],
+    "V54EXMC": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-19",
+        "sterren": 5,
+        "tekst": "Superleuke winter culinaire avond gehad bij Bus Whisky. De rondleiding en de vier gangen diner was helemaal top. Het team deed ongelofelijk hun best en de sfeer was erg gezellig. Voor herhaling vatbaar!"
       }
     ]
   }
