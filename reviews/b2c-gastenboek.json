@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "aantal": 4,
+  "aantal": 6,
   "arrangementen": {
     "43945": [
       {
@@ -24,6 +24,20 @@
         "datum": "2026-12-07",
         "sterren": 4,
         "tekst": "Fantastisch verblijf, fijne sfeer en erg lekkere whisky."
+      }
+    ],
+    "48962": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Dank je wel voor de fantastische beleving van de camping culinair kerst editie."
+      },
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Het was een ongelofelijke TOP ervaring.  Eten was subliem, sfeer was heerlijk, we komen zeker terug.  ' de gezellige Belgische bende'"
       }
     ],
     "68798": [
@@ -64,6 +78,20 @@
         "datum": "2026-12-14",
         "sterren": 4,
         "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
+      }
+    ],
+    "69117": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Dank je wel voor de fantastische beleving van de camping culinair kerst editie."
+      },
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Het was een ongelofelijke TOP ervaring.  Eten was subliem, sfeer was heerlijk, we komen zeker terug.  ' de gezellige Belgische bende'"
       }
     ],
     "RJxp2qM": [
@@ -128,6 +156,34 @@
         "datum": "2026-12-19",
         "sterren": 5,
         "tekst": "Superleuke winter culinaire avond gehad bij Bus Whisky. De rondleiding en de vier gangen diner was helemaal top. Het team deed ongelofelijk hun best en de sfeer was erg gezellig. Voor herhaling vatbaar!"
+      }
+    ],
+    "VfVGRnM": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Dank je wel voor de fantastische beleving van de camping culinair kerst editie."
+      },
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Het was een ongelofelijke TOP ervaring.  Eten was subliem, sfeer was heerlijk, we komen zeker terug.  ' de gezellige Belgische bende'"
+      }
+    ],
+    "VLSjawo": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Dank je wel voor de fantastische beleving van de camping culinair kerst editie."
+      },
+      {
+        "naam": "Gast",
+        "datum": "2026-12-20",
+        "sterren": 5,
+        "tekst": "Het was een ongelofelijke TOP ervaring.  Eten was subliem, sfeer was heerlijk, we komen zeker terug.  ' de gezellige Belgische bende'"
       }
     ]
   }
