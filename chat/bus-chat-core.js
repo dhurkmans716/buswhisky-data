@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026122303);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026122304);
 /* VISITBUS_KLIKID_20261219 */
 // 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
 // daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
@@ -3123,3 +3123,42 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) {}
 })();
 // ===== einde KLIKCODE_EN_CHATMETING_20261223 =====
+// ===== BLOG_NIEUWSTE_EERST_20261223 =====
+// 23 dec 2026 (Dennis: "nieuws uit 2024"). Het Rosegaar-sjabloon zet blogs in volgorde van import: onder elk bericht stonden daardoor
+// bij "Ook leuk om te lezen" altijd dezelfde drie oude blogs, en op /blog stond het nieuwste onderaan. Dit blok sorteert op
+// publicatiedatum uit WordPress (openbare REST, geen n8n). Alleen /blog en /blog/<slug> (Nederlands). Bij een fout blijft alles zoals het was.
+(function () {
+  try {
+    if (window.top !== window || !/(^|[.])buswhisky[.]com$/i.test(location.hostname) || window.__busBlogSort) return;
+    var m = location.pathname.match(/^\/blog(?:\/([^\/]+))?\/?$/i); if (!m) return;
+    window.__busBlogSort = 1;
+    var huidig = m[1] || '';
+    function slug(a) { var x = String(a.getAttribute('href') || '').match(/\/blog\/([^\/?#]+)/); return x ? x[1] : ''; }
+    function kaarten(doc) {
+      var uit = {}, grid = null;
+      doc.querySelectorAll('div.grid a[href*="/blog/"]').forEach(function (a) {
+        var g = a.closest('div.grid'), k = a; if (!g) return;
+        while (k.parentElement && k.parentElement !== g) k = k.parentElement;
+        var s = slug(a); if (s && !uit[s]) { uit[s] = k; grid = grid || g; }
+      });
+      return { map: uit, grid: grid };
+    }
+    function start() {
+      var hier = kaarten(document); if (!hier.grid) return;
+      var lijst = fetch('https://wordpress.buswhisky.com/wp-json/wp/v2/posts?per_page=100&categories=14&orderby=date&order=desc&_fields=slug,date').then(function (r) { if (!r.ok) throw 0; return r.json(); });
+      if (!huidig) {
+        lijst.then(function (l) { l.slice().reverse().forEach(function (p) { var k = hier.map[p.slug]; if (k) hier.grid.insertBefore(k, hier.grid.firstChild); }); }).catch(function () {});
+        return;
+      }
+      var bron = fetch('/blog').then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (h) { return kaarten(new DOMParser().parseFromString(h, 'text/html')).map; });
+      Promise.all([lijst, bron]).then(function (r) {
+        var nieuw = r[0].filter(function (p) { return p.slug !== huidig && r[1][p.slug]; }).slice(0, 3); if (nieuw.length < 3) return;
+        var knop = hier.grid.querySelector('a[href*="/blog/"]').className, f = document.createDocumentFragment();
+        nieuw.forEach(function (p) { var k = document.importNode(r[1][p.slug], true); k.removeAttribute('data-trigger'); k.querySelector('a[href*="/blog/"]').className = knop; f.appendChild(k); });
+        hier.grid.replaceChildren(f);
+      }).catch(function () {});
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  } catch (e) {}
+})();
+// ===== einde BLOG_NIEUWSTE_EERST_20261223 =====
