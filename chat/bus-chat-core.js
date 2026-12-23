@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026121901);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026122301);
 /* VISITBUS_KLIKID_20261219 */
 // 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
 // daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
@@ -851,7 +851,7 @@ window.__busChatGeladen = true;
                         var toggle = document.querySelector('.chat-window-toggle');
                         if (toggle) { toggle.click(); }
                     }
-                    window.setTimeout(bwOpenChat, 30000); // ~30s na paginalaad (knop staat er sinds 31 okt meteen)
+                    window.setTimeout(bwOpenChat, /(^|\.)visitbus\.nl$/i.test(location.hostname) ? 300000 : 30000); // ~30s na paginalaad; visitbus.nl 5 min (Dennis 23 dec 2026: pas als een aanvraag normaal al is afgerond)
 
                     // === LINKS KLIKBAAR MAKEN =========================================
                     // Zet Markdown-links [tekst](url) én kale URL's om naar echte,
