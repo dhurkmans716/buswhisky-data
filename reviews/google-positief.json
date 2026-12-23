@@ -1,8 +1,16 @@
 {
-  "gegenereerd": "2026-12-17T05:01:46.567Z",
-  "aantal": 510,
+  "gegenereerd": "2026-12-23T05:01:50.900Z",
+  "aantal": 511,
   "aantalVisitbus": 172,
   "reviews": [
+    {
+      "naam": "NXT KITCHEN & INTERIORS",
+      "tekst": "Fijne sfeervolle ambiance. Smaakvol eten en zeer gastvrij. Dieetwensen zijn geen enken probleem,",
+      "datum": "2026-12-20",
+      "sterren": 5,
+      "nl": false,
+      "vb": false
+    },
     {
       "naam": "Bert Kuijpers",
       "tekst": "Rondleiding gehad Goed verzorgd Veel geleerd over de geschiedenis van Bus en het distilleren van whisky",
