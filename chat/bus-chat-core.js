@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026122301);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026122302);
 /* VISITBUS_KLIKID_20261219 */
 // 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
 // daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
@@ -3044,3 +3044,61 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
   } catch (e) {}
 })();
 // ===== einde BUSWHISKY_RECAPTCHA_20261205 =====
+
+// ===== KLIKCODE_EN_CHATMETING_20261223 (Dennis: klikcode bewaren en chataanvragen meten, akkoord 23 dec 2026) =====
+// 1) Klikcode van Google Ads (gclid, gbraid, wbraid) hooguit 90 dagen in deze browser bewaren, ALLEEN met marketingtoestemming
+//    (Cookiebot). De widget vraagt hem op (postMessage bwKlikVraag) en stuurt hem mee met een offerte of optie; de chat krijgt
+//    hem mee in metadata.klik. n8n bewaart hem bij de order in tabel "BUS Klikcodes aanvragen".
+// 2) Een chatgesprek dat ECHT een offerte opleverde (antwoordveld "meting" van de chatbot) telt als offerteaanvraag:
+//    bwLead (Tag Manager > Google Ads) en vraag_offerte_aan (GA4). Een gewoon gesprek telt niet.
+(function () {
+  try {
+    if (window.top !== window || window.__bwKlikcode) return;
+    var KL = ['gclid', 'gbraid', 'wbraid'], SL = 'bw_klikcode', MAX = 90 * 864e5, geldig = /^[A-Za-z0-9_-]{10,250}$/, uitUrl = {};
+    try { var q = new URLSearchParams(location.search); KL.forEach(function (k) { var v = q.get(k) || ''; if (geldig.test(v)) uitUrl[k] = v; }); } catch (x) {}
+    function mag() { try { return !!(window.Cookiebot && window.Cookiebot.consent && window.Cookiebot.consent.marketing); } catch (x) { return false; } }
+    function lees() {
+      if (!mag()) return null;
+      var nu = Date.now(), r = null;
+      try {
+        if (Object.keys(uitUrl).length) { r = { t: nu }; KL.forEach(function (k) { if (uitUrl[k]) r[k] = uitUrl[k]; }); uitUrl = {}; localStorage.setItem(SL, JSON.stringify(r)); }
+        else r = JSON.parse(localStorage.getItem(SL) || 'null');
+        if (r && !(nu - Number(r.t) < MAX)) { localStorage.removeItem(SL); r = null; }
+      } catch (x) {}
+      if (!r) { try { var c = document.cookie.match(/(?:^|;\s*)_gcl_aw=GCL\.(\d+)\.([A-Za-z0-9_-]{10,250})(?:;|$)/); if (c && nu - Number(c[1]) * 1000 < MAX) r = { gclid: c[2], t: Number(c[1]) * 1000 }; } catch (x) {} }
+      return r ? { gclid: r.gclid || '', gbraid: r.gbraid || '', wbraid: r.wbraid || '', t: r.t } : null;
+    }
+    window.__bwKlikcode = lees;
+    lees(); window.addEventListener('CookiebotOnAccept', function () { lees(); });
+    window.addEventListener('CookiebotOnDecline', function () { try { localStorage.removeItem(SL); } catch (x) {} });
+    window.addEventListener('message', function (e) {
+      try {
+        if (!e.data || e.data.bwKlikVraag !== 1 || !e.source || e.source === window) return;
+        if (!/^(null|https:\/\/(www\.)?(buswhisky\.com|visitbus\.nl))$/.test(String(e.origin))) return;
+        var k = lees(); if (k) e.source.postMessage({ bwKlikAntwoord: k }, e.origin === 'null' ? '*' : e.origin);
+      } catch (x) {}
+    });
+    function meld(code) {
+      var m = null; try { m = JSON.parse(decodeURIComponent(escape(atob(code)))); } catch (x) {}
+      if (!m || !/^20\d{6}$/.test(String(m.o))) return;
+      var sl = 'bwChatLead:' + m.o; try { if (sessionStorage.getItem(sl)) return; sessionStorage.setItem(sl, '1'); } catch (x) {}
+      var cat = String(m.c || ''), pid = String(m.p || ''), n = Number(m.n) || 0;
+      if (Number(m.w) > 0) window.postMessage({ bwLead: 1, soort: 'offerte', categorie: cat, product: pid, titel: String(m.t || ''), pax: n, waarde: Number(m.w), order_id: String(m.o) }, location.origin);
+      var p = { bron: 'bus-chat', soort: 'offerte', content_category: cat, content_id: pid, aantal_personen: n };
+      try { if (typeof window.gtag === 'function') window.gtag('event', 'vraag_offerte_aan', p); else (window.dataLayer = window.dataLayer || []).push(function () { return arguments; }('event', 'vraag_offerte_aan', p)); } catch (x) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: 'bus_me_offerte', bus_category: cat, bus_product_id: pid, bus_pax: n || null, bus_bron: 'chat' }); } catch (x) {}
+      try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_category: cat }); } catch (x) {}
+    }
+    var of = window.fetch;
+    window.fetch = function (u, o) {
+      var chat = false;
+      try { chat = String((u && u.url) || u).indexOf('/webhook/b88f324f-e6e4-470b-a73c-4b1ecbe50721/chat') >= 0 && !!o && String(o.method || '').toUpperCase() === 'POST'; } catch (x) {}
+      if (!chat) return of.apply(this, arguments);
+      try { if (typeof o.body === 'string') { var k = lees(); if (k) { var b = JSON.parse(o.body); b.metadata = b.metadata || {}; b.metadata.klik = k; o = Object.assign({}, o, { body: JSON.stringify(b) }); } } } catch (x) {}
+      var pr = of.call(this, u, o);
+      try { pr.then(function (r) { return r.clone().json(); }).then(function (j) { if (Array.isArray(j)) j = j[0]; if (j && j.meting) meld(String(j.meting)); }).catch(function () {}); } catch (x) {}
+      return pr;
+    };
+  } catch (e) {}
+})();
+// ===== einde KLIKCODE_EN_CHATMETING_20261223 =====
