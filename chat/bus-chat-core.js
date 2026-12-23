@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026122302);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026122303);
 /* VISITBUS_KLIKID_20261219 */
 // 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
 // daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
@@ -3079,7 +3079,26 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       } catch (x) {}
     });
     function meld(code) {
+      // 23 dec 2026: de chat antwoordt nu voordat de offerte klaar is; code is dan een lead-id waarmee we het ordernummer later ophalen.
+      if (/^[a-f0-9]{32}$/.test(code)) { volg(code, Date.now()); return; }
       var m = null; try { m = JSON.parse(decodeURIComponent(escape(atob(code)))); } catch (x) {}
+      stuur(m);
+    }
+    var SP = 'bw_chatlead';
+    function volg(id, t) {
+      var n = 0; try { if (mag()) localStorage.setItem(SP, JSON.stringify({ id: id, t: t })); } catch (x) {}
+      function wis() { try { localStorage.removeItem(SP); } catch (x) {} }
+      function opnieuw() { if (n < 5) setTimeout(vraag, 20000); else wis(); }
+      function vraag() {
+        n++;
+        of.call(window, 'https://buswhiskyevents.app.n8n.cloud/webhook/bus-me-widget/lead-meting?id=' + id, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+          if (j && j.meting) stuur(j.meting);
+          if (j && j.klaar) wis(); else opnieuw();
+        }).catch(opnieuw);
+      }
+      setTimeout(vraag, Math.max(3000, 30000 - (Date.now() - t)));
+    }
+    function stuur(m) {
       if (!m || !/^20\d{6}$/.test(String(m.o))) return;
       var sl = 'bwChatLead:' + m.o; try { if (sessionStorage.getItem(sl)) return; sessionStorage.setItem(sl, '1'); } catch (x) {}
       var cat = String(m.c || ''), pid = String(m.p || ''), n = Number(m.n) || 0;
@@ -3099,6 +3118,8 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
       try { pr.then(function (r) { return r.clone().json(); }).then(function (j) { if (Array.isArray(j)) j = j[0]; if (j && j.meting) meld(String(j.meting)); }).catch(function () {}); } catch (x) {}
       return pr;
     };
+    // Bezoeker ging naar een andere pagina terwijl de offerte nog gemaakt werd: hier verder volgen (hooguit 30 minuten).
+    try { var op = JSON.parse(localStorage.getItem(SP) || 'null'); if (op && /^[a-f0-9]{32}$/.test(String(op.id))) { if (Date.now() - Number(op.t) < 18e5) volg(op.id, Number(op.t)); else localStorage.removeItem(SP); } } catch (x) {}
   } catch (e) {}
 })();
 // ===== einde KLIKCODE_EN_CHATMETING_20261223 =====
