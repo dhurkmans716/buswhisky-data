@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<beschikbaarheid gegenereerd="2026-12-24T06:39:16.903Z">
+<beschikbaarheid gegenereerd="2026-12-24T11:39:18.420Z">
   <activiteit id="67674" naam="Ontdekkingstocht door Brabant" type="Bedrijfs uitje" minAantal="15" maxAantal="120" prijs="159.5" duurMinuten="720" startUur="9" meerdaags="false">
     <datum waarde="2026-12-24" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-25" beschikbaar="false" status="niet-beschikbaar"/>
@@ -378,7 +378,7 @@
     <datum waarde="2027-01-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="false" status="niet-beschikbaar"/>
@@ -559,7 +559,7 @@
     <datum waarde="2027-01-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="true" status="beschikbaar"/>
@@ -740,7 +740,7 @@
     <datum waarde="2027-01-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="true" status="beschikbaar"/>
@@ -906,7 +906,7 @@
     <datum waarde="2027-06-20" beschikbaar="false" status="niet-beschikbaar"/>
   </activiteit>
   <activiteit id="17793283" naam="12-uurs vergaderarrangement alles inclusief" type="Vergadering" minAantal="5" maxAantal="200" prijs="150" duurMinuten="750" startUur="8" meerdaags="false">
-    <datum waarde="2026-12-24" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-24" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-25" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-26" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-27" beschikbaar="false" status="niet-beschikbaar"/>
@@ -921,7 +921,7 @@
     <datum waarde="2027-01-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="true" status="beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="true" status="beschikbaar"/>
@@ -1102,7 +1102,7 @@
     <datum waarde="2027-01-05" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="true" status="beschikbaar"/>
@@ -2007,7 +2007,7 @@
     <datum waarde="2027-01-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="false" status="niet-beschikbaar"/>
@@ -2716,7 +2716,7 @@
     <datum waarde="2027-06-20" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="18522570" naam="Lunch | 4x4 ecotrail | Whiskytour" type="Bedrijfs uitje" minAantal="4" maxAantal="80" prijs="72.5" duurMinuten="240" startUur="12" meerdaags="false">
-    <datum waarde="2026-12-24" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-24" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-25" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-26" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-27" beschikbaar="false" status="niet-beschikbaar"/>
@@ -3093,7 +3093,7 @@
     <datum waarde="2027-01-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="false" status="niet-beschikbaar"/>
@@ -3998,7 +3998,7 @@
     <datum waarde="2027-01-05" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-06" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-07" beschikbaar="false" status="niet-beschikbaar"/>
-    <datum waarde="2027-01-08" beschikbaar="false" status="optie"/>
+    <datum waarde="2027-01-08" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2027-01-09" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-10" beschikbaar="true" status="beschikbaar"/>
     <datum waarde="2027-01-11" beschikbaar="false" status="niet-beschikbaar"/>
@@ -4888,7 +4888,7 @@
     <datum waarde="2027-06-20" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="19972945" naam="4x4 ecotrail, kleiduifschieten &amp; whiskygames" type="Bedrijfs uitje" minAantal="15" maxAantal="450" prijs="209.5" duurMinuten="600" startUur="10" meerdaags="false">
-    <datum waarde="2026-12-24" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-24" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-25" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-26" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-27" beschikbaar="false" status="niet-beschikbaar"/>
@@ -5431,7 +5431,7 @@
     <datum waarde="2027-06-20" beschikbaar="true" status="beschikbaar"/>
   </activiteit>
   <activiteit id="20327328" naam="4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour" type="Bedrijfs uitje" minAantal="4" maxAantal="80" prijs="92.5" duurMinuten="330" startUur="10" meerdaags="false">
-    <datum waarde="2026-12-24" beschikbaar="true" status="beschikbaar"/>
+    <datum waarde="2026-12-24" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-25" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-26" beschikbaar="false" status="niet-beschikbaar"/>
     <datum waarde="2026-12-27" beschikbaar="false" status="niet-beschikbaar"/>
