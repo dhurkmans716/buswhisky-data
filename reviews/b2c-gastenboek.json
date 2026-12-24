@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "aantal": 6,
+  "aantal": 7,
   "arrangementen": {
     "43945": [
       {
@@ -11,6 +11,12 @@
       }
     ],
     "44564": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-21",
+        "sterren": 5,
+        "tekst": "Heerlijke whiskey"
+      },
       {
         "naam": "Gast",
         "datum": "2026-12-14",
@@ -75,6 +81,12 @@
     "69113": [
       {
         "naam": "Gast",
+        "datum": "2026-12-21",
+        "sterren": 5,
+        "tekst": "Heerlijke whiskey"
+      },
+      {
+        "naam": "Gast",
         "datum": "2026-12-14",
         "sterren": 4,
         "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
@@ -113,12 +125,24 @@
     "Ltnx4j2": [
       {
         "naam": "Gast",
+        "datum": "2026-12-21",
+        "sterren": 5,
+        "tekst": "Heerlijke whiskey"
+      },
+      {
+        "naam": "Gast",
         "datum": "2026-12-14",
         "sterren": 4,
         "tekst": "De rondleiding, de sfeer en de gastvrijheid zijn top. Eten was heerlijk en goede porties."
       }
     ],
     "9rqXaAa": [
+      {
+        "naam": "Gast",
+        "datum": "2026-12-21",
+        "sterren": 5,
+        "tekst": "Heerlijke whiskey"
+      },
       {
         "naam": "Gast",
         "datum": "2026-12-14",
