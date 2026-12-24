@@ -1,1 +1,1 @@
-{"capacity":28,"entries":{"co:CO-1797270583495-WACJ28:madc6c9b6":{"qty":1,"status":"CONFIRMED","owner":"CO-1797270583495-WACJ28","at":"2026-12-22T14:36:40.175Z"}}}
+{"capacity":28,"entries":{"co:CO-1797270583495-WACJ28:madc6c9b6":{"qty":1,"status":"CONFIRMED","owner":"CO-1797270583495-WACJ28","at":"2026-12-22T14:36:40.175Z"},"co:CO-1798119429555-IACM8W":{"qty":1,"status":"HOLD","expires_at":"2026-12-24T13:57:12.544Z","owner":"CO-1798119429555-IACM8W","at":"2026-12-24T13:37:12.544Z"}}}
