@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-24T05:00:55.211Z",
+  "gegenereerd": "2026-12-25T05:00:55.631Z",
   "arrangement": {
     "id": "20327328",
     "naam": "4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour"
@@ -17,6 +17,15 @@
     "Algemene oordeel": 8,
     "Aantal metingen": 2
   },
-  "gastenboek": [],
+  "gastenboek": [
+    {
+      "datum": "24 december",
+      "naam": "Rent2Event B.V.",
+      "aantalPersonen": 11,
+      "cijfer": 10,
+      "tekst": "Dankjewel voor de leuke dag, de lekkere lunch eb de leuke rondleiding.",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Rent2Event-B.V.-20428006"
+    }
+  ],
   "bron": "https://www.heischehoeve.com/bedrijfsuitje-4x4_ecotrail_%7C_lunch_%7C_laser_kleiduifschieten_%7C_whiskytour"
 }
