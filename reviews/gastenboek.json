@@ -1,7 +1,7 @@
 {
-  "gegenereerd": "2026-12-24T05:00:55.211Z",
+  "gegenereerd": "2026-12-25T05:00:55.631Z",
   "schaal": 10,
-  "aantal": 308,
+  "aantal": 309,
   "reacties": [
     {
       "arrangementId": "67674",
@@ -208,7 +208,7 @@
       "arrangementNaam": "Whisky & Weilandgames",
       "datum": "16 oktober",
       "naam": "Nederlandse Arbeidsinspectie",
-      "aantalPersonen": 46,
+      "aantalPersonen": 45,
       "cijfer": 8,
       "tekst": "Samen met onze circa 45 collega's hebben we een geweldige dag gehad. Het weer zat mee en dat was om te beginnen al heel fijn. De ontvangst en de plek/omgeving waren top. De spellen hilarisch en iedereen vond het geweldig. De organisatie was flexibel en dacht mee met de tafelopstelling binnen/buiten voor het diner en gaf de ruimte dat wij ook hier onze eigen spellen/tafelschikking konden inbrengen. \nAl met al een aanraden er een dag om lang van na te genieten!",
       "referentieUrl": "https://www.heischehoeve.com/referenties-Nederlandse-Arbeidsinspectie-20324261"
@@ -3082,6 +3082,16 @@
       "cijfer": 10,
       "tekst": "Wat een top dag gehad, alles goed verzorgd kwamen niks te kort. En super bediening",
       "referentieUrl": null
+    },
+    {
+      "arrangementId": "20327328",
+      "arrangementNaam": "4x4 Ecotrail | Lunch | Laser Kleiduifschieten | Whiskytour",
+      "datum": "24 december",
+      "naam": "Rent2Event B.V.",
+      "aantalPersonen": 11,
+      "cijfer": 10,
+      "tekst": "Dankjewel voor de leuke dag, de lekkere lunch eb de leuke rondleiding.",
+      "referentieUrl": "https://www.heischehoeve.com/referenties-Rent2Event-B.V.-20428006"
     }
   ]
 }
