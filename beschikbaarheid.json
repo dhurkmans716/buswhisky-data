@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-28T11:39:16.219Z",
+  "gegenereerd": "2026-12-28T17:39:16.521Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -3461,8 +3461,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
@@ -4378,8 +4377,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
@@ -6202,8 +6200,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
@@ -7124,8 +7121,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
@@ -12588,8 +12584,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
@@ -13508,8 +13503,7 @@
         {
           "datum": "2027-05-19",
           "beschikbaar": true,
-          "status": "beperkt",
-          "plekkenVrij": 10
+          "status": "beschikbaar"
         },
         {
           "datum": "2027-05-20",
