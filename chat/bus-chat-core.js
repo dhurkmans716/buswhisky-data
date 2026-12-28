@@ -4,7 +4,7 @@
 // Chatmodule dynamisch laden (31 okt 2026): de rest van dit bestand draait meteen, ook als de module nog onderweg is.
 var createChat = null;
 // Buildnummer: de reserveerwidget-iframe (n8n) vergelijkt dit en laadt deze kern opnieuw in een pagina met een verouderde gecachete versie.
-window.__busBuild = Math.max(window.__busBuild || 0, 2026122304);
+window.__busBuild = Math.max(window.__busBuild || 0, 2026122801);
 /* VISITBUS_KLIKID_20261219 */
 // 19 dec 2026 (Dennis: "laat de klik ID aanzetten"). De boekingswidget op visitbus.nl draait in een iframe van buswhisky.com en kan
 // daardoor de Google-klik-ID van de pagina niet lezen; een boeking werd dus niet aan de advertentie gekoppeld. Dit blok geeft de ID mee
@@ -39,7 +39,7 @@ window.addEventListener('click',function(e){try{if(e.isTrusted&&e.target&&e.targ
 var SUF=/buswhisky\.com$/i.test(location.hostname)?'nl':'vb';
 var RAW='https://raw.githubusercontent.com/dhurkmans716/buswhisky-data/widget-static/widget/r/',JSD='https://cdn.jsdelivr.net/gh/dhurkmans716/buswhisky-data@';
 var D=Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype,'src');
-function zetSrc(fr,u){try{fr.removeAttribute('sandbox');fr.removeAttribute('srcdoc')}catch(e){}fr.__bwLokaal=false;if(D&&D.set)D.set.call(fr,u);else fr.setAttribute('src',u)}
+function zetSrc(fr,u){try{fr.removeAttribute('sandbox');fr.removeAttribute('srcdoc')}catch(e){}fr.__bwLokaal=false;if(window.__bwReden)u=window.__bwReden(u,'inline');if(D&&D.set)D.set.call(fr,u);else fr.setAttribute('src',u)}
 function meBron(){try{var m=JSON.parse(localStorage.getItem('bw-r-index')||'null');if(m&&/^[0-9a-f]{40}$/.test(m.commit))return JSD+m.commit+'/widget/r/'}catch(e){}return RAW}
 // Draait IN de afgeschermde iframe (eerste script in <head>).
 function BOOT(A){try{
@@ -368,6 +368,8 @@ var __busChatModule = import('https://cdn.jsdelivr.net/npm/@n8n/chat@1.44.7/dist
     return Promise.race([p, tm]).then(function (v) { clearTimeout(to); return v; }, function (e) { clearTimeout(to); throw e; });
   }
   var bwLaad = { start: 0, index: null, render: null, snap: null, luxon: null, host: '', fout: '' };
+  // 28 dec 2026 (executiebudget): gaat de widget toch via n8n, dan staat de reden in de URL (bwr=...), leesbaar in de n8n-executies.
+  window.__bwReden = function (v, pad) { try { v = String(v); if (!/\/reserveren\/widget\?/.test(v) || /[?&]bwr=/.test(v)) return v; var i = v.indexOf('#'), r = pad + '.' + (bwLaad.fout || (bwLaad.start ? (rKlaar ? 'render' : 'bezig') : 'nietgestart')); r = 'bwr=' + encodeURIComponent(r.slice(0, 40)); return i < 0 ? v + '&' + r : v.slice(0, i) + '&' + r + v.slice(i); } catch (e) { return v; } };
   window.__bwLaadTiming = bwLaad;
   function bwBestand(man, naam, q, soort) {
     var t0 = bwNu();
@@ -510,7 +512,7 @@ var __busChatModule = import('https://cdn.jsdelivr.net/npm/@n8n/chat@1.44.7/dist
     var beurt = 0;
     function echt(v) {
       ifr.__busVirtSrc = null;
-      if (v && v !== 'about:blank') { ifr.__bwBron = 'n8n'; ifr.addEventListener('load', function () { ifr.__bwBezig = false; bwOpenMeld(ifr); }, { once: true }); }
+      if (v && v !== 'about:blank') { v = window.__bwReden(v, 'paneel'); ifr.__bwBron = 'n8n'; ifr.addEventListener('load', function () { ifr.__bwBezig = false; bwOpenMeld(ifr); }, { once: true }); }
       d.set.call(ifr, v);
     }
     function schrijf(url, html, data) {
@@ -2859,7 +2861,7 @@ zetCookie();window.addEventListener('CookiebotOnAccept',zetCookie);window.addEve
     }
     function schrijf(f, u, klaarCb) {
       var q = {}; try { new URL(u).searchParams.forEach(function (v, k) { q[k] = v; }); } catch (e) {}
-      var klaar = false, echt = function () { if (klaar) return; klaar = true; f.setAttribute('src', u); };
+      var klaar = false, echt = function () { if (klaar) return; klaar = true; f.setAttribute('src', window.__bwReden ? window.__bwReden(u, 'popup') : u); };
       if (typeof window.__bwRenderLokaal !== 'function') return echt();
       var to = setTimeout(echt, 6000);
       window.__bwRenderLokaal(q).then(function (h) {
