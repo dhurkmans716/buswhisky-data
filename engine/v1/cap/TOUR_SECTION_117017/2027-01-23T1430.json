@@ -1,1 +1,1 @@
-{"capacity":24,"entries":{"co:CO-1795704534508-Z82CQR":{"qty":2,"status":"CONFIRMED","owner":"CO-1795704534508-Z82CQR","at":"2026-11-26T14:49:04.925Z"}}}
+{"capacity":24,"entries":{"co:CO-1795704534508-Z82CQR":{"qty":2,"status":"CONFIRMED","owner":"CO-1795704534508-Z82CQR","at":"2026-11-26T14:49:04.925Z"},"rest:i9c8add7ec1852b8f":{"qty":4,"status":"CONFIRMED","owner":"rest:i9c8add7ec1852b8f","source":"BASELINE","at":"2026-12-28T10:32:54.129Z"}}}
