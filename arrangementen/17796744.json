@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-28T11:39:16.219Z",
+  "gegenereerd": "2026-12-28T17:39:16.521Z",
   "bron": "vers",
   "arrangement": {
     "id": "17796744",
@@ -738,8 +738,7 @@
     {
       "datum": "2027-05-19",
       "beschikbaar": true,
-      "status": "beperkt",
-      "plekkenVrij": 10
+      "status": "beschikbaar"
     },
     {
       "datum": "2027-05-20",
