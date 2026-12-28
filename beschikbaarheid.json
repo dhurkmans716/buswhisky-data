@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-28T06:39:12.963Z",
+  "gegenereerd": "2026-12-28T11:39:16.219Z",
   "bron": "KMT gateway via n8n (Bus Whisky)",
   "activiteiten": [
     {
@@ -2555,8 +2555,8 @@
         },
         {
           "datum": "2027-05-21",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-05-22",
@@ -3472,7 +3472,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
@@ -4388,7 +4389,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
@@ -7133,7 +7135,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
@@ -11681,7 +11684,7 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": false,
-          "status": "niet-beschikbaar"
+          "status": "optie"
         },
         {
           "datum": "2027-05-22",
@@ -12596,7 +12599,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
@@ -13515,7 +13519,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
@@ -16243,8 +16248,8 @@
         },
         {
           "datum": "2027-05-21",
-          "beschikbaar": true,
-          "status": "beschikbaar"
+          "beschikbaar": false,
+          "status": "optie"
         },
         {
           "datum": "2027-05-22",
@@ -20793,7 +20798,8 @@
         {
           "datum": "2027-05-21",
           "beschikbaar": true,
-          "status": "beschikbaar"
+          "status": "beperkt",
+          "plekkenVrij": 5
         },
         {
           "datum": "2027-05-22",
