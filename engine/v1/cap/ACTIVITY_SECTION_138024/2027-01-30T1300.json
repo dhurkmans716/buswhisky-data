@@ -1,1 +1,1 @@
-{"capacity":6,"entries":{"co:CO-1798317644462-A1BDGQ":{"qty":2,"status":"CONFIRMED","owner":"CO-1798317644462-A1BDGQ","at":"2026-12-26T20:41:37.399Z"}}}
+{"capacity":6,"entries":{"co:CO-1798317644462-A1BDGQ":{"qty":2,"status":"CONFIRMED","owner":"CO-1798317644462-A1BDGQ","at":"2026-12-26T20:41:37.399Z"},"co:CO-1798829729854-B7WT1Z":{"qty":1,"status":"HOLD","expires_at":"2027-01-01T19:15:37.992Z","owner":"CO-1798829729854-B7WT1Z","at":"2027-01-01T18:55:37.992Z"}}}
